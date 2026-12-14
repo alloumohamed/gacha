@@ -1,6 +1,6 @@
 {
   "sourceBaseUrl": "https://huggingface.co/datasets/PotetoAlu/yukibot-arkn-assets/resolve/980aa64db65ba39869c4a66411933a71d643635d/arkn/",
-  "coordinates": "crop is [left, top, width, height] in the original PNG. thumbnail is [left, top, size] in the 720 × 884 card art area. ribbonOffset moves the label vertically in the same coordinate space.",
+  "coordinates": "crop is [left, top, width, height] in the original PNG. placement uses the same format in the 720 × 884 card area. thumbnail is [left, top, size] in the unscaled card area. portraitThumbnail uses portrait PNG pixels. ribbonOffset moves the label vertically.",
   "cards": {
     "GA5G": {
       "name": "Haruka",
@@ -378,6 +378,8 @@
         781
       ],
       "file": "cards/E3ZL.png",
+      "placement": [-3.1, -1.2, 725.1, 890.2],
+      "portraitThumbnail": [123, 62, 245],
       "thumbnail": [
         216,
         83,
@@ -2820,10 +2822,12 @@
         796
       ],
       "file": "cards/6ADQ.png",
+      "placement": [-3.5, -0.3, 731.4, 899.1],
+      "backdrop": "#D0D1CF",
       "thumbnail": [
-        199,
-        63,
-        310
+        213,
+        70,
+        290
       ]
     },
     "4YKU": {
