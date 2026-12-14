@@ -1,0 +1,2984 @@
+{
+  "sourceBaseUrl": "https://huggingface.co/datasets/PotetoAlu/yukibot-arkn-assets/resolve/980aa64db65ba39869c4a66411933a71d643635d/arkn/",
+  "coordinates": "crop is [left, top, width, height] in the original PNG. thumbnail is [left, top, size] in the 720 × 884 card art area. ribbonOffset moves the label vertically in the same coordinate space.",
+  "cards": {
+    "GA5G": {
+      "name": "Haruka",
+      "source": "images/9822b1d3dcd83aa6-Haruka.png",
+      "crop": [
+        -21,
+        -83,
+        834,
+        1024
+      ],
+      "file": "cards/GA5G.png",
+      "thumbnail": [
+        163,
+        68,
+        278
+      ],
+      "ribbonOffset": 74
+    },
+    "HV2X": {
+      "name": "Tragodia",
+      "source": "images/5c8891ab95cd2e9e-Tragodia.png",
+      "crop": [
+        96,
+        -70,
+        720,
+        884
+      ],
+      "file": "cards/HV2X.png",
+      "thumbnail": [
+        211,
+        70,
+        328
+      ]
+    },
+    "1VWA": {
+      "name": "Lemuen",
+      "source": "images/6ea270c71ece0de7-Lemuen.png",
+      "crop": [
+        11,
+        -44,
+        680,
+        835
+      ],
+      "file": "cards/1VWA.png",
+      "thumbnail": [
+        185,
+        84,
+        308
+      ],
+      "ribbonRight": true
+    },
+    "BEZ1": {
+      "name": "Sankta Miksaparato",
+      "source": "images/111e6fba399f42f1-Sankta_Miksaparato.png",
+      "crop": [
+        504,
+        -97,
+        895,
+        1099
+      ],
+      "file": "cards/BEZ1.png",
+      "thumbnail": [
+        178,
+        71,
+        331
+      ]
+    },
+    "F5JR": {
+      "name": "Mon3tr",
+      "source": "images/ba4c8e507193b4b2-Mon3tr.png",
+      "crop": [
+        237,
+        -85,
+        709,
+        870
+      ],
+      "file": "cards/F5JR.png",
+      "thumbnail": [
+        182,
+        81,
+        339
+      ]
+    },
+    "9AOZ": {
+      "name": "Entelechia",
+      "source": "images/0e84eddc50ee5b42-Entelechia.png",
+      "crop": [
+        274,
+        345,
+        734,
+        901
+      ],
+      "file": "cards/9AOZ.png",
+      "thumbnail": [
+        267,
+        81,
+        297
+      ]
+    },
+    "Z9EK": {
+      "name": "Yu",
+      "source": "images/7a15a17a2b067f3b-Yu.png",
+      "crop": [
+        245,
+        -73,
+        661,
+        812
+      ],
+      "file": "cards/Z9EK.png",
+      "thumbnail": [
+        183,
+        73,
+        338
+      ],
+      "ribbonOffset": 52
+    },
+    "V2RO": {
+      "name": "Crownslayer",
+      "source": "images/79581136edb6ea1c-Crownslayer.png",
+      "crop": [
+        42,
+        -72,
+        710,
+        872
+      ],
+      "file": "cards/V2RO.png",
+      "thumbnail": [
+        185,
+        70,
+        321
+      ]
+    },
+    "8TVP": {
+      "name": "Vulpisfoglia",
+      "source": "images/625f68fda60b5214-Vulpisfoglia.png",
+      "crop": [
+        4,
+        -72,
+        632,
+        776
+      ],
+      "file": "cards/8TVP.png",
+      "thumbnail": [
+        191,
+        76,
+        354
+      ],
+      "ribbonOffset": 75
+    },
+    "YOA7": {
+      "name": "Vina Victoria",
+      "source": "images/9731d9b77db6f073-Vina_Victoria.png",
+      "crop": [
+        396,
+        -81,
+        768,
+        943
+      ],
+      "file": "cards/YOA7.png",
+      "thumbnail": [
+        193,
+        77,
+        318
+      ]
+    },
+    "4EWJ": {
+      "name": "Marcille",
+      "source": "images/3337766e6cad533c-Marcille.png",
+      "crop": [
+        72,
+        -73,
+        680,
+        835
+      ],
+      "file": "cards/4EWJ.png",
+      "thumbnail": [
+        192,
+        72,
+        296
+      ],
+      "ribbonOffset": 60
+    },
+    "Z6UC": {
+      "name": "Nymph",
+      "source": "images/6584a02a93dfd4e7-Nymph.png",
+      "crop": [
+        153,
+        -65,
+        854,
+        1049
+      ],
+      "file": "cards/Z6UC.png",
+      "thumbnail": [
+        215,
+        69,
+        321
+      ],
+      "ribbonOffset": 48
+    },
+    "NT9Q": {
+      "name": "Ulpianus",
+      "source": "images/f7fb226eed064c8c-Ulpianus.png",
+      "crop": [
+        162,
+        -87,
+        857,
+        1052
+      ],
+      "file": "cards/NT9Q.png",
+      "thumbnail": [
+        238,
+        68,
+        318
+      ]
+    },
+    "Z9OS": {
+      "name": "Logos",
+      "source": "images/a6a03cb92a64936e-Logos.png",
+      "crop": [
+        194,
+        -76,
+        691,
+        848
+      ],
+      "file": "cards/Z9OS.png",
+      "thumbnail": [
+        182,
+        116,
+        339
+      ],
+      "ribbonOffset": 77
+    },
+    "0KYT": {
+      "name": "Wiš'adel",
+      "source": "images/46fd57e3c9f5b3ba-Wi_adel.png",
+      "crop": [
+        257,
+        246,
+        746,
+        916
+      ],
+      "file": "cards/0KYT.png",
+      "thumbnail": [
+        215,
+        75,
+        305
+      ],
+      "ribbonOffset": 92
+    },
+    "F0ID": {
+      "name": "Civilight Eterna",
+      "source": "images/5dedfd3110ab9bda-Civilight_Eterna.png",
+      "crop": [
+        -2,
+        -90,
+        715,
+        878
+      ],
+      "file": "cards/F0ID.png",
+      "thumbnail": [
+        202,
+        147,
+        350
+      ],
+      "ribbonOffset": 104
+    },
+    "CT9X": {
+      "name": "Ascalon",
+      "source": "images/f207e27cb0b6fdc5-Ascalon.png",
+      "crop": [
+        345,
+        -84,
+        761,
+        934
+      ],
+      "file": "cards/CT9X.png",
+      "thumbnail": [
+        178,
+        71,
+        331
+      ]
+    },
+    "YXL3": {
+      "name": "Ela",
+      "source": "images/ba775e8dc080bea7-Ela.png",
+      "crop": [
+        -23,
+        -68,
+        647,
+        794
+      ],
+      "file": "cards/YXL3.png",
+      "thumbnail": [
+        185,
+        70,
+        321
+      ],
+      "ribbonRight": true
+    },
+    "8TZV": {
+      "name": "Shu",
+      "source": "images/ec9619275af5c232-Shu.png",
+      "crop": [
+        167,
+        -83,
+        800,
+        982
+      ],
+      "file": "cards/8TZV.png",
+      "thumbnail": [
+        221,
+        106,
+        328
+      ],
+      "ribbonOffset": 50
+    },
+    "KK0Z": {
+      "name": "Ray",
+      "source": "images/dd80dcdb399291d7-Ray.png",
+      "crop": [
+        37,
+        -87,
+        752,
+        923
+      ],
+      "file": "cards/KK0Z.png",
+      "thumbnail": [
+        183,
+        79,
+        324
+      ],
+      "ribbonOffset": 47
+    },
+    "UC3U": {
+      "name": "Degenbrecher",
+      "source": "images/2f976f2ef47d314e-Degenbrecher.png",
+      "crop": [
+        -24,
+        -79,
+        735,
+        902
+      ],
+      "file": "cards/UC3U.png",
+      "thumbnail": [
+        207,
+        104,
+        332
+      ],
+      "ribbonOffset": 52
+    },
+    "DNC3": {
+      "name": "Viviana",
+      "source": "images/3ee1be5f79585073-Viviana.png",
+      "crop": [
+        337,
+        50,
+        825,
+        1013
+      ],
+      "file": "cards/DNC3.png",
+      "thumbnail": [
+        201,
+        155,
+        318
+      ],
+      "ribbonOffset": 97
+    },
+    "E3ZL": {
+      "name": "Virtuosa",
+      "source": "images/cdfe57410f8facc5-Virtuosa_Skin_1.png",
+      "crop": [
+        844,
+        509,
+        636,
+        781
+      ],
+      "file": "cards/E3ZL.png",
+      "thumbnail": [
+        216,
+        83,
+        270
+      ]
+    },
+    "UUQ7": {
+      "name": "Typhon",
+      "source": "images/fc6cc78bf02ac69b-Typhon.png",
+      "crop": [
+        416,
+        136,
+        1275,
+        1565
+      ],
+      "file": "cards/UUQ7.png",
+      "thumbnail": [
+        182,
+        128,
+        291
+      ],
+      "ribbonOffset": 88
+    },
+    "J5XH": {
+      "name": "Muelsyse",
+      "source": "images/d63b7501737d2121-Muelsyse.png",
+      "crop": [
+        508,
+        -125,
+        1132,
+        1390
+      ],
+      "file": "cards/J5XH.png",
+      "thumbnail": [
+        186,
+        80,
+        331
+      ]
+    },
+    "T5DZ": {
+      "name": "Ho'olheyak",
+      "source": "images/16af14a8c221871d-Ho_olheyak.png",
+      "crop": [
+        526,
+        54,
+        1133,
+        1391
+      ],
+      "file": "cards/T5DZ.png",
+      "thumbnail": [
+        156,
+        70,
+        288
+      ]
+    },
+    "WGY4": {
+      "name": "Ines",
+      "source": "images/1836f28ba3d97b1c-Ines.png",
+      "crop": [
+        524,
+        -73,
+        941,
+        1155
+      ],
+      "file": "cards/WGY4.png",
+      "thumbnail": [
+        203,
+        80,
+        328
+      ]
+    },
+    "CY2Q": {
+      "name": "Qiubai",
+      "source": "images/182ea17fc7278cf0-Qiubai.png",
+      "crop": [
+        386,
+        -121,
+        1087,
+        1335
+      ],
+      "file": "cards/CY2Q.png",
+      "thumbnail": [
+        237,
+        74,
+        302
+      ],
+      "ribbonRight": true
+    },
+    "FG8N": {
+      "name": "Chongyue",
+      "source": "images/865683fc51f44e9b-Chongyue.png",
+      "crop": [
+        610,
+        -91,
+        936,
+        1149
+      ],
+      "file": "cards/FG8N.png",
+      "thumbnail": [
+        174,
+        79,
+        371
+      ]
+    },
+    "J6GR": {
+      "name": "Lin",
+      "source": "images/22ccb5d882492c27-Lin.png",
+      "crop": [
+        361,
+        -58,
+        1025,
+        1258
+      ],
+      "file": "cards/J6GR.png",
+      "thumbnail": [
+        199,
+        73,
+        338
+      ]
+    },
+    "GRR9": {
+      "name": "Penance",
+      "source": "images/f62a60204b7cfd13-Penance.png",
+      "crop": [
+        473,
+        -72,
+        1068,
+        1311
+      ],
+      "file": "cards/GRR9.png",
+      "thumbnail": [
+        200,
+        79,
+        321
+      ],
+      "ribbonRight": true
+    },
+    "TT9E": {
+      "name": "Młynar",
+      "source": "images/6e934865eda4f640-M_ynar.png",
+      "crop": [
+        603,
+        -111,
+        898,
+        1103
+      ],
+      "file": "cards/TT9E.png",
+      "thumbnail": [
+        172,
+        80,
+        375
+      ]
+    },
+    "Z7QY": {
+      "name": "Pozëmka",
+      "source": "images/ac4db7a8b3d7687c-Poz_mka.png",
+      "crop": [
+        663,
+        -110,
+        1024,
+        1257
+      ],
+      "file": "cards/Z7QY.png",
+      "thumbnail": [
+        170,
+        70,
+        321
+      ]
+    },
+    "U6TF": {
+      "name": "Irene",
+      "source": "images/19f33695016c9f05-Irene.png",
+      "crop": [
+        658,
+        74,
+        1017,
+        1249
+      ],
+      "file": "cards/U6TF.png",
+      "thumbnail": [
+        222,
+        79,
+        321
+      ],
+      "ribbonRight": true
+    },
+    "QK2S": {
+      "name": "Horn",
+      "source": "images/f444df85188a37e4-Horn.png",
+      "crop": [
+        551,
+        92,
+        1028,
+        1262
+      ],
+      "file": "cards/QK2S.png",
+      "thumbnail": [
+        208,
+        68,
+        318
+      ]
+    },
+    "4IGN": {
+      "name": "Fiammetta",
+      "source": "images/265e7d451e69327f-Fiammetta.png",
+      "crop": [
+        530,
+        -3,
+        1059,
+        1300
+      ],
+      "file": "cards/4IGN.png",
+      "thumbnail": [
+        194,
+        80,
+        331
+      ]
+    },
+    "D4LC": {
+      "name": "Goldenglow",
+      "source": "images/8fc754e630519193-Goldenglow.png",
+      "crop": [
+        492,
+        168,
+        1050,
+        1289
+      ],
+      "file": "cards/D4LC.png",
+      "thumbnail": [
+        222,
+        101,
+        305
+      ],
+      "ribbonOffset": 91,
+      "ribbonRight": true
+    },
+    "NF7C": {
+      "name": "Ling",
+      "source": "images/811a7e5606c79934-Ling.png",
+      "crop": [
+        580,
+        183,
+        883,
+        1084
+      ],
+      "file": "cards/NF7C.png",
+      "thumbnail": [
+        241,
+        84,
+        308
+      ]
+    },
+    "N6AF": {
+      "name": "Mizuki",
+      "source": "images/8bc23c7727eb8a60-Mizuki.png",
+      "crop": [
+        550,
+        68,
+        1008,
+        1238
+      ],
+      "file": "cards/N6AF.png",
+      "thumbnail": [
+        163,
+        74,
+        346
+      ]
+    },
+    "RN2K": {
+      "name": "Gladiia",
+      "source": "images/2e319629e78bcc76-Gladiia.png",
+      "crop": [
+        342,
+        173,
+        783,
+        961
+      ],
+      "file": "cards/RN2K.png",
+      "thumbnail": [
+        192,
+        149,
+        335
+      ],
+      "ribbonOffset": 86
+    },
+    "RJ3T": {
+      "name": "Kal'tsit",
+      "source": "images/379c06bb5762b59a-Kal_tsit.png",
+      "crop": [
+        559,
+        -27,
+        887,
+        1089
+      ],
+      "file": "cards/RJ3T.png",
+      "thumbnail": [
+        161,
+        82,
+        380
+      ],
+      "ribbonOffset": 44
+    },
+    "F2KT": {
+      "name": "Ash",
+      "source": "images/55ad344277bb3880-Ash.png",
+      "crop": [
+        619,
+        30,
+        811,
+        996
+      ],
+      "file": "cards/F2KT.png",
+      "thumbnail": [
+        189,
+        77,
+        358
+      ]
+    },
+    "6HWL": {
+      "name": "Saga",
+      "source": "images/31f5055d65b9dd55-Saga.png",
+      "crop": [
+        657,
+        107,
+        913,
+        1121
+      ],
+      "file": "cards/6HWL.png",
+      "thumbnail": [
+        213,
+        74,
+        342
+      ],
+      "ribbonOffset": 36
+    },
+    "2CGV": {
+      "name": "Dusk",
+      "source": "images/e9eda7e441818211-Dusk.png",
+      "crop": [
+        570,
+        -10,
+        921,
+        1131
+      ],
+      "file": "cards/2CGV.png",
+      "thumbnail": [
+        171,
+        74,
+        346
+      ]
+    },
+    "5XCM": {
+      "name": "Mountain",
+      "source": "images/70e73edf2010f7b8-Mountain.png",
+      "crop": [
+        44,
+        -75,
+        660,
+        810
+      ],
+      "file": "cards/5XCM.png",
+      "thumbnail": [
+        188,
+        76,
+        315
+      ]
+    },
+    "MT0P": {
+      "name": "Mudrock",
+      "source": "images/7e03f98c7dc47000-Mudrock.png",
+      "crop": [
+        -138,
+        -87,
+        837,
+        1028
+      ],
+      "file": "cards/MT0P.png",
+      "thumbnail": [
+        181,
+        73,
+        342
+      ]
+    },
+    "C3YT": {
+      "name": "Surtr",
+      "source": "images/3304526b4a499883-Surtr.png",
+      "crop": [
+        407,
+        190,
+        917,
+        1126
+      ],
+      "file": "cards/C3YT.png",
+      "thumbnail": [
+        244,
+        69,
+        321
+      ],
+      "ribbonOffset": 74
+    },
+    "BM2T": {
+      "name": "Thorns",
+      "source": "images/0dc25c6574fafd68-Thorns.png",
+      "crop": [
+        66,
+        -115,
+        1027,
+        1261
+      ],
+      "file": "cards/BM2T.png",
+      "thumbnail": [
+        185,
+        75,
+        308
+      ],
+      "ribbonOffset": 72
+    },
+    "ZIF1": {
+      "name": "W",
+      "source": "images/dc8c6fc4a9929881-W.png",
+      "crop": [
+        4,
+        -72,
+        702,
+        862
+      ],
+      "file": "cards/ZIF1.png",
+      "thumbnail": [
+        221,
+        70,
+        324
+      ]
+    },
+    "GK1K": {
+      "name": "Bagpipe",
+      "source": "images/109d2f349f3da1c0-Bagpipe.png",
+      "crop": [
+        498,
+        212,
+        1007,
+        1236
+      ],
+      "file": "cards/GK1K.png",
+      "thumbnail": [
+        276,
+        71,
+        288
+      ]
+    },
+    "YY5S": {
+      "name": "Nian",
+      "source": "images/cb778794a54c4683-Nian.png",
+      "crop": [
+        520,
+        123,
+        951,
+        1168
+      ],
+      "file": "cards/YY5S.png",
+      "thumbnail": [
+        213,
+        70,
+        324
+      ]
+    },
+    "SO4K": {
+      "name": "Blaze",
+      "source": "images/3d72dec8027edd44-Blaze.png",
+      "crop": [
+        46,
+        -75,
+        795,
+        976
+      ],
+      "file": "cards/SO4K.png",
+      "thumbnail": [
+        211,
+        77,
+        314
+      ]
+    },
+    "0YBO": {
+      "name": "Ch'en",
+      "source": "images/465e9882b15e77e8-Ch_en.png",
+      "crop": [
+        109,
+        -64,
+        571,
+        701
+      ],
+      "file": "cards/0YBO.png",
+      "thumbnail": [
+        210,
+        75,
+        350
+      ]
+    },
+    "E1DJ": {
+      "name": "Skadi",
+      "source": "images/554953afdc84babb-Skadi.png",
+      "crop": [
+        48,
+        -81,
+        746,
+        916
+      ],
+      "file": "cards/E1DJ.png",
+      "thumbnail": [
+        236,
+        75,
+        305
+      ]
+    },
+    "5NDR": {
+      "name": "Exusiai",
+      "source": "images/8e5b40b48cbe6971-Exusiai.png",
+      "crop": [
+        -102,
+        -66,
+        686,
+        842
+      ],
+      "file": "cards/5NDR.png",
+      "thumbnail": [
+        176,
+        71,
+        335
+      ],
+      "ribbonOffset": 65
+    },
+    "3VBH": {
+      "name": "Eyjafjalla",
+      "source": "images/a38521d4b756f39a-Eyjafjalla.png",
+      "crop": [
+        -27,
+        -79,
+        689,
+        846
+      ],
+      "file": "cards/3VBH.png",
+      "thumbnail": [
+        188,
+        79,
+        328
+      ]
+    },
+    "XC3L": {
+      "name": "Saria",
+      "source": "images/46553a8ddc1e633a-Saria.png",
+      "crop": [
+        44,
+        -88,
+        771,
+        947
+      ],
+      "file": "cards/XC3L.png",
+      "thumbnail": [
+        213,
+        79,
+        324
+      ]
+    },
+    "ML8E": {
+      "name": "SilverAsh",
+      "source": "images/6f77cfdc6749ef3e-SilverAsh.png",
+      "crop": [
+        245,
+        -72,
+        705,
+        866
+      ],
+      "file": "cards/ML8E.png",
+      "thumbnail": [
+        174,
+        68,
+        314
+      ]
+    },
+    "PKR8": {
+      "name": "Hoshiguma",
+      "source": "images/2c62486345ce7dc0-Hoshiguma.png",
+      "crop": [
+        154,
+        -68,
+        653,
+        802
+      ],
+      "file": "cards/PKR8.png",
+      "thumbnail": [
+        207,
+        69,
+        321
+      ]
+    },
+    "3RKY": {
+      "name": "Shining",
+      "source": "images/c22bdf8876197b00-Shining.png",
+      "crop": [
+        -87,
+        -71,
+        662,
+        813
+      ],
+      "file": "cards/3RKY.png",
+      "thumbnail": [
+        192,
+        71,
+        335
+      ]
+    },
+    "N6BW": {
+      "name": "Matsukiri",
+      "source": "images/69cafae679359170-Matsukiri.png",
+      "crop": [
+        -17,
+        -87,
+        839,
+        1030
+      ],
+      "file": "cards/N6BW.png",
+      "thumbnail": [
+        205,
+        70,
+        324
+      ]
+    },
+    "L9KA": {
+      "name": "Kichisei",
+      "source": "images/ae9f6f4b8485fcba-Kichisei.png",
+      "crop": [
+        145,
+        -88,
+        798,
+        980
+      ],
+      "file": "cards/L9KA.png",
+      "thumbnail": [
+        199,
+        75,
+        308
+      ]
+    },
+    "EUQ4": {
+      "name": "Tippi",
+      "source": "images/88c3cc1ac2f45929-Tippi.png",
+      "crop": [
+        48,
+        -75,
+        732,
+        899
+      ],
+      "file": "cards/EUQ4.png",
+      "thumbnail": [
+        188,
+        71,
+        328
+      ]
+    },
+    "7WPF": {
+      "name": "Alanna",
+      "source": "images/dffdabb4b8aa8614-Alanna.png",
+      "crop": [
+        135,
+        -75,
+        680,
+        835
+      ],
+      "file": "cards/7WPF.png",
+      "thumbnail": [
+        225,
+        75,
+        311
+      ],
+      "ribbonOffset": 29
+    },
+    "0ZJS": {
+      "name": "Wulfenite",
+      "source": "images/05890d9793357962-Wulfenite.png",
+      "crop": [
+        12,
+        -65,
+        620,
+        761
+      ],
+      "file": "cards/0ZJS.png",
+      "thumbnail": [
+        238,
+        72,
+        299
+      ],
+      "ribbonRight": true
+    },
+    "SVT3": {
+      "name": "Nowell",
+      "source": "images/b2f139999b1b5a3d-Nowell.png",
+      "crop": [
+        132,
+        -77,
+        688,
+        845
+      ],
+      "file": "cards/SVT3.png",
+      "thumbnail": [
+        171,
+        74,
+        346
+      ]
+    },
+    "J4HL": {
+      "name": "Philae",
+      "source": "images/903423ef59d95b54-Philae.png",
+      "crop": [
+        147,
+        -77,
+        786,
+        965
+      ],
+      "file": "cards/J4HL.png",
+      "thumbnail": [
+        265,
+        66,
+        305
+      ]
+    },
+    "2UNI": {
+      "name": "Catherine",
+      "source": "images/54269c1bd14e9a52-Catherine.png",
+      "crop": [
+        29,
+        -84,
+        680,
+        835
+      ],
+      "file": "cards/2UNI.png",
+      "thumbnail": [
+        193,
+        84,
+        350
+      ]
+    },
+    "BN9W": {
+      "name": "Chilchuck",
+      "source": "images/a8f4e9319e182c10-Chilchuck.png",
+      "crop": [
+        3,
+        -135,
+        1224,
+        1503
+      ],
+      "file": "cards/BN9W.png",
+      "thumbnail": [
+        190,
+        75,
+        311
+      ],
+      "ribbonOffset": 40
+    },
+    "J4FX": {
+      "name": "Senshi",
+      "source": "images/019088b16c5ae376-Senshi.png",
+      "crop": [
+        -106,
+        -170,
+        1350,
+        1658
+      ],
+      "file": "cards/J4FX.png",
+      "thumbnail": [
+        200,
+        88,
+        321
+      ]
+    },
+    "M8EW": {
+      "name": "Laios",
+      "source": "images/2eacfcd7f8ee079d-Laios.png",
+      "crop": [
+        -27,
+        -71,
+        641,
+        787
+      ],
+      "file": "cards/M8EW.png",
+      "thumbnail": [
+        179,
+        74,
+        346
+      ]
+    },
+    "JN0R": {
+      "name": "Papyrus",
+      "source": "images/03975848f1b470ea-Papyrus.png",
+      "crop": [
+        -17,
+        -53,
+        602,
+        739
+      ],
+      "file": "cards/JN0R.png",
+      "thumbnail": [
+        208,
+        71,
+        335
+      ],
+      "ribbonRight": true
+    },
+    "6EBI": {
+      "name": "Underflow",
+      "source": "images/f53d3b893c99ecad-Underflow.png",
+      "crop": [
+        118,
+        -82,
+        695,
+        853
+      ],
+      "file": "cards/6EBI.png",
+      "thumbnail": [
+        195,
+        80,
+        328
+      ]
+    },
+    "5DOO": {
+      "name": "Odda",
+      "source": "images/efb50c2ea0098e5c-Odda.png",
+      "crop": [
+        36,
+        -81,
+        746,
+        916
+      ],
+      "file": "cards/5DOO.png",
+      "thumbnail": [
+        235,
+        75,
+        308
+      ],
+      "ribbonRight": true
+    },
+    "FU5O": {
+      "name": "Doc",
+      "source": "images/6d27e7978a21809b-Doc.png",
+      "crop": [
+        -61,
+        -69,
+        619,
+        760
+      ],
+      "file": "cards/FU5O.png",
+      "thumbnail": [
+        205,
+        74,
+        342
+      ],
+      "ribbonOffset": 68
+    },
+    "2FCL": {
+      "name": "Iana",
+      "source": "images/438bf1753324b4be-Iana.png",
+      "crop": [
+        -26,
+        -74,
+        627,
+        770
+      ],
+      "file": "cards/2FCL.png",
+      "thumbnail": [
+        195,
+        79,
+        328
+      ]
+    },
+    "KYK1": {
+      "name": "Leto",
+      "source": "images/b38b5a768078dfb1-Leto.png",
+      "crop": [
+        87,
+        38,
+        727,
+        893
+      ],
+      "file": "cards/KYK1.png",
+      "thumbnail": [
+        181,
+        78,
+        291
+      ]
+    },
+    "TV0C": {
+      "name": "Delphine",
+      "source": "images/cf34d21e2af81d21-Delphine.png",
+      "crop": [
+        72,
+        -111,
+        1151,
+        1413
+      ],
+      "file": "cards/TV0C.png",
+      "thumbnail": [
+        184,
+        66,
+        308
+      ]
+    },
+    "5OAX": {
+      "name": "Coldshot",
+      "source": "images/4d5c79bb29ebbe29-Coldshot.png",
+      "crop": [
+        44,
+        -99,
+        1098,
+        1348
+      ],
+      "file": "cards/5OAX.png",
+      "thumbnail": [
+        221,
+        112,
+        318
+      ],
+      "ribbonOffset": 74
+    },
+    "GQ5G": {
+      "name": "Bryophyta",
+      "source": "images/2a96e9f01e32da0c-Bryophyta.png",
+      "crop": [
+        -25,
+        -101,
+        915,
+        1123
+      ],
+      "file": "cards/GQ5G.png",
+      "thumbnail": [
+        195,
+        75,
+        346
+      ]
+    },
+    "6DFU": {
+      "name": "Cement",
+      "source": "images/f225e0c31f4bf8b7-Cement.png",
+      "crop": [
+        101,
+        -82,
+        694,
+        852
+      ],
+      "file": "cards/6DFU.png",
+      "thumbnail": [
+        258,
+        73,
+        302
+      ],
+      "ribbonRight": true
+    },
+    "ZHW8": {
+      "name": "Harmonie",
+      "source": "images/cc27f0feade5408f-Harmonie.png",
+      "crop": [
+        532,
+        -103,
+        1081,
+        1327
+      ],
+      "file": "cards/ZHW8.png",
+      "thumbnail": [
+        190,
+        75,
+        311
+      ]
+    },
+    "7OHX": {
+      "name": "Cantabile",
+      "source": "images/5e3e0b59276ba1bb-Cantabile.png",
+      "crop": [
+        594,
+        -86,
+        962,
+        1181
+      ],
+      "file": "cards/7OHX.png",
+      "thumbnail": [
+        193,
+        65,
+        350
+      ]
+    },
+    "HX5W": {
+      "name": "Rockrock",
+      "source": "images/2b1d7067dd4add36-Rockrock.png",
+      "crop": [
+        547,
+        -71,
+        1053,
+        1293
+      ],
+      "file": "cards/HX5W.png",
+      "thumbnail": [
+        186,
+        86,
+        318
+      ]
+    },
+    "6WCO": {
+      "name": "Kazemaru",
+      "source": "images/f5ce4fa9c9e9181d-Kazemaru.png",
+      "crop": [
+        448,
+        -58,
+        1102,
+        1353
+      ],
+      "file": "cards/6WCO.png",
+      "thumbnail": [
+        197,
+        74,
+        342
+      ]
+    },
+    "D8JF": {
+      "name": "Honeyberry",
+      "source": "images/5eb780a27097e73c-Honeyberry.png",
+      "crop": [
+        -22,
+        -75,
+        776,
+        953
+      ],
+      "file": "cards/D8JF.png",
+      "thumbnail": [
+        152,
+        67,
+        275
+      ]
+    },
+    "YSS5": {
+      "name": "Tequila",
+      "source": "images/ec2a13db2062e391-Tequila.png",
+      "crop": [
+        556,
+        3,
+        1014,
+        1245
+      ],
+      "file": "cards/YSS5.png",
+      "thumbnail": [
+        185,
+        66,
+        308
+      ]
+    },
+    "BF7I": {
+      "name": "La Pluma",
+      "source": "images/5136c257dde4aa68-La_Pluma.png",
+      "crop": [
+        689,
+        135,
+        1024,
+        1257
+      ],
+      "file": "cards/BF7I.png",
+      "thumbnail": [
+        189,
+        72,
+        299
+      ]
+    },
+    "ZMQ9": {
+      "name": "Akafuyu",
+      "source": "images/925b4846e42724d4-Akafuyu.png",
+      "crop": [
+        395,
+        -40,
+        1012,
+        1243
+      ],
+      "file": "cards/ZMQ9.png",
+      "thumbnail": [
+        184,
+        71,
+        335
+      ]
+    },
+    "HW3J": {
+      "name": "Tachanka",
+      "source": "images/43ac2090027a0d91-Tachanka.png",
+      "crop": [
+        206,
+        -28,
+        634,
+        778
+      ],
+      "file": "cards/HW3J.png",
+      "thumbnail": [
+        177,
+        70,
+        321
+      ]
+    },
+    "TR7A": {
+      "name": "Kafka",
+      "source": "images/a4c31c2225a8e308-Kafka.png",
+      "crop": [
+        65,
+        -59,
+        602,
+        739
+      ],
+      "file": "cards/TR7A.png",
+      "thumbnail": [
+        191,
+        73,
+        338
+      ],
+      "ribbonOffset": 55
+    },
+    "S9LD": {
+      "name": "Elysium",
+      "source": "images/7f3c0a67e20a12b3-Elysium.png",
+      "crop": [
+        29,
+        41,
+        628,
+        771
+      ],
+      "file": "cards/S9LD.png",
+      "thumbnail": [
+        178,
+        97,
+        321
+      ]
+    },
+    "M5QJ": {
+      "name": "Absinthe",
+      "source": "images/d092d50e577c55f4-Absinthe.png",
+      "crop": [
+        -63,
+        -76,
+        672,
+        825
+      ],
+      "file": "cards/M5QJ.png",
+      "thumbnail": [
+        192,
+        78,
+        321
+      ]
+    },
+    "ZK2L": {
+      "name": "Reed",
+      "source": "images/f8ae5ddcc5875dc3-Reed.png",
+      "crop": [
+        363,
+        -110,
+        1051,
+        1290
+      ],
+      "file": "cards/ZK2L.png",
+      "thumbnail": [
+        202,
+        121,
+        315
+      ],
+      "ribbonOffset": 75
+    },
+    "GWC3": {
+      "name": "Executor",
+      "source": "images/e9a1db452f05d965-Executor.png",
+      "crop": [
+        -38,
+        -84,
+        814,
+        999
+      ],
+      "file": "cards/GWC3.png",
+      "thumbnail": [
+        198,
+        70,
+        325
+      ]
+    },
+    "0EXR": {
+      "name": "Ptilopsis",
+      "source": "images/28e9256c846d008c-Ptilopsis.png",
+      "crop": [
+        177,
+        -74,
+        772,
+        948
+      ],
+      "file": "cards/0EXR.png",
+      "thumbnail": [
+        235,
+        66,
+        308
+      ],
+      "ribbonOffset": 60
+    },
+    "Q7KJ": {
+      "name": "Lappland",
+      "source": "images/c41ce110dabc8701-Lappland.png",
+      "crop": [
+        161,
+        -61,
+        640,
+        786
+      ],
+      "file": "cards/Q7KJ.png",
+      "thumbnail": [
+        183,
+        70,
+        324
+      ]
+    },
+    "7JFA": {
+      "name": "Texas",
+      "source": "images/69b37e76476b2bef-Texas.png",
+      "crop": [
+        -19,
+        -67,
+        625,
+        767
+      ],
+      "file": "cards/7JFA.png",
+      "thumbnail": [
+        173,
+        80,
+        371
+      ]
+    },
+    "G4FP": {
+      "name": "Liskarm",
+      "source": "images/1f9d338c38d102b9-Liskarm.png",
+      "crop": [
+        -55,
+        -79,
+        785,
+        964
+      ],
+      "file": "cards/G4FP.png",
+      "thumbnail": [
+        170,
+        70,
+        321
+      ]
+    },
+    "6FMG": {
+      "name": "Nearl",
+      "source": "images/7a2e99569e9b8525-Nearl.png",
+      "crop": [
+        -10,
+        -69,
+        693,
+        851
+      ],
+      "file": "cards/6FMG.png",
+      "thumbnail": [
+        225,
+        67,
+        311
+      ]
+    },
+    "0XPQ": {
+      "name": "Projekt Red",
+      "source": "images/0bc702a73285249c-Projekt_Red.png",
+      "crop": [
+        480,
+        -118,
+        1138,
+        1397
+      ],
+      "file": "cards/0XPQ.png",
+      "thumbnail": [
+        197,
+        77,
+        358
+      ]
+    },
+    "WM8I": {
+      "name": "Amiya",
+      "source": "images/d5effb6c91436c2f-Amiya.png",
+      "crop": [
+        -71,
+        -79,
+        724,
+        889
+      ],
+      "file": "cards/WM8I.png",
+      "thumbnail": [
+        208,
+        199,
+        305
+      ],
+      "ribbonOffset": 120
+    },
+    "UL7F": {
+      "name": "Specter",
+      "source": "images/aa44236916869842-Specter.png",
+      "crop": [
+        344,
+        -80,
+        754,
+        926
+      ],
+      "file": "cards/UL7F.png",
+      "thumbnail": [
+        196,
+        72,
+        299
+      ],
+      "ribbonOffset": 51
+    },
+    "K0JX": {
+      "name": "Zima",
+      "source": "images/cf974d4f518b42ae-Zima.png",
+      "crop": [
+        -40,
+        -81,
+        746,
+        916
+      ],
+      "file": "cards/K0JX.png",
+      "thumbnail": [
+        192,
+        75,
+        308
+      ]
+    },
+    "I0PA": {
+      "name": "Blue Poison",
+      "source": "images/9b77abc2170f63db-Blue_Poison.png",
+      "crop": [
+        -31,
+        -60,
+        597,
+        733
+      ],
+      "file": "cards/I0PA.png",
+      "thumbnail": [
+        228,
+        70,
+        324
+      ]
+    },
+    "R4ZR": {
+      "name": "Warfarin",
+      "source": "images/377e4a892b7a1b09-Warfarin.png",
+      "crop": [
+        312,
+        -61,
+        597,
+        733
+      ],
+      "file": "cards/R4ZR.png",
+      "thumbnail": [
+        180,
+        77,
+        358
+      ]
+    },
+    "VB5X": {
+      "name": "Platinum",
+      "source": "images/b017de0b4778bb32-Platinum.png",
+      "crop": [
+        134,
+        -75,
+        779,
+        956
+      ],
+      "file": "cards/VB5X.png",
+      "thumbnail": [
+        179,
+        65,
+        306
+      ]
+    },
+    "EP1D": {
+      "name": "Silence",
+      "source": "images/1dd3b67df94b83f1-Silence.png",
+      "crop": [
+        -11,
+        -62,
+        634,
+        778
+      ],
+      "file": "cards/EP1D.png",
+      "thumbnail": [
+        250,
+        66,
+        305
+      ]
+    },
+    "NU5Y": {
+      "name": "Pramanix",
+      "source": "images/9f9f945b8e4f3230-Pramanix.png",
+      "crop": [
+        51,
+        -78,
+        684,
+        840
+      ],
+      "file": "cards/NU5Y.png",
+      "thumbnail": [
+        213,
+        79,
+        324
+      ]
+    },
+    "AJU4": {
+      "name": "Astesia",
+      "source": "images/129d39e937b323c9-Astesia.png",
+      "crop": [
+        137,
+        -79,
+        662,
+        813
+      ],
+      "file": "cards/AJU4.png",
+      "thumbnail": [
+        169,
+        81,
+        335
+      ]
+    },
+    "YX6K": {
+      "name": "Windscoot",
+      "source": "images/8bd5e936681f327d-Windscoot.png",
+      "crop": [
+        30,
+        -78,
+        750,
+        921
+      ],
+      "file": "cards/YX6K.png",
+      "thumbnail": [
+        181,
+        70,
+        328
+      ],
+      "ribbonOffset": 42
+    },
+    "MXF7": {
+      "name": "Contrail",
+      "source": "images/a92a64c6fcd29548-Contrail.png",
+      "crop": [
+        18,
+        -64,
+        616,
+        756
+      ],
+      "file": "cards/MXF7.png",
+      "thumbnail": [
+        194,
+        68,
+        318
+      ],
+      "ribbonRight": true
+    },
+    "3XUV": {
+      "name": "Caper",
+      "source": "images/ba2bb4441faa8a1c-Caper.png",
+      "crop": [
+        43,
+        -62,
+        625,
+        767
+      ],
+      "file": "cards/3XUV.png",
+      "thumbnail": [
+        190,
+        188,
+        320
+      ],
+      "ribbonOffset": 150
+    },
+    "OZ1L": {
+      "name": "Humus",
+      "source": "images/e6ebaff63c641bbe-Humus.png",
+      "crop": [
+        471,
+        32,
+        1030,
+        1265
+      ],
+      "file": "cards/OZ1L.png",
+      "thumbnail": [
+        229,
+        101,
+        305
+      ],
+      "ribbonRight": true
+    },
+    "U6AA": {
+      "name": "Quartz",
+      "source": "images/ff700e097011d283-Quartz.png",
+      "crop": [
+        574,
+        -79,
+        1002,
+        1230
+      ],
+      "file": "cards/U6AA.png",
+      "thumbnail": [
+        205,
+        73,
+        342
+      ]
+    },
+    "7MRH": {
+      "name": "Totter",
+      "source": "images/b084b1a3e67d29d7-Totter.png",
+      "crop": [
+        507,
+        -114,
+        1066,
+        1309
+      ],
+      "file": "cards/7MRH.png",
+      "thumbnail": [
+        216,
+        77,
+        318
+      ]
+    },
+    "8TCA": {
+      "name": "Luo Xiaohei",
+      "source": "images/c839f140d214ed5c-Luo_Xiaohei.png",
+      "crop": [
+        273,
+        239,
+        407,
+        500
+      ],
+      "file": "cards/8TCA.png",
+      "thumbnail": [
+        161,
+        48,
+        397
+      ],
+      "ribbonOffset": 47
+    },
+    "PVR2": {
+      "name": "Pudding",
+      "source": "images/581e7b871a8b1c5f-Pudding.png",
+      "crop": [
+        27,
+        67,
+        560,
+        688
+      ],
+      "file": "cards/PVR2.png",
+      "thumbnail": [
+        181,
+        93,
+        342
+      ]
+    },
+    "4ZCG": {
+      "name": "Roberta",
+      "source": "images/7182bced85dcacb2-Roberta.png",
+      "crop": [
+        578,
+        -21,
+        952,
+        1169
+      ],
+      "file": "cards/4ZCG.png",
+      "thumbnail": [
+        171,
+        78,
+        362
+      ]
+    },
+    "5HQD": {
+      "name": "Indigo",
+      "source": "images/a4fcc1365f87ec50-Indigo.png",
+      "crop": [
+        -48,
+        -12,
+        628,
+        771
+      ],
+      "file": "cards/5HQD.png",
+      "thumbnail": [
+        213,
+        148,
+        304
+      ],
+      "ribbonOffset": 55
+    },
+    "CSL5": {
+      "name": "Beanstalk",
+      "source": "images/1fc4f338b16df8fb-Beanstalk.png",
+      "crop": [
+        -18,
+        -60,
+        596,
+        732
+      ],
+      "file": "cards/CSL5.png",
+      "thumbnail": [
+        211,
+        75,
+        311
+      ],
+      "ribbonOffset": 40
+    },
+    "PRO3": {
+      "name": "Pinecone",
+      "source": "images/891c373b272684f4-Pinecone.png",
+      "crop": [
+        162,
+        -11,
+        634,
+        778
+      ],
+      "file": "cards/PRO3.png",
+      "thumbnail": [
+        244,
+        73,
+        302
+      ],
+      "ribbonRight": true
+    },
+    "BZ6N": {
+      "name": "Purestream",
+      "source": "images/d7ea0933a5813c18-Purestream.png",
+      "crop": [
+        -53,
+        -71,
+        666,
+        818
+      ],
+      "file": "cards/BZ6N.png",
+      "thumbnail": [
+        182,
+        117,
+        306
+      ],
+      "ribbonOffset": 61
+    },
+    "A1MW": {
+      "name": "Bubble",
+      "source": "images/17f4302f0f977ba3-Bubble.png",
+      "crop": [
+        -90,
+        -40,
+        549,
+        674
+      ],
+      "file": "cards/A1MW.png",
+      "thumbnail": [
+        148,
+        126,
+        308
+      ],
+      "ribbonOffset": 70,
+      "ribbonRight": true
+    },
+    "A9IO": {
+      "name": "Arene",
+      "source": "images/ba05e5b4d5dd849c-Arene.png",
+      "crop": [
+        -11,
+        -84,
+        795,
+        976
+      ],
+      "file": "cards/A9IO.png",
+      "thumbnail": [
+        253,
+        73,
+        297
+      ],
+      "ribbonOffset": 94
+    },
+    "POV6": {
+      "name": "Aciddrop",
+      "source": "images/efdb1aff95991d77-Aciddrop.png",
+      "crop": [
+        222,
+        -35,
+        546,
+        670
+      ],
+      "file": "cards/POV6.png",
+      "thumbnail": [
+        189,
+        78,
+        358
+      ],
+      "ribbonOffset": 42
+    },
+    "LX9J": {
+      "name": "Jaye",
+      "source": "images/bcd0ae3c2de15041-Jaye.png",
+      "crop": [
+        -55,
+        -64,
+        577,
+        708
+      ],
+      "file": "cards/LX9J.png",
+      "thumbnail": [
+        179,
+        75,
+        346
+      ]
+    },
+    "GI4D": {
+      "name": "Cutter",
+      "source": "images/d90197c90ab0fd1c-Cutter.png",
+      "crop": [
+        138,
+        -62,
+        572,
+        702
+      ],
+      "file": "cards/GI4D.png",
+      "thumbnail": [
+        206,
+        73,
+        338
+      ]
+    },
+    "RAN0": {
+      "name": "Click",
+      "source": "images/fec8ce7e60a411a0-Click.png",
+      "crop": [
+        240,
+        5,
+        620,
+        761
+      ],
+      "file": "cards/RAN0.png",
+      "thumbnail": [
+        265,
+        74,
+        302
+      ]
+    },
+    "6JUS": {
+      "name": "Podenco",
+      "source": "images/3fa84cd8bd2821b4-Podenco.png",
+      "crop": [
+        232,
+        -63,
+        571,
+        701
+      ],
+      "file": "cards/6JUS.png",
+      "thumbnail": [
+        186,
+        74,
+        346
+      ]
+    },
+    "2AAH": {
+      "name": "Utage",
+      "source": "images/b24f43ccb6263ef6-Utage.png",
+      "crop": [
+        -33,
+        -68,
+        584,
+        717
+      ],
+      "file": "cards/2AAH.png",
+      "thumbnail": [
+        196,
+        80,
+        328
+      ]
+    },
+    "T2GF": {
+      "name": "Ambriel",
+      "source": "images/ddf8dcf045ad1ac5-Ambriel.png",
+      "crop": [
+        -50,
+        -81,
+        827,
+        1015
+      ],
+      "file": "cards/T2GF.png",
+      "thumbnail": [
+        180,
+        76,
+        315
+      ]
+    },
+    "5STV": {
+      "name": "Gummy",
+      "source": "images/4a51ee8a6942a88b-Gummy.png",
+      "crop": [
+        62,
+        -76,
+        733,
+        900
+      ],
+      "file": "cards/5STV.png",
+      "thumbnail": [
+        168,
+        73,
+        338
+      ],
+      "ribbonOffset": 55
+    },
+    "J9JZ": {
+      "name": "Mousse",
+      "source": "images/44fe11c217884c38-Mousse.png",
+      "crop": [
+        -19,
+        -23,
+        603,
+        740
+      ],
+      "file": "cards/J9JZ.png",
+      "thumbnail": [
+        180,
+        87,
+        358
+      ]
+    },
+    "S3ST": {
+      "name": "Gravel",
+      "source": "images/4e9c3eaeba751851-Gravel.png",
+      "crop": [
+        148,
+        -62,
+        558,
+        685
+      ],
+      "file": "cards/S3ST.png",
+      "thumbnail": [
+        183,
+        76,
+        354
+      ]
+    },
+    "BT5U": {
+      "name": "Gitano",
+      "source": "images/86611c5b5e2f822e-Gitano.png",
+      "crop": [
+        32,
+        -81,
+        644,
+        791
+      ],
+      "file": "cards/BT5U.png",
+      "thumbnail": [
+        175,
+        86,
+        354
+      ],
+      "ribbonOffset": 46
+    },
+    "RRK7": {
+      "name": "Dobermann",
+      "source": "images/f8ab58e65f65b7f6-Dobermann.png",
+      "crop": [
+        -56,
+        -77,
+        610,
+        749
+      ],
+      "file": "cards/RRK7.png",
+      "thumbnail": [
+        191,
+        86,
+        354
+      ],
+      "ribbonRight": true
+    },
+    "VDW4": {
+      "name": "Frostleaf",
+      "source": "images/02bf9d86c140f188-Frostleaf.png",
+      "crop": [
+        -40,
+        144,
+        680,
+        835
+      ],
+      "file": "cards/VDW4.png",
+      "thumbnail": [
+        183,
+        93,
+        311
+      ]
+    },
+    "Z2LD": {
+      "name": "Courier",
+      "source": "images/28cc65139190f36a-Courier.png",
+      "crop": [
+        66,
+        -70,
+        693,
+        851
+      ],
+      "file": "cards/Z2LD.png",
+      "thumbnail": [
+        187,
+        75,
+        305
+      ],
+      "ribbonOffset": 108
+    },
+    "YOZ4": {
+      "name": "Cuora",
+      "source": "images/0424caf567f8c25c-Cuora.png",
+      "crop": [
+        161,
+        -78,
+        740,
+        909
+      ],
+      "file": "cards/YOZ4.png",
+      "thumbnail": [
+        244,
+        73,
+        302
+      ],
+      "ribbonRight": true
+    },
+    "4XGS": {
+      "name": "Vigna",
+      "source": "images/72c48256de7c44b3-Vigna.png",
+      "crop": [
+        172,
+        -68,
+        707,
+        868
+      ],
+      "file": "cards/4XGS.png",
+      "thumbnail": [
+        181,
+        71,
+        328
+      ]
+    },
+    "2PBI": {
+      "name": "Shirayuki",
+      "source": "images/c7e5f5173a0380c5-Shirayuki.png",
+      "crop": [
+        -126,
+        -74,
+        620,
+        761
+      ],
+      "file": "cards/2PBI.png",
+      "thumbnail": [
+        152,
+        82,
+        338
+      ]
+    },
+    "YB5K": {
+      "name": "Shaw",
+      "source": "images/4e2344873b00781f-Shaw.png",
+      "crop": [
+        -3,
+        -67,
+        685,
+        841
+      ],
+      "file": "cards/YB5K.png",
+      "thumbnail": [
+        208,
+        68,
+        318
+      ],
+      "ribbonRight": true
+    },
+    "7PDI": {
+      "name": "Gavial",
+      "source": "images/d774227e376839f2-Gavial.png",
+      "crop": [
+        157,
+        -71,
+        667,
+        819
+      ],
+      "file": "cards/7PDI.png",
+      "thumbnail": [
+        193,
+        92,
+        305
+      ]
+    },
+    "D8DE": {
+      "name": "Perfumer",
+      "source": "images/40442a4ce1d40679-Perfumer.png",
+      "crop": [
+        338,
+        -24,
+        647,
+        794
+      ],
+      "file": "cards/D8DE.png",
+      "thumbnail": [
+        216,
+        73,
+        302
+      ],
+      "ribbonOffset": 89,
+      "ribbonRight": true
+    },
+    "L6DI": {
+      "name": "Jessica",
+      "source": "images/5bfcc07d468e83b9-Jessica.png",
+      "crop": [
+        -94,
+        -69,
+        601,
+        738
+      ],
+      "file": "cards/L6DI.png",
+      "thumbnail": [
+        163,
+        78,
+        362
+      ]
+    },
+    "JXJ7": {
+      "name": "Matterhorn",
+      "source": "images/679bc4dd0633c0e4-Matterhorn.png",
+      "crop": [
+        34,
+        -67,
+        621,
+        762
+      ],
+      "file": "cards/JXJ7.png",
+      "thumbnail": [
+        186,
+        71,
+        331
+      ]
+    },
+    "6DVU": {
+      "name": "Ethan",
+      "source": "images/1133567d67ea6ed5-Ethan.png",
+      "crop": [
+        -77,
+        -77,
+        665,
+        816
+      ],
+      "file": "cards/6DVU.png",
+      "thumbnail": [
+        213,
+        79,
+        325
+      ],
+      "ribbonRight": true
+    },
+    "S2GM": {
+      "name": "Sussurro",
+      "source": "images/8d2cc94a1305d043-Sussurro.png",
+      "crop": [
+        71,
+        -78,
+        734,
+        901
+      ],
+      "file": "cards/S2GM.png",
+      "thumbnail": [
+        195,
+        74,
+        302
+      ]
+    },
+    "2GQR": {
+      "name": "Myrtle",
+      "source": "images/0b9ca4bc32dc44b3-Myrtle.png",
+      "crop": [
+        174,
+        186,
+        566,
+        695
+      ],
+      "file": "cards/2GQR.png",
+      "thumbnail": [
+        174,
+        73,
+        342
+      ],
+      "ribbonOffset": 81
+    },
+    "AE2K": {
+      "name": "Spot",
+      "source": "images/97172d4e6aeea5e3-Spot.png",
+      "crop": [
+        186,
+        -61,
+        698,
+        857
+      ],
+      "file": "cards/AE2K.png",
+      "thumbnail": [
+        179,
+        77,
+        318
+      ],
+      "ribbonOffset": 45
+    },
+    "FXD7": {
+      "name": "Catapult",
+      "source": "images/45c18f2a94717ec6-Catapult.png",
+      "crop": [
+        18,
+        -76,
+        679,
+        834
+      ],
+      "file": "cards/FXD7.png",
+      "thumbnail": [
+        209,
+        76,
+        315
+      ]
+    },
+    "ZQ8O": {
+      "name": "Midnight",
+      "source": "images/554f545f0d61eda8-Midnight.png",
+      "crop": [
+        -33,
+        -85,
+        742,
+        911
+      ],
+      "file": "cards/ZQ8O.png",
+      "thumbnail": [
+        230,
+        77,
+        318
+      ],
+      "ribbonOffset": 86
+    },
+    "2UXP": {
+      "name": "Fang",
+      "source": "images/dff44654fa13b47e-Fang.png",
+      "crop": [
+        152,
+        -73,
+        721,
+        885
+      ],
+      "file": "cards/2UXP.png",
+      "thumbnail": [
+        213,
+        70,
+        324
+      ]
+    },
+    "GE4Y": {
+      "name": "Adnachiel",
+      "source": "images/6450921494d47c7c-Adnachiel.png",
+      "crop": [
+        -60,
+        -29,
+        674,
+        828
+      ],
+      "file": "cards/GE4Y.png",
+      "thumbnail": [
+        223,
+        99,
+        302
+      ],
+      "ribbonRight": true
+    },
+    "CD5E": {
+      "name": "Vanilla",
+      "source": "images/595f370b312da7fc-Vanilla.png",
+      "crop": [
+        310,
+        -82,
+        768,
+        943
+      ],
+      "file": "cards/CD5E.png",
+      "thumbnail": [
+        259,
+        72,
+        299
+      ]
+    },
+    "OA3V": {
+      "name": "Beagle",
+      "source": "images/00de910e1e3cbcd5-Beagle.png",
+      "crop": [
+        32,
+        -90,
+        860,
+        1056
+      ],
+      "file": "cards/OA3V.png",
+      "thumbnail": [
+        188,
+        74,
+        302
+      ],
+      "ribbonRight": true
+    },
+    "WM1T": {
+      "name": "Steward",
+      "source": "images/522354ce6526fe96-Steward.png",
+      "crop": [
+        -57,
+        -82,
+        655,
+        804
+      ],
+      "file": "cards/WM1T.png",
+      "thumbnail": [
+        208,
+        86,
+        354
+      ]
+    },
+    "FU2I": {
+      "name": "Kroos",
+      "source": "images/2e545933d7d17a94-Kroos.png",
+      "crop": [
+        -108,
+        -87,
+        788,
+        967
+      ],
+      "file": "cards/FU2I.png",
+      "thumbnail": [
+        173,
+        76,
+        315
+      ],
+      "ribbonOffset": 68
+    },
+    "YQ4O": {
+      "name": "Lava",
+      "source": "images/8a19fec592b8dfcd-Lava.png",
+      "crop": [
+        -110,
+        -65,
+        604,
+        742
+      ],
+      "file": "cards/YQ4O.png",
+      "thumbnail": [
+        167,
+        80,
+        370
+      ]
+    },
+    "OUO7": {
+      "name": "Cardigan",
+      "source": "images/936ace4d736f5192-Cardigan.png",
+      "crop": [
+        -33,
+        -74,
+        726,
+        891
+      ],
+      "file": "cards/OUO7.png",
+      "thumbnail": [
+        188,
+        70,
+        328
+      ],
+      "ribbonOffset": 76
+    },
+    "H6AT": {
+      "name": "Hibiscus",
+      "source": "images/720618c3661cd2e9-Hibiscus.png",
+      "crop": [
+        -85,
+        -54,
+        635,
+        780
+      ],
+      "file": "cards/H6AT.png",
+      "thumbnail": [
+        171,
+        84,
+        346
+      ],
+      "ribbonOffset": 34
+    },
+    "SEZ1": {
+      "name": "Ansel",
+      "source": "images/109c988571f00d91-Ansel.png",
+      "crop": [
+        -68,
+        -70,
+        593,
+        728
+      ],
+      "file": "cards/SEZ1.png",
+      "thumbnail": [
+        165,
+        79,
+        371
+      ],
+      "ribbonOffset": 97
+    },
+    "8UMB": {
+      "name": "Orchid",
+      "source": "images/6ecf63802bc771cc-Orchid.png",
+      "crop": [
+        -52,
+        -68,
+        615,
+        755
+      ],
+      "file": "cards/8UMB.png",
+      "thumbnail": [
+        175,
+        76,
+        354
+      ]
+    },
+    "5XWF": {
+      "name": "Plume",
+      "source": "images/ea758c043e6ab857-Plume.png",
+      "crop": [
+        65,
+        61,
+        697,
+        856
+      ],
+      "file": "cards/5XWF.png",
+      "thumbnail": [
+        190,
+        92,
+        338
+      ]
+    },
+    "5LCC": {
+      "name": "Melantha",
+      "source": "images/c32100f0bd36a200-Melantha.png",
+      "crop": [
+        -27,
+        -68,
+        611,
+        750
+      ],
+      "file": "cards/5LCC.png",
+      "thumbnail": [
+        217,
+        75,
+        350
+      ],
+      "ribbonOffset": 80
+    },
+    "CEH9": {
+      "name": "Popukar",
+      "source": "images/9a7907323c7cfd0c-Popukar.png",
+      "crop": [
+        259,
+        -55,
+        693,
+        851
+      ],
+      "file": "cards/CEH9.png",
+      "thumbnail": [
+        242,
+        76,
+        308
+      ],
+      "ribbonRight": true
+    },
+    "2WJK": {
+      "name": "Yato",
+      "source": "images/ea75093d594fd974-Yato.png",
+      "crop": [
+        2,
+        -80,
+        667,
+        819
+      ],
+      "file": "cards/2WJK.png",
+      "thumbnail": [
+        207,
+        82,
+        338
+      ]
+    },
+    "6CFC": {
+      "name": "Noir Corne",
+      "source": "images/b49b65063190c12c-Noir_Corne.png",
+      "crop": [
+        -7,
+        -76,
+        680,
+        835
+      ],
+      "file": "cards/6CFC.png",
+      "thumbnail": [
+        225,
+        75,
+        311
+      ]
+    },
+    "EG6P": {
+      "name": "12F",
+      "source": "images/f9a17693db9ffde4-12F.png",
+      "crop": [
+        13,
+        -79,
+        687,
+        843
+      ],
+      "file": "cards/EG6P.png",
+      "thumbnail": [
+        165,
+        77,
+        358
+      ]
+    },
+    "P3DW": {
+      "name": "Rangers",
+      "source": "images/c30135415162ce1c-Rangers.png",
+      "crop": [
+        -31,
+        -72,
+        694,
+        852
+      ],
+      "file": "cards/P3DW.png",
+      "thumbnail": [
+        187,
+        71,
+        331
+      ]
+    },
+    "6ADQ": {
+      "name": "Durin",
+      "source": "images/33302e8553da6517-Durin.png",
+      "crop": [
+        -20,
+        -88,
+        648,
+        796
+      ],
+      "file": "cards/6ADQ.png",
+      "thumbnail": [
+        199,
+        63,
+        310
+      ]
+    },
+    "4YKU": {
+      "name": "CONFESS-47",
+      "source": "images/62fe215507e963b5-CONFESS-47.png",
+      "crop": [
+        -59,
+        -425,
+        2136,
+        2623
+      ],
+      "file": "cards/4YKU.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 135
+    },
+    "2BLH": {
+      "name": "PhonoR-0",
+      "source": "images/9dbad002f6a622e1-PhonoR-0.png",
+      "crop": [
+        -86,
+        -90,
+        870,
+        1068
+      ],
+      "file": "cards/2BLH.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 120
+    },
+    "1LLT": {
+      "name": "Friston-3",
+      "source": "images/1bab353607aa7cae-Friston-3.png",
+      "crop": [
+        7,
+        -293,
+        2123,
+        2607
+      ],
+      "file": "cards/1LLT.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 156
+    },
+    "ONZ3": {
+      "name": "Terra Research Commission",
+      "source": "https://arknights.wiki.gg/images/Terra_Research_Commission.png",
+      "crop": [
+        106,
+        -429,
+        2013,
+        2472
+      ],
+      "file": "cards/ONZ3.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 188,
+      "ribbonRight": true
+    },
+    "LB0R": {
+      "name": "Justice Knight",
+      "source": "images/3a98b4d99bbc6a6f-Justice_Knight.png",
+      "crop": [
+        -42,
+        -121,
+        919,
+        1128
+      ],
+      "file": "cards/LB0R.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 121
+    },
+    "6SCC": {
+      "name": "THRM-EX",
+      "source": "images/c5b4a73ecce7bf0c-THRM-EX.png",
+      "crop": [
+        53,
+        -133,
+        962,
+        1181
+      ],
+      "file": "cards/6SCC.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 145
+    },
+    "7JCK": {
+      "name": "Lancet-2",
+      "source": "images/4792b0a1e15a9a3e-Lancet-2.png",
+      "crop": [
+        -19,
+        -187,
+        1084,
+        1331
+      ],
+      "file": "cards/7JCK.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 128
+    },
+    "L5IC": {
+      "name": "Castle-3",
+      "source": "images/1ae1455c889798a0-Castle-3.png",
+      "crop": [
+        -13,
+        -187,
+        1073,
+        1317
+      ],
+      "file": "cards/L5IC.png",
+      "thumbnail": [
+        0,
+        60,
+        720
+      ],
+      "ribbonOffset": 109
+    },
+    "GB6A": {
+      "name": "U-Official",
+      "source": "images/3d39c3e8f1b9c2d7-U-Official.png",
+      "crop": [
+        408,
+        -7,
+        1189,
+        1460
+      ],
+      "file": "cards/GB6A.png",
+      "thumbnail": [
+        187,
+        127,
+        305
+      ],
+      "ribbonOffset": 74
+    }
+  }
+}

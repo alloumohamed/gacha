@@ -1,6 +1,11 @@
 # Arknights portraits for YukiBot
 
-The [roster](arkn.json) contains 181 operators. Each ID maps to a transparent 4∶5 PNG under [portraits](portraits). YukiBot uses the same portrait for the pull card, inventory and thumbnail. [Faction emblems](factions) and [card graphics](ui) are separate.
+The [roster](arkn.json) contains 181 operators. Each operator has two images, both named by ID.
+
+- `arkn inv` uses the close-up [inventory portraits](portraits) in 4∶5 format.
+- `arkn pull` and `arkn show` use [wider card artwork](cards) framed to include more of the pose and the items in hand. The square thumbnail comes from the same card image.
+
+The [faction emblems](factions) and [interface graphics](ui) are separate.
 
 | Rarity | Operators |
 | --- | ---: |
@@ -11,7 +16,9 @@ The [roster](arkn.json) contains 181 operators. Each ID maps to a transparent 4�
 | 2★ | 5 |
 | 1★ | 9 |
 
-[Crop coordinates](portrait-crops.json) give the original image and a hand-adjusted rectangle for each operator. The rectangle uses pixel offsets from the top left, followed by width and height. Transparent padding preserves the headroom where the source ends at the edge of the artwork. The export keeps the original resolution up to 800 × 1000 pixels.
+[Inventory crop coordinates](portrait-crops.json) and [card crop coordinates](card-crops.json) give the source image and a hand-adjusted rectangle for each operator. The rectangle uses pixel offsets from the top left followed by width and height. Transparent padding preserves headroom at the edges of the source. The export keeps the original resolution up to 800 × 1000 pixels for portraits and 900 pixels wide for cards.
+
+The card file also records the square thumbnail and optional name ribbon adjustments in the 720 × 884 artwork area. Virtuosa uses her alternate concert artwork on the card.
 
 [The manifest](manifest.json) records the size and SHA-256 digest of every PNG. When updating portraits, refresh the manifest and the matching revision in YukiBot.
 
