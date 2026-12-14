@@ -1,0 +1,3260 @@
+[
+  {
+    "id": "GA5G",
+    "name": "Haruka",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Abjurer"
+    },
+    "faction": "Higashi",
+    "event": "Ato",
+    "release": "2026-01-16",
+    "limited": false,
+    "birthdate": "October 10th",
+    "illustrator": "温泉瓜",
+    "portrait": "portraits/GA5G.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "HV2X",
+    "name": "Tragodia",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Ritualist"
+    },
+    "faction": "Victoria",
+    "event": "Act or Die",
+    "release": "2025-11-13",
+    "limited": false,
+    "birthdate": "January 19th",
+    "illustrator": "Skade",
+    "portrait": "portraits/HV2X.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "1VWA",
+    "name": "Lemuen",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Deadeye"
+    },
+    "faction": "Laterano",
+    "event": "The Masses' Travels",
+    "release": "2025-10-14",
+    "limited": false,
+    "birthdate": "May 21st",
+    "illustrator": "IRIS_口艺",
+    "portrait": "portraits/1VWA.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "BEZ1",
+    "name": "Sankta Miksaparato",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Sentry Protector"
+    },
+    "faction": "Laterano",
+    "event": "The Masses' Travels",
+    "release": "2025-10-14",
+    "limited": false,
+    "birthdate": "December 26th",
+    "illustrator": "九日九号 (original design by Skade)",
+    "portrait": "portraits/BEZ1.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "F5JR",
+    "name": "Mon3tr",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Chain"
+    },
+    "faction": "Rhodes Island",
+    "event": "Dissociative Recombination",
+    "release": "2025-09-16",
+    "limited": false,
+    "birthdate": "July 25th",
+    "illustrator": "伍秋秋秋秋",
+    "portrait": "portraits/F5JR.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "9AOZ",
+    "name": "Entelechia",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Reaper"
+    },
+    "faction": "Rhodes Island",
+    "event": "See You Soon",
+    "release": "2025-08-07",
+    "limited": false,
+    "birthdate": "December 31st",
+    "illustrator": "Ask",
+    "portrait": "portraits/9AOZ.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "Z9EK",
+    "name": "Yu",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Primal Protector"
+    },
+    "faction": "Sui",
+    "event": "Such is the Joy of Our Reunion",
+    "release": "2025-07-17",
+    "limited": true,
+    "birthdate": "December 12th",
+    "illustrator": "一千",
+    "portrait": "portraits/Z9EK.png",
+    "factionIcon": "factions/Sui.png"
+  },
+  {
+    "id": "V2RO",
+    "name": "Crownslayer",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Executor"
+    },
+    "faction": "Rhodes Island",
+    "event": "I Portatori dei Velluti",
+    "release": "2025-04-24",
+    "limited": false,
+    "birthdate": "July 22nd",
+    "illustrator": "海猫络合物 (original design) 直立行走 (Operator art)",
+    "portrait": "portraits/V2RO.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "8TVP",
+    "name": "Vulpisfoglia",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Siracusa",
+    "event": "I Portatori dei Velluti",
+    "release": "2025-04-24",
+    "limited": false,
+    "birthdate": "September 8th",
+    "illustrator": "轟将",
+    "portrait": "portraits/8TVP.png",
+    "factionIcon": "factions/Siracusa.png"
+  },
+  {
+    "id": "YOA7",
+    "name": "Vina Victoria",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Arts Fighter"
+    },
+    "faction": "Victoria",
+    "event": "Ending a Grand Overture",
+    "release": "2025-04-08",
+    "limited": false,
+    "birthdate": "July 10th",
+    "illustrator": "Studio Montagne (original design by Infukun) Liyu黎 (Glorious Path)",
+    "portrait": "portraits/YOA7.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "4EWJ",
+    "name": "Marcille",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Splash"
+    },
+    "faction": "Laios's Party",
+    "event": "Delicious On Terra",
+    "release": "2025-03-10",
+    "limited": true,
+    "birthdate": "April 19th",
+    "illustrator": "伍秋秋秋秋 (credited as Studio Montagne in-game)",
+    "portrait": "portraits/4EWJ.png",
+    "factionIcon": "factions/Laios_s_Party.png"
+  },
+  {
+    "id": "Z6UC",
+    "name": "Nymph",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Primal"
+    },
+    "faction": "Rhodes Island",
+    "event": "A Kazdelian Rescue",
+    "release": "2025-02-07",
+    "limited": false,
+    "birthdate": "August 31st",
+    "illustrator": "YUJI",
+    "portrait": "portraits/Z6UC.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "NT9Q",
+    "name": "Ulpianus",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Crusher"
+    },
+    "faction": "Abyssal Hunters",
+    "event": "Path of Life",
+    "release": "2024-12-03",
+    "limited": false,
+    "birthdate": "April 13th",
+    "illustrator": "Skade",
+    "portrait": "portraits/NT9Q.png",
+    "factionIcon": "factions/Abyssal_Hunters.png"
+  },
+  {
+    "id": "Z9OS",
+    "name": "Logos",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Elite Op",
+    "event": "Absolved Will Be the Seekers",
+    "release": "2024-10-31",
+    "limited": false,
+    "birthdate": "September 5th",
+    "illustrator": "Skade",
+    "portrait": "portraits/Z9OS.png",
+    "factionIcon": "factions/Elite_Op.png"
+  },
+  {
+    "id": "0KYT",
+    "name": "Wiš'adel",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Flinger"
+    },
+    "faction": "Babel",
+    "event": "Absolved Will Be the Seekers",
+    "release": "2024-10-31",
+    "limited": true,
+    "birthdate": "Claims to have forgotten",
+    "illustrator": "Liduke 板板 (Supernova)",
+    "portrait": "portraits/0KYT.png",
+    "factionIcon": "factions/Babel.png"
+  },
+  {
+    "id": "F0ID",
+    "name": "Civilight Eterna",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Bard"
+    },
+    "faction": "Rhodes Island",
+    "event": "Absolved Will Be the Seekers",
+    "release": "2024-10-31",
+    "limited": false,
+    "birthdate": "July 11th",
+    "illustrator": "Chuzenji",
+    "portrait": "portraits/F0ID.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "CT9X",
+    "name": "Ascalon",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Ambusher"
+    },
+    "faction": "S.W.E.E.P.",
+    "event": "Babel",
+    "release": "2024-10-10",
+    "limited": false,
+    "birthdate": "Unknown",
+    "illustrator": "Cenm0",
+    "portrait": "portraits/CT9X.png",
+    "factionIcon": "factions/S.W.E.E.P..png"
+  },
+  {
+    "id": "YXL3",
+    "name": "Ela",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Trapmaster"
+    },
+    "faction": "Team Rainbow",
+    "event": "Operation Lucent Arrowhead",
+    "release": "2024-09-05",
+    "limited": true,
+    "birthdate": "November 8th",
+    "illustrator": "〇亻 (credited as \"Ubisoft\" in-game)",
+    "portrait": "portraits/YXL3.png",
+    "factionIcon": "factions/Team_Rainbow.png"
+  },
+  {
+    "id": "8TZV",
+    "name": "Shu",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Guardian"
+    },
+    "faction": "Sui",
+    "event": "Here A People Sows",
+    "release": "2024-07-31",
+    "limited": true,
+    "birthdate": "June 6th",
+    "illustrator": "IRIS_口艺",
+    "portrait": "portraits/8TZV.png",
+    "factionIcon": "factions/Sui.png"
+  },
+  {
+    "id": "KK0Z",
+    "name": "Ray",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Hunter"
+    },
+    "faction": "Rim Billiton",
+    "event": "To the Grinning Valley",
+    "release": "2024-07-09",
+    "limited": false,
+    "birthdate": "July 14th",
+    "illustrator": "Cenm0",
+    "portrait": "portraits/KK0Z.png",
+    "factionIcon": "factions/Rim_Billiton.png"
+  },
+  {
+    "id": "UC3U",
+    "name": "Degenbrecher",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Swordmaster"
+    },
+    "faction": "Karlan Trade",
+    "event": "The Rides to Lake Silberneherze",
+    "release": "2024-06-21",
+    "limited": false,
+    "birthdate": "June 6th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/UC3U.png",
+    "factionIcon": "factions/Karlan_Trade.png"
+  },
+  {
+    "id": "DNC3",
+    "name": "Viviana",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Arts Fighter"
+    },
+    "faction": "Leithanien",
+    "event": "Zwillingstürme im Herbst",
+    "release": "2024-04-30",
+    "limited": false,
+    "birthdate": "July 21st",
+    "illustrator": "Chuzenji",
+    "portrait": "portraits/DNC3.png",
+    "factionIcon": "factions/Leithanien.png"
+  },
+  {
+    "id": "E3ZL",
+    "name": "Virtuosa",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Ritualist"
+    },
+    "faction": "Laterano",
+    "event": "Zwillingstürme im Herbst",
+    "release": "2024-04-30",
+    "limited": true,
+    "birthdate": "September 23rd",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/E3ZL.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "UUQ7",
+    "name": "Typhon",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Besieger"
+    },
+    "faction": "Sami",
+    "event": "The Black Forest Wills A Dream",
+    "release": "2024-02-27",
+    "limited": false,
+    "birthdate": "February 1st",
+    "illustrator": "LM7",
+    "portrait": "portraits/UUQ7.png",
+    "factionIcon": "factions/Sami.png"
+  },
+  {
+    "id": "J5XH",
+    "name": "Muelsyse",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Tactician"
+    },
+    "faction": "Rhine Lab",
+    "event": "Lone Trail",
+    "release": "2023-11-07",
+    "limited": true,
+    "birthdate": "November 3rd",
+    "illustrator": "NoriZC",
+    "portrait": "portraits/J5XH.png",
+    "factionIcon": "factions/Rhine_Lab.png"
+  },
+  {
+    "id": "T5DZ",
+    "name": "Ho'olheyak",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Columbia",
+    "event": "Lone Trail",
+    "release": "2023-11-07",
+    "limited": false,
+    "birthdate": "July 12th",
+    "illustrator": "LM7",
+    "portrait": "portraits/T5DZ.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "WGY4",
+    "name": "Ines",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Agent"
+    },
+    "faction": "Babel",
+    "event": "All Quiet Under the Thunder",
+    "release": "2023-10-24",
+    "limited": false,
+    "birthdate": "February 19th",
+    "illustrator": "Liduke (original design) 板板 (Operator art)",
+    "portrait": "portraits/WGY4.png",
+    "factionIcon": "factions/Babel.png"
+  },
+  {
+    "id": "CY2Q",
+    "name": "Qiubai",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Yan",
+    "event": "A Death in Chunfen",
+    "release": "2023-08-22",
+    "limited": false,
+    "birthdate": "May 14th",
+    "illustrator": "温泉瓜",
+    "portrait": "portraits/CY2Q.png",
+    "factionIcon": "factions/Yan.png"
+  },
+  {
+    "id": "FG8N",
+    "name": "Chongyue",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Fighter"
+    },
+    "faction": "Sui",
+    "event": "Where Vernal Winds Will Never Blow",
+    "release": "2023-07-28",
+    "limited": true,
+    "birthdate": "January 1st",
+    "illustrator": "KuroBlood",
+    "portrait": "portraits/FG8N.png",
+    "factionIcon": "factions/Sui.png"
+  },
+  {
+    "id": "J6GR",
+    "name": "Lin",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Phalanx"
+    },
+    "faction": "Lungmen",
+    "event": "Where Vernal Winds Will Never Blow",
+    "release": "2023-07-28",
+    "limited": false,
+    "birthdate": "November 9th",
+    "illustrator": "三目YYB (original design by Liduke) small_ryuzaki (Dossoles Holiday NPC)",
+    "portrait": "portraits/J6GR.png",
+    "factionIcon": "factions/Lungmen.png"
+  },
+  {
+    "id": "GRR9",
+    "name": "Penance",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Juggernaut"
+    },
+    "faction": "Siracusa",
+    "event": "IL Siracusano",
+    "release": "2023-05-23",
+    "limited": false,
+    "birthdate": "July 9th",
+    "illustrator": "IRIS_口艺",
+    "portrait": "portraits/GRR9.png",
+    "factionIcon": "factions/Siracusa.png"
+  },
+  {
+    "id": "TT9E",
+    "name": "Młynar",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Liberator"
+    },
+    "faction": "Kazimierz",
+    "event": "An Obscure Wanderer",
+    "release": "2023-03-31",
+    "limited": false,
+    "birthdate": "December 3rd",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/TT9E.png",
+    "factionIcon": "factions/Kazimierz.png"
+  },
+  {
+    "id": "Z7QY",
+    "name": "Pozëmka",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Heavyshooter"
+    },
+    "faction": "Rhodes Island",
+    "event": "Ideal City: Endless Carnival",
+    "release": "2023-01-13",
+    "limited": false,
+    "birthdate": "March 15th",
+    "illustrator": "Chuzenji",
+    "portrait": "portraits/Z7QY.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "U6TF",
+    "name": "Irene",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Swordmaster"
+    },
+    "faction": "Iberia",
+    "event": "Stultifera Navis",
+    "release": "2022-11-03",
+    "limited": false,
+    "birthdate": "January 3rd",
+    "illustrator": "aZLing4",
+    "portrait": "portraits/U6TF.png",
+    "factionIcon": "factions/Iberia.png"
+  },
+  {
+    "id": "QK2S",
+    "name": "Horn",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Fortress"
+    },
+    "faction": "Victoria",
+    "event": "Shatterpoint",
+    "release": "2022-10-19",
+    "limited": false,
+    "birthdate": "November 1st",
+    "illustrator": "m9nokuro",
+    "portrait": "portraits/QK2S.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "4IGN",
+    "name": "Fiammetta",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Artilleryman"
+    },
+    "faction": "Laterano",
+    "event": "Guide Ahead",
+    "release": "2022-09-16",
+    "limited": false,
+    "birthdate": "April 3rd",
+    "illustrator": "幻象黑兔 三目YYB (Divine Oath) 嘎嘎人 (Judgment Day)",
+    "portrait": "portraits/4IGN.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "D4LC",
+    "name": "Goldenglow",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Mech-Accord"
+    },
+    "faction": "Victoria",
+    "event": "A Light Spark in Darkness",
+    "release": "2022-08-18",
+    "limited": false,
+    "birthdate": "January 7th",
+    "illustrator": "Namie",
+    "portrait": "portraits/D4LC.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "NF7C",
+    "name": "Ling",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Summoner"
+    },
+    "faction": "Sui",
+    "event": "Invitation to Wine",
+    "release": "2022-07-29",
+    "limited": true,
+    "birthdate": "March 3rd",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/NF7C.png",
+    "factionIcon": "factions/Sui.png"
+  },
+  {
+    "id": "N6AF",
+    "name": "Mizuki",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Ambusher"
+    },
+    "faction": "Higashi",
+    "event": "Dossoles Holiday",
+    "release": "2022-01-14",
+    "limited": false,
+    "birthdate": "March 22nd",
+    "illustrator": "Namie",
+    "portrait": "portraits/N6AF.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "RN2K",
+    "name": "Gladiia",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Hookmaster"
+    },
+    "faction": "Abyssal Hunters",
+    "event": "Under Tides",
+    "release": "2021-10-21",
+    "limited": false,
+    "birthdate": "November 6th",
+    "illustrator": "Chuzenji",
+    "portrait": "portraits/RN2K.png",
+    "factionIcon": "factions/Abyssal_Hunters.png"
+  },
+  {
+    "id": "RJ3T",
+    "name": "Kal'tsit",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Rhodes Island",
+    "event": "Under Tides",
+    "release": "2021-10-21",
+    "limited": false,
+    "birthdate": "Undisclosed",
+    "illustrator": "海猫络合物 (original design) 唯@W (Operator art) 红色彗星 (Remnant) 伍秋秋秋秋 (The Remains of Time)",
+    "portrait": "portraits/RJ3T.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "F2KT",
+    "name": "Ash",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Team Rainbow",
+    "event": "Operation Originium Dust",
+    "release": "2021-08-18",
+    "limited": true,
+    "birthdate": "December 24th",
+    "illustrator": "m9nokuro (credited as \"Ubisoft\" in-game)",
+    "portrait": "portraits/F2KT.png",
+    "factionIcon": "factions/Team_Rainbow.png"
+  },
+  {
+    "id": "6HWL",
+    "name": "Saga",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Higashi",
+    "event": "Who is Real",
+    "release": "2021-07-30",
+    "limited": false,
+    "birthdate": "December 31st",
+    "illustrator": "多元菌",
+    "portrait": "portraits/6HWL.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "2CGV",
+    "name": "Dusk",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Splash"
+    },
+    "faction": "Sui",
+    "event": "Who is Real",
+    "release": "2021-07-30",
+    "limited": true,
+    "birthdate": "November 11th",
+    "illustrator": "幻象黑兔 Studio Montagne (Hazy Jade)",
+    "portrait": "portraits/2CGV.png",
+    "factionIcon": "factions/Sui.png"
+  },
+  {
+    "id": "5XCM",
+    "name": "Mountain",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Fighter"
+    },
+    "faction": "Columbia",
+    "event": "Mansfield Break",
+    "release": "2021-06-22",
+    "limited": false,
+    "birthdate": "July 16th",
+    "illustrator": "WincalBlanke",
+    "portrait": "portraits/5XCM.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "MT0P",
+    "name": "Mudrock",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Juggernaut"
+    },
+    "faction": "Rhodes Island",
+    "event": "Fan Appreciation Event",
+    "release": "2021-04-30",
+    "limited": false,
+    "birthdate": "September 21st",
+    "illustrator": "m9nokuro Studio Montagne (Rubble)",
+    "portrait": "portraits/MT0P.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "C3YT",
+    "name": "Surtr",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Arts Fighter"
+    },
+    "faction": "Rhodes Island",
+    "event": "Rewinding Breeze",
+    "release": "2021-03-25",
+    "limited": false,
+    "birthdate": "January 22nd",
+    "illustrator": "Ask",
+    "portrait": "portraits/C3YT.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "BM2T",
+    "name": "Thorns",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Iberia",
+    "event": "Heart of Surging Flame Rerun",
+    "release": "2021-01-20",
+    "limited": false,
+    "birthdate": "March 17th",
+    "illustrator": "幻象黑兔 Studio Montagne (Blade-cleaved Tides)",
+    "portrait": "portraits/BM2T.png",
+    "factionIcon": "factions/Iberia.png"
+  },
+  {
+    "id": "ZIF1",
+    "name": "W",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Artilleryman"
+    },
+    "faction": "Babel",
+    "event": "1st Anniversary Celebration",
+    "release": "2020-12-30",
+    "limited": true,
+    "birthdate": "Claims to have forgotten",
+    "illustrator": "海猫络合物 (enemy) Liduke (Operator)",
+    "portrait": "portraits/ZIF1.png",
+    "factionIcon": "factions/Babel.png"
+  },
+  {
+    "id": "GK1K",
+    "name": "Bagpipe",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Charger"
+    },
+    "faction": "Victoria",
+    "event": "Contingency Contract #0: Operation Barrenland",
+    "release": "2020-09-10",
+    "limited": false,
+    "birthdate": "July 17th",
+    "illustrator": "U介",
+    "portrait": "portraits/GK1K.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "YY5S",
+    "name": "Nian",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Sui",
+    "event": "Ancient Forge",
+    "release": "2020-07-29",
+    "limited": true,
+    "birthdate": "September 9th",
+    "illustrator": "幻象黑兔 Studio Montagne (Thunderbolt Director)",
+    "portrait": "portraits/YY5S.png",
+    "factionIcon": "factions/Sui.png"
+  },
+  {
+    "id": "SO4K",
+    "name": "Blaze",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Centurion"
+    },
+    "faction": "Elite Op",
+    "event": "Partial Necrosis",
+    "release": "2020-06-30",
+    "limited": false,
+    "birthdate": "Undisclosed",
+    "illustrator": "唯@W Mag42 (Explosive Blue Flame)",
+    "portrait": "portraits/SO4K.png",
+    "factionIcon": "factions/Elite_Op.png"
+  },
+  {
+    "id": "0YBO",
+    "name": "Ch'en",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Swordmaster"
+    },
+    "faction": "Lungmen Guard Department",
+    "event": "Necessary Solutions",
+    "release": "2020-02-26",
+    "limited": false,
+    "birthdate": "July 7th",
+    "illustrator": "唯@W 伍秋秋秋秋 (After Storm)",
+    "portrait": "portraits/0YBO.png",
+    "factionIcon": "factions/Lungmen_Guard_Department.png"
+  },
+  {
+    "id": "E1DJ",
+    "name": "Skadi",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Dreadnought"
+    },
+    "faction": "Abyssal Hunters",
+    "event": "Grani and the Knights' Treasure",
+    "release": "2020-02-05",
+    "limited": false,
+    "birthdate": "March 7th",
+    "illustrator": "alchemaniac",
+    "portrait": "portraits/E1DJ.png",
+    "factionIcon": "factions/Abyssal_Hunters.png"
+  },
+  {
+    "id": "5NDR",
+    "name": "Exusiai",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Penguin Logistics",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 24th",
+    "illustrator": "幻象黑兔 尾鱼 (Midnight Delivery)",
+    "portrait": "portraits/5NDR.png",
+    "factionIcon": "factions/Penguin_Logistics.png"
+  },
+  {
+    "id": "3VBH",
+    "name": "Eyjafjalla",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Leithanien",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "October 18th",
+    "illustrator": "Anmi",
+    "portrait": "portraits/3VBH.png",
+    "factionIcon": "factions/Leithanien.png"
+  },
+  {
+    "id": "XC3L",
+    "name": "Saria",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Guardian"
+    },
+    "faction": "Rhine Lab",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "April 23rd",
+    "illustrator": "NoriZC",
+    "portrait": "portraits/XC3L.png",
+    "factionIcon": "factions/Rhine_Lab.png"
+  },
+  {
+    "id": "ML8E",
+    "name": "SilverAsh",
+    "rarity": "6★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Karlan Trade",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "February 15th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/ML8E.png",
+    "factionIcon": "factions/Karlan_Trade.png"
+  },
+  {
+    "id": "PKR8",
+    "name": "Hoshiguma",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Lungmen Guard Department",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 20th",
+    "illustrator": "infukun",
+    "portrait": "portraits/PKR8.png",
+    "factionIcon": "factions/Lungmen_Guard_Department.png"
+  },
+  {
+    "id": "3RKY",
+    "name": "Shining",
+    "rarity": "6★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Followers",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "October 7th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/3RKY.png",
+    "factionIcon": "factions/Followers.png"
+  },
+  {
+    "id": "N6BW",
+    "name": "Matsukiri",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Strategist"
+    },
+    "faction": "Higashi",
+    "event": "Ato",
+    "release": "2026-01-16",
+    "limited": false,
+    "birthdate": "June 16th",
+    "illustrator": "AerialB",
+    "portrait": "portraits/N6BW.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "L9KA",
+    "name": "Kichisei",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Spreadshooter"
+    },
+    "faction": "Higashi",
+    "event": "Ato",
+    "release": "2026-01-16",
+    "limited": false,
+    "birthdate": "March 10th",
+    "illustrator": "Horin",
+    "portrait": "portraits/L9KA.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "EUQ4",
+    "name": "Tippi",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Skyranger"
+    },
+    "faction": "Columbia",
+    "event": "Act or Die",
+    "release": "2025-11-13",
+    "limited": false,
+    "birthdate": "March 17th",
+    "illustrator": "二开",
+    "portrait": "portraits/EUQ4.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "7WPF",
+    "name": "Alanna",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Artificer"
+    },
+    "faction": "Rim Billiton",
+    "event": "Dissociative Recombination",
+    "release": "2025-09-16",
+    "limited": false,
+    "birthdate": "April 17th",
+    "illustrator": "百慕大飞鱼",
+    "portrait": "portraits/7WPF.png",
+    "factionIcon": "factions/Rim_Billiton.png"
+  },
+  {
+    "id": "0ZJS",
+    "name": "Wulfenite",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Trapmaster"
+    },
+    "faction": "Sargon",
+    "event": "When Elegies Are Ashes",
+    "release": "2025-08-28",
+    "limited": false,
+    "birthdate": "December 1st",
+    "illustrator": "臼",
+    "portrait": "portraits/0ZJS.png",
+    "factionIcon": "factions/Sargon.png"
+  },
+  {
+    "id": "SVT3",
+    "name": "Nowell",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Medic",
+      "subclass": "Therapist"
+    },
+    "faction": "Victoria",
+    "event": "See You Soon",
+    "release": "2025-08-07",
+    "limited": false,
+    "birthdate": "December 25th",
+    "illustrator": "板板",
+    "portrait": "portraits/SVT3.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "J4HL",
+    "name": "Philae",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Primal Protector"
+    },
+    "faction": "Sargon",
+    "event": "I Portatori dei Velluti",
+    "release": "2025-04-24",
+    "limited": false,
+    "birthdate": "May 29th",
+    "illustrator": "Horin",
+    "portrait": "portraits/J4HL.png",
+    "factionIcon": "factions/Sargon.png"
+  },
+  {
+    "id": "2UNI",
+    "name": "Catherine",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Artificer"
+    },
+    "faction": "Victoria",
+    "event": "Ending a Grand Overture",
+    "release": "2025-04-08",
+    "limited": false,
+    "birthdate": "August 28th",
+    "illustrator": "温泉瓜",
+    "portrait": "portraits/2UNI.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "BN9W",
+    "name": "Chilchuck",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Agent"
+    },
+    "faction": "Laios's Party",
+    "event": "Delicious On Terra",
+    "release": "2025-03-10",
+    "limited": true,
+    "birthdate": "May 18th",
+    "illustrator": "Studio Montagne",
+    "portrait": "portraits/BN9W.png",
+    "factionIcon": "factions/Laios_s_Party.png"
+  },
+  {
+    "id": "J4FX",
+    "name": "Senshi",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Guardian"
+    },
+    "faction": "Laios's Party",
+    "event": "Delicious On Terra",
+    "release": "2025-03-10",
+    "limited": false,
+    "birthdate": "October 2nd",
+    "illustrator": "百慕大飞鱼 (credited as Studio Montagne in-game)",
+    "portrait": "portraits/J4FX.png",
+    "factionIcon": "factions/Laios_s_Party.png"
+  },
+  {
+    "id": "M8EW",
+    "name": "Laios",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Dreadnought"
+    },
+    "faction": "Laios's Party",
+    "event": "Delicious On Terra",
+    "release": "2025-03-10",
+    "limited": true,
+    "birthdate": "November 26th",
+    "illustrator": "九日九号 (credited as Studio Montagne in-game)",
+    "portrait": "portraits/M8EW.png",
+    "factionIcon": "factions/Laios_s_Party.png"
+  },
+  {
+    "id": "JN0R",
+    "name": "Papyrus",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Chain"
+    },
+    "faction": "Sargon",
+    "event": "Adventure That Cannot Wait for the Sun",
+    "release": "2025-01-16",
+    "limited": false,
+    "birthdate": "July 12th",
+    "illustrator": "温泉瓜",
+    "portrait": "portraits/JN0R.png",
+    "factionIcon": "factions/Sargon.png"
+  },
+  {
+    "id": "6EBI",
+    "name": "Underflow",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Sentry Protector"
+    },
+    "faction": "Aegir",
+    "event": "Path of Life",
+    "release": "2024-12-03",
+    "limited": false,
+    "birthdate": "August 1st",
+    "illustrator": "〇亻",
+    "portrait": "portraits/6EBI.png",
+    "factionIcon": "factions/Aegir.png"
+  },
+  {
+    "id": "5DOO",
+    "name": "Odda",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Earthshaker"
+    },
+    "faction": "Rhodes Island",
+    "event": "Babel",
+    "release": "2024-10-10",
+    "limited": false,
+    "birthdate": "January 1st",
+    "illustrator": "我妻洛酱",
+    "portrait": "portraits/5DOO.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "FU5O",
+    "name": "Doc",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Instructor"
+    },
+    "faction": "Team Rainbow",
+    "event": "Operation Lucent Arrowhead",
+    "release": "2024-09-05",
+    "limited": true,
+    "birthdate": "September 16th",
+    "illustrator": "Ubisoft",
+    "portrait": "portraits/FU5O.png",
+    "factionIcon": "factions/Team_Rainbow.png"
+  },
+  {
+    "id": "2FCL",
+    "name": "Iana",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Dollkeeper"
+    },
+    "faction": "Team Rainbow",
+    "event": "Operation Lucent Arrowhead",
+    "release": "2024-09-05",
+    "limited": true,
+    "birthdate": "August 27th",
+    "illustrator": "Ubisoft",
+    "portrait": "portraits/2FCL.png",
+    "factionIcon": "factions/Team_Rainbow.png"
+  },
+  {
+    "id": "KYK1",
+    "name": "Leto",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Ursus Student Self-Governing Group",
+    "event": "The Rides to Lake Silberneherze",
+    "release": "2024-06-21",
+    "limited": false,
+    "birthdate": "March 30th",
+    "illustrator": "Skade",
+    "portrait": "portraits/KYK1.png",
+    "factionIcon": "factions/Ursus.png"
+  },
+  {
+    "id": "TV0C",
+    "name": "Delphine",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Mystic"
+    },
+    "faction": "Victoria",
+    "event": "The Whirlpool that is Passion",
+    "release": "2024-04-16",
+    "limited": false,
+    "birthdate": "November 2nd",
+    "illustrator": "Cenm0",
+    "portrait": "portraits/TV0C.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "5OAX",
+    "name": "Coldshot",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Hunter"
+    },
+    "faction": "Columbia",
+    "event": "Come Catastrophes or Wakes of Vultures",
+    "release": "2024-03-19",
+    "limited": false,
+    "birthdate": "July 26th",
+    "illustrator": "Mag42",
+    "portrait": "portraits/5OAX.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "GQ5G",
+    "name": "Bryophyta",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Instructor"
+    },
+    "faction": "Siesta",
+    "event": "So Long, Adele: Home Away From Home",
+    "release": "2024-01-16",
+    "limited": false,
+    "birthdate": "September 29th",
+    "illustrator": "Cenm0",
+    "portrait": "portraits/GQ5G.png",
+    "factionIcon": "factions/Siesta.png"
+  },
+  {
+    "id": "6DFU",
+    "name": "Cement",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Duelist"
+    },
+    "faction": "Rim Billiton",
+    "event": "All Quiet Under the Thunder",
+    "release": "2023-10-24",
+    "limited": false,
+    "birthdate": "October 25th",
+    "illustrator": "科学",
+    "portrait": "portraits/6DFU.png",
+    "factionIcon": "factions/Rim_Billiton.png"
+  },
+  {
+    "id": "ZHW8",
+    "name": "Harmonie",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Mystic"
+    },
+    "faction": "Tara",
+    "event": "What the Firelight Casts",
+    "release": "2023-07-13",
+    "limited": false,
+    "birthdate": "May 13th",
+    "illustrator": "STAR影法师",
+    "portrait": "portraits/ZHW8.png",
+    "factionIcon": "factions/Tara.png"
+  },
+  {
+    "id": "7OHX",
+    "name": "Cantabile",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Agent"
+    },
+    "faction": "Rhodes Island",
+    "event": "Ideal City: Endless Carnival",
+    "release": "2023-01-13",
+    "limited": false,
+    "birthdate": "April 7th",
+    "illustrator": "温泉瓜",
+    "portrait": "portraits/7OHX.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "HX5W",
+    "name": "Rockrock",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Mech-Accord"
+    },
+    "faction": "Victoria",
+    "event": "Shatterpoint",
+    "release": "2022-10-19",
+    "limited": false,
+    "birthdate": "June 7th",
+    "illustrator": "Cenm0",
+    "portrait": "portraits/HX5W.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "6WCO",
+    "name": "Kazemaru",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Dollkeeper"
+    },
+    "faction": "Higashi",
+    "event": "Guide Ahead",
+    "release": "2022-09-16",
+    "limited": false,
+    "birthdate": "December 29th",
+    "illustrator": "温泉瓜",
+    "portrait": "portraits/6WCO.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "D8JF",
+    "name": "Honeyberry",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Wandering"
+    },
+    "faction": "Rim Billiton",
+    "event": "Near Light",
+    "release": "2022-04-28",
+    "limited": false,
+    "birthdate": "March 20th",
+    "illustrator": "Liyu黎",
+    "portrait": "portraits/D8JF.png",
+    "factionIcon": "factions/Rim_Billiton.png"
+  },
+  {
+    "id": "YSS5",
+    "name": "Tequila",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Liberator"
+    },
+    "faction": "Bolívar",
+    "event": "Dossoles Holiday",
+    "release": "2022-01-14",
+    "limited": false,
+    "birthdate": "May 15th",
+    "illustrator": "一千",
+    "portrait": "portraits/YSS5.png",
+    "factionIcon": "factions/Bol_var.png"
+  },
+  {
+    "id": "BF7I",
+    "name": "La Pluma",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Reaper"
+    },
+    "faction": "Bolívar",
+    "event": "Dossoles Holiday",
+    "release": "2022-01-14",
+    "limited": false,
+    "birthdate": "August 29th",
+    "illustrator": "LAL!ROLE",
+    "portrait": "portraits/BF7I.png",
+    "factionIcon": "factions/Bol_var.png"
+  },
+  {
+    "id": "ZMQ9",
+    "name": "Akafuyu",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Soloblade"
+    },
+    "faction": "Higashi",
+    "event": "Under Tides",
+    "release": "2021-10-21",
+    "limited": false,
+    "birthdate": "March 27th",
+    "illustrator": "Kumatangent (credited as \"熊太\")",
+    "portrait": "portraits/ZMQ9.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "HW3J",
+    "name": "Tachanka",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Swordmaster"
+    },
+    "faction": "Team Rainbow",
+    "event": "Operation Originium Dust",
+    "release": "2021-08-18",
+    "limited": false,
+    "birthdate": "November 3rd",
+    "illustrator": "Cenm0 (credited as \"Ubisoft\" in-game)",
+    "portrait": "portraits/HW3J.png",
+    "factionIcon": "factions/Team_Rainbow.png"
+  },
+  {
+    "id": "TR7A",
+    "name": "Kafka",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Executor"
+    },
+    "faction": "Columbia",
+    "event": "Mansfield Break",
+    "release": "2021-06-22",
+    "limited": false,
+    "birthdate": "December 1st",
+    "illustrator": "NoriZC",
+    "portrait": "portraits/TR7A.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "S9LD",
+    "name": "Elysium",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Standard Bearer"
+    },
+    "faction": "Rhodes Island",
+    "event": "1st Anniversary Celebration",
+    "release": "2020-12-30",
+    "limited": false,
+    "birthdate": "May 8th",
+    "illustrator": "Skade",
+    "portrait": "portraits/S9LD.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "M5QJ",
+    "name": "Absinthe",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Ursus",
+    "event": "Survivors: Children of Ursus",
+    "release": "2020-09-29",
+    "limited": false,
+    "birthdate": "November 10th",
+    "illustrator": "aZLing4",
+    "portrait": "portraits/M5QJ.png",
+    "factionIcon": "factions/Ursus.png"
+  },
+  {
+    "id": "ZK2L",
+    "name": "Reed",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Charger"
+    },
+    "faction": "Victoria",
+    "event": "Half Year Anniversary Warm-Up",
+    "release": "2020-07-15",
+    "limited": false,
+    "birthdate": "October 16th",
+    "illustrator": "STAR影法师",
+    "portrait": "portraits/ZK2L.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "GWC3",
+    "name": "Executor",
+    "rarity": "5★",
+    "gender": "Male",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Spreadshooter"
+    },
+    "faction": "Laterano",
+    "event": "Operational Intelligence",
+    "release": "2020-03-25",
+    "limited": false,
+    "birthdate": "July 7th",
+    "illustrator": "Skade",
+    "portrait": "portraits/GWC3.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "0EXR",
+    "name": "Ptilopsis",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Multi-target"
+    },
+    "faction": "Rhine Lab",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "October 6th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/0EXR.png",
+    "factionIcon": "factions/Rhine_Lab.png"
+  },
+  {
+    "id": "Q7KJ",
+    "name": "Lappland",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Siracusa",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "November 11th",
+    "illustrator": "幻象黑兔",
+    "portrait": "portraits/Q7KJ.png",
+    "factionIcon": "factions/Siracusa.png"
+  },
+  {
+    "id": "7JFA",
+    "name": "Texas",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Penguin Logistics",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "June 1st",
+    "illustrator": "幻象黑兔",
+    "portrait": "portraits/7JFA.png",
+    "factionIcon": "factions/Penguin_Logistics.png"
+  },
+  {
+    "id": "G4FP",
+    "name": "Liskarm",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Sentry Protector"
+    },
+    "faction": "Blacksteel",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 18th",
+    "illustrator": "TOKI Cenm0 (Overload)",
+    "portrait": "portraits/G4FP.png",
+    "factionIcon": "factions/Blacksteel.png"
+  },
+  {
+    "id": "6FMG",
+    "name": "Nearl",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Guardian"
+    },
+    "faction": "Followers",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "April 23rd",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/6FMG.png",
+    "factionIcon": "factions/Followers.png"
+  },
+  {
+    "id": "0XPQ",
+    "name": "Projekt Red",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Executor"
+    },
+    "faction": "S.W.E.E.P.",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "August 25th",
+    "illustrator": "infukun",
+    "portrait": "portraits/0XPQ.png",
+    "factionIcon": "factions/S.W.E.E.P..png"
+  },
+  {
+    "id": "WM8I",
+    "name": "Amiya",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 23rd",
+    "illustrator": "Mag42 (original design by 唯@W and NoriZC) min (Solo Around The World)",
+    "portrait": "portraits/WM8I.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "UL7F",
+    "name": "Specter",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Centurion"
+    },
+    "faction": "Abyssal Hunters",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "July 27th",
+    "illustrator": "Skade",
+    "portrait": "portraits/UL7F.png",
+    "factionIcon": "factions/Abyssal_Hunters.png"
+  },
+  {
+    "id": "K0JX",
+    "name": "Zima",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Ursus Student Self-Governing Group",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "July 29th",
+    "illustrator": "Skade",
+    "portrait": "portraits/K0JX.png",
+    "factionIcon": "factions/Ursus.png"
+  },
+  {
+    "id": "I0PA",
+    "name": "Blue Poison",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Iberia",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 18th",
+    "illustrator": "LLC YUJI (Nocturne of Elysia)",
+    "portrait": "portraits/I0PA.png",
+    "factionIcon": "factions/Iberia.png"
+  },
+  {
+    "id": "R4ZR",
+    "name": "Warfarin",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "June 27th",
+    "illustrator": "时辰",
+    "portrait": "portraits/R4ZR.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "VB5X",
+    "name": "Platinum",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Kazimierz",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "February 13th",
+    "illustrator": "Skade",
+    "portrait": "portraits/VB5X.png",
+    "factionIcon": "factions/Kazimierz.png"
+  },
+  {
+    "id": "EP1D",
+    "name": "Silence",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Rhine Lab",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 18th",
+    "illustrator": "NoriZC",
+    "portrait": "portraits/EP1D.png",
+    "factionIcon": "factions/Rhine_Lab.png"
+  },
+  {
+    "id": "NU5Y",
+    "name": "Pramanix",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Hexer"
+    },
+    "faction": "Kjerag",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "February 13th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/NU5Y.png",
+    "factionIcon": "factions/Kjerag.png"
+  },
+  {
+    "id": "AJU4",
+    "name": "Astesia",
+    "rarity": "5★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Arts Fighter"
+    },
+    "faction": "Columbia",
+    "event": "",
+    "release": "",
+    "limited": false,
+    "birthdate": "July 10th",
+    "illustrator": "YUJI",
+    "portrait": "portraits/AJU4.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "YX6K",
+    "name": "Windscoot",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Liberator"
+    },
+    "faction": "Yan",
+    "event": "Dissociative Recombination",
+    "release": "2025-09-16",
+    "limited": false,
+    "birthdate": "November 5th",
+    "illustrator": "azuタロウ",
+    "portrait": "portraits/YX6K.png",
+    "factionIcon": "factions/Yan.png"
+  },
+  {
+    "id": "MXF7",
+    "name": "Contrail",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Skyranger"
+    },
+    "faction": "Columbia",
+    "event": "I Portatori dei Velluti",
+    "release": "2025-04-24",
+    "limited": false,
+    "birthdate": "March 16th",
+    "illustrator": "虬墨一型",
+    "portrait": "portraits/MXF7.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "3XUV",
+    "name": "Caper",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Loopshooter"
+    },
+    "faction": "Bolívar",
+    "event": "Zwillingstürme im Herbst",
+    "release": "2024-04-30",
+    "limited": false,
+    "birthdate": "January 20th",
+    "illustrator": "臼",
+    "portrait": "portraits/3XUV.png",
+    "factionIcon": "factions/Bol_var.png"
+  },
+  {
+    "id": "OZ1L",
+    "name": "Humus",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Reaper"
+    },
+    "faction": "Rhodes Island",
+    "event": "All Quiet Under the Thunder",
+    "release": "2023-10-24",
+    "limited": false,
+    "birthdate": "February 20th",
+    "illustrator": "我妻洛酱",
+    "portrait": "portraits/OZ1L.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "U6AA",
+    "name": "Quartz",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Crusher"
+    },
+    "faction": "Columbia",
+    "event": "IL Siracusano",
+    "release": "2023-05-23",
+    "limited": false,
+    "birthdate": "August 13th",
+    "illustrator": "伍秋秋秋秋",
+    "portrait": "portraits/U6AA.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "7MRH",
+    "name": "Totter",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Besieger"
+    },
+    "faction": "Sargon",
+    "event": "Return to Mist",
+    "release": "2023-04-27",
+    "limited": false,
+    "birthdate": "June 21st",
+    "illustrator": "板板",
+    "portrait": "portraits/7MRH.png",
+    "factionIcon": "factions/Sargon.png"
+  },
+  {
+    "id": "8TCA",
+    "name": "Luo Xiaohei",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Yan",
+    "event": "It's Been A While",
+    "release": "2023-04-07",
+    "limited": false,
+    "birthdate": "November 1st",
+    "illustrator": "九日九号",
+    "portrait": "portraits/8TCA.png",
+    "factionIcon": "factions/Yan.png"
+  },
+  {
+    "id": "PVR2",
+    "name": "Pudding",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Chain"
+    },
+    "faction": "Columbia",
+    "event": "Near Light",
+    "release": "2022-04-28",
+    "limited": false,
+    "birthdate": "December 21st",
+    "illustrator": "折射镜",
+    "portrait": "portraits/PVR2.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "4ZCG",
+    "name": "Roberta",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Artificer"
+    },
+    "faction": "Columbia",
+    "event": "Stormwatch",
+    "release": "2022-03-17",
+    "limited": false,
+    "birthdate": "May 10th",
+    "illustrator": "IRIS_口艺",
+    "portrait": "portraits/4ZCG.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "5HQD",
+    "name": "Indigo",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Mystic"
+    },
+    "faction": "Iberia",
+    "event": "Preluding Lights",
+    "release": "2021-12-09",
+    "limited": false,
+    "birthdate": "September 30th",
+    "illustrator": "织布机loom",
+    "portrait": "portraits/5HQD.png",
+    "factionIcon": "factions/Iberia.png"
+  },
+  {
+    "id": "CSL5",
+    "name": "Beanstalk",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Tactician"
+    },
+    "faction": "Columbia",
+    "event": "Beyond Here",
+    "release": "2021-07-06",
+    "limited": false,
+    "birthdate": "March 10th",
+    "illustrator": "一千",
+    "portrait": "portraits/CSL5.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "PRO3",
+    "name": "Pinecone",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Spreadshooter"
+    },
+    "faction": "Columbia",
+    "event": "Mansfield Break",
+    "release": "2021-06-22",
+    "limited": false,
+    "birthdate": "March 12th",
+    "illustrator": "TrNyteal",
+    "portrait": "portraits/PRO3.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "BZ6N",
+    "name": "Purestream",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Therapist"
+    },
+    "faction": "Yan",
+    "event": "Coexistence",
+    "release": "2021-05-19",
+    "limited": false,
+    "birthdate": "October 24th",
+    "illustrator": "唯@W 直立行走 (Yearly Present)",
+    "portrait": "portraits/BZ6N.png",
+    "factionIcon": "factions/Yan.png"
+  },
+  {
+    "id": "A1MW",
+    "name": "Bubble",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Sargon",
+    "event": "Maria Nearl",
+    "release": "2021-04-08",
+    "limited": false,
+    "birthdate": "March 19th",
+    "illustrator": "Cenm0 香煎蟹黄 (The Wind Rider)",
+    "portrait": "portraits/A1MW.png",
+    "factionIcon": "factions/Sargon.png"
+  },
+  {
+    "id": "A9IO",
+    "name": "Arene",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Laterano",
+    "event": "Rewinding Breeze",
+    "release": "2021-03-25",
+    "limited": false,
+    "birthdate": "September 7th",
+    "illustrator": "umo_yszx",
+    "portrait": "portraits/A9IO.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "POV6",
+    "name": "Aciddrop",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Heavyshooter"
+    },
+    "faction": "Columbia",
+    "event": "The Great Chief Returns",
+    "release": "2021-02-25",
+    "limited": false,
+    "birthdate": "August 13th",
+    "illustrator": "Lanzi",
+    "portrait": "portraits/POV6.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "LX9J",
+    "name": "Jaye",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Merchant"
+    },
+    "faction": "Lungmen",
+    "event": "Heart of Surging Flame Rerun",
+    "release": "2021-01-20",
+    "limited": false,
+    "birthdate": "September 17th",
+    "illustrator": "阿鬼",
+    "portrait": "portraits/LX9J.png",
+    "factionIcon": "factions/Lungmen.png"
+  },
+  {
+    "id": "GI4D",
+    "name": "Cutter",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Swordmaster"
+    },
+    "faction": "Columbia",
+    "event": "Darknights Memoir",
+    "release": "2020-12-10",
+    "limited": false,
+    "birthdate": "May 2nd",
+    "illustrator": "下野宏铭 百慕大飞鱼 (Wiping Knife)",
+    "portrait": "portraits/GI4D.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "RAN0",
+    "name": "Click",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Mech-Accord"
+    },
+    "faction": "Rhodes Island",
+    "event": "Twilight of Wolumonde",
+    "release": "2020-10-28",
+    "limited": false,
+    "birthdate": "May 9th",
+    "illustrator": "れおえん",
+    "portrait": "portraits/RAN0.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "6JUS",
+    "name": "Podenco",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Decel Binder"
+    },
+    "faction": "Rhodes Island",
+    "event": "Survivors: Children of Ursus",
+    "release": "2020-09-29",
+    "limited": false,
+    "birthdate": "March 25th",
+    "illustrator": "アシマ",
+    "portrait": "portraits/6JUS.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "2AAH",
+    "name": "Utage",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Soloblade"
+    },
+    "faction": "Higashi",
+    "event": "Contingency Contract #0: Operation Barrenland",
+    "release": "2020-09-10",
+    "limited": false,
+    "birthdate": "April 4th",
+    "illustrator": "釜飯轟々丸",
+    "portrait": "portraits/2AAH.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "T2GF",
+    "name": "Ambriel",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Deadeye"
+    },
+    "faction": "Laterano",
+    "event": "Partial Necrosis",
+    "release": "2020-06-30",
+    "limited": false,
+    "birthdate": "January 13th",
+    "illustrator": "m9nokuro 水滴鱼 (Holiday HD29)",
+    "portrait": "portraits/T2GF.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "5STV",
+    "name": "Gummy",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Guardian"
+    },
+    "faction": "Ursus Student Self-Governing Group",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "October 2nd",
+    "illustrator": "Skade",
+    "portrait": "portraits/5STV.png",
+    "factionIcon": "factions/Ursus.png"
+  },
+  {
+    "id": "J9JZ",
+    "name": "Mousse",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Arts Fighter"
+    },
+    "faction": "Victoria",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "August 19th",
+    "illustrator": "Iritoa",
+    "portrait": "portraits/J9JZ.png",
+    "factionIcon": "factions/Victoria.png"
+  },
+  {
+    "id": "S3ST",
+    "name": "Gravel",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Executor"
+    },
+    "faction": "Kazimierz",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 20th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/S3ST.png",
+    "factionIcon": "factions/Kazimierz.png"
+  },
+  {
+    "id": "BT5U",
+    "name": "Gitano",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Splash"
+    },
+    "faction": "Sami",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 15th",
+    "illustrator": "谜肘",
+    "portrait": "portraits/BT5U.png",
+    "factionIcon": "factions/Sami.png"
+  },
+  {
+    "id": "RRK7",
+    "name": "Dobermann",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Instructor"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 27th",
+    "illustrator": "LLC",
+    "portrait": "portraits/RRK7.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "VDW4",
+    "name": "Frostleaf",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 1st",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/VDW4.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "Z2LD",
+    "name": "Courier",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Karlan Trade",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "March 5th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/Z2LD.png",
+    "factionIcon": "factions/Karlan_Trade.png"
+  },
+  {
+    "id": "YOZ4",
+    "name": "Cuora",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Columbia",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "Undisclosed",
+    "illustrator": "Skade Studio Montagne (Amongst Lotuses)",
+    "portrait": "portraits/YOZ4.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "4XGS",
+    "name": "Vigna",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Charger"
+    },
+    "faction": "Columbia",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 12th",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/4XGS.png",
+    "factionIcon": "factions/Columbia.png"
+  },
+  {
+    "id": "2PBI",
+    "name": "Shirayuki",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Artilleryman"
+    },
+    "faction": "Higashi",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "July 20th",
+    "illustrator": "阿鬼",
+    "portrait": "portraits/2PBI.png",
+    "factionIcon": "factions/Higashi.png"
+  },
+  {
+    "id": "YB5K",
+    "name": "Shaw",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Push Stroker"
+    },
+    "faction": "Lungmen",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 5th",
+    "illustrator": "阿鬼",
+    "portrait": "portraits/YB5K.png",
+    "factionIcon": "factions/Lungmen.png"
+  },
+  {
+    "id": "7PDI",
+    "name": "Gavial",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 1st",
+    "illustrator": "LLC",
+    "portrait": "portraits/7PDI.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "D8DE",
+    "name": "Perfumer",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Multi-target"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 30th",
+    "illustrator": "Lanzi",
+    "portrait": "portraits/D8DE.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "L6DI",
+    "name": "Jessica",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Blacksteel",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "March 3rd",
+    "illustrator": "m9nokuro",
+    "portrait": "portraits/L6DI.png",
+    "factionIcon": "factions/Blacksteel.png"
+  },
+  {
+    "id": "JXJ7",
+    "name": "Matterhorn",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Karlan Trade",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 19th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/JXJ7.png",
+    "factionIcon": "factions/Karlan_Trade.png"
+  },
+  {
+    "id": "6DVU",
+    "name": "Ethan",
+    "rarity": "4★",
+    "gender": "Male",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Ambusher"
+    },
+    "faction": "Rhodes Island",
+    "event": "",
+    "release": "",
+    "limited": false,
+    "birthdate": "January 29th",
+    "illustrator": "阿鬼",
+    "portrait": "portraits/6DVU.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "S2GM",
+    "name": "Sussurro",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Rhodes Island",
+    "event": "",
+    "release": "",
+    "limited": false,
+    "birthdate": "September 4th",
+    "illustrator": "将",
+    "portrait": "portraits/S2GM.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "2GQR",
+    "name": "Myrtle",
+    "rarity": "4★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Standard Bearer"
+    },
+    "faction": "Rhodes Island",
+    "event": "",
+    "release": "",
+    "limited": false,
+    "birthdate": "December 13th",
+    "illustrator": "咩煲",
+    "portrait": "portraits/2GQR.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "AE2K",
+    "name": "Spot",
+    "rarity": "3★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Guardian"
+    },
+    "faction": "Op Reserve A6",
+    "event": "Necessary Solutions",
+    "release": "2020-02-26",
+    "limited": false,
+    "birthdate": "April 30th",
+    "illustrator": "阿鬼",
+    "portrait": "portraits/AE2K.png",
+    "factionIcon": "factions/Op_Reserve_A6.png"
+  },
+  {
+    "id": "FXD7",
+    "name": "Catapult",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Artilleryman"
+    },
+    "faction": "Op Reserve A6",
+    "event": "Grani and the Knights' Treasure",
+    "release": "2020-02-05",
+    "limited": false,
+    "birthdate": "August 8th",
+    "illustrator": "m9nokuro 二开 (Holiday HD66)",
+    "portrait": "portraits/FXD7.png",
+    "factionIcon": "factions/Op_Reserve_A6.png"
+  },
+  {
+    "id": "ZQ8O",
+    "name": "Midnight",
+    "rarity": "3★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Lord"
+    },
+    "faction": "Op Reserve A6",
+    "event": "Grani and the Knights' Treasure",
+    "release": "2020-02-05",
+    "limited": false,
+    "birthdate": "May 20th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/ZQ8O.png",
+    "factionIcon": "factions/Op_Reserve_A6.png"
+  },
+  {
+    "id": "2UXP",
+    "name": "Fang",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Op Reserve A1",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 2nd",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/2UXP.png",
+    "factionIcon": "factions/Op_Reserve_A1.png"
+  },
+  {
+    "id": "GE4Y",
+    "name": "Adnachiel",
+    "rarity": "3★",
+    "gender": "Male",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Op Reserve A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 30th",
+    "illustrator": "一立里子",
+    "portrait": "portraits/GE4Y.png",
+    "factionIcon": "factions/Op_Reserve_A4.png"
+  },
+  {
+    "id": "CD5E",
+    "name": "Vanilla",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Blacksteel",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "February 16th",
+    "illustrator": "m9nokuro 3MO (The Zoophilist and Her Mollusca)",
+    "portrait": "portraits/CD5E.png",
+    "factionIcon": "factions/Blacksteel.png"
+  },
+  {
+    "id": "OA3V",
+    "name": "Beagle",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Op Reserve A1",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "March 2nd",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/OA3V.png",
+    "factionIcon": "factions/Op_Reserve_A1.png"
+  },
+  {
+    "id": "WM1T",
+    "name": "Steward",
+    "rarity": "3★",
+    "gender": "Male",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Op Reserve A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 24th",
+    "illustrator": "一立里子",
+    "portrait": "portraits/WM1T.png",
+    "factionIcon": "factions/Op_Reserve_A4.png"
+  },
+  {
+    "id": "FU2I",
+    "name": "Kroos",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Op Reserve A1",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "November 22nd",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/FU2I.png",
+    "factionIcon": "factions/Op_Reserve_A1.png"
+  },
+  {
+    "id": "YQ4O",
+    "name": "Lava",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Splash"
+    },
+    "faction": "Op Reserve A1",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "June 22nd",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/YQ4O.png",
+    "factionIcon": "factions/Op_Reserve_A1.png"
+  },
+  {
+    "id": "OUO7",
+    "name": "Cardigan",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Op Reserve A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "August 2nd",
+    "illustrator": "一立里子",
+    "portrait": "portraits/OUO7.png",
+    "factionIcon": "factions/Op_Reserve_A4.png"
+  },
+  {
+    "id": "H6AT",
+    "name": "Hibiscus",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Op Reserve A1",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "June 21st",
+    "illustrator": "下野宏铭",
+    "portrait": "portraits/H6AT.png",
+    "factionIcon": "factions/Op_Reserve_A1.png"
+  },
+  {
+    "id": "SEZ1",
+    "name": "Ansel",
+    "rarity": "3★",
+    "gender": "Male",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Op Reserve A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 31st",
+    "illustrator": "一立里子",
+    "portrait": "portraits/SEZ1.png",
+    "factionIcon": "factions/Op_Reserve_A4.png"
+  },
+  {
+    "id": "8UMB",
+    "name": "Orchid",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Decel Binder"
+    },
+    "faction": "Op Reserve A6",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "January 15th",
+    "illustrator": "Skade Liyu黎 (Twines of Time)",
+    "portrait": "portraits/8UMB.png",
+    "factionIcon": "factions/Op_Reserve_A6.png"
+  },
+  {
+    "id": "5XWF",
+    "name": "Plume",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Charger"
+    },
+    "faction": "Laterano",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "October 28th",
+    "illustrator": "deel",
+    "portrait": "portraits/5XWF.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "5LCC",
+    "name": "Melantha",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Dreadnought"
+    },
+    "faction": "Op Reserve A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "March 19th",
+    "illustrator": "一立里子",
+    "portrait": "portraits/5LCC.png",
+    "factionIcon": "factions/Op_Reserve_A4.png"
+  },
+  {
+    "id": "CEH9",
+    "name": "Popukar",
+    "rarity": "3★",
+    "gender": "Female",
+    "class": {
+      "main": "Guard",
+      "subclass": "Centurion"
+    },
+    "faction": "Op Reserve A6",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "July 2nd",
+    "illustrator": "下野宏铭 3MO (Witch's Swing)",
+    "portrait": "portraits/CEH9.png",
+    "factionIcon": "factions/Op_Reserve_A6.png"
+  },
+  {
+    "id": "2WJK",
+    "name": "Yato",
+    "rarity": "2★",
+    "gender": "Female",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Op A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 14th",
+    "illustrator": "Skade",
+    "portrait": "portraits/2WJK.png",
+    "factionIcon": "factions/Op_A4.png"
+  },
+  {
+    "id": "6CFC",
+    "name": "Noir Corne",
+    "rarity": "2★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Op A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "August 30th",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/6CFC.png",
+    "factionIcon": "factions/Op_A4.png"
+  },
+  {
+    "id": "EG6P",
+    "name": "12F",
+    "rarity": "2★",
+    "gender": "Male",
+    "class": {
+      "main": "Caster",
+      "subclass": "Splash"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "March 3rd",
+    "illustrator": "海猫络合物",
+    "portrait": "portraits/EG6P.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "P3DW",
+    "name": "Rangers",
+    "rarity": "2★",
+    "gender": "Male",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Op A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "July 22nd",
+    "illustrator": "竜崎いち",
+    "portrait": "portraits/P3DW.png",
+    "factionIcon": "factions/Op_A4.png"
+  },
+  {
+    "id": "6ADQ",
+    "name": "Durin",
+    "rarity": "2★",
+    "gender": "Female",
+    "class": {
+      "main": "Caster",
+      "subclass": "Core"
+    },
+    "faction": "Op A4",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 15th",
+    "illustrator": "Skade",
+    "portrait": "portraits/6ADQ.png",
+    "factionIcon": "factions/Op_A4.png"
+  },
+  {
+    "id": "4YKU",
+    "name": "CONFESS-47",
+    "rarity": "1★",
+    "gender": "Male Voice No.4",
+    "class": {
+      "main": "Vanguard",
+      "subclass": "Pioneer"
+    },
+    "faction": "Laterano",
+    "event": "The Masses' Travels",
+    "release": "2025-10-14",
+    "limited": false,
+    "birthdate": "December 24th",
+    "illustrator": "抽象Rotate",
+    "portrait": "portraits/4YKU.png",
+    "factionIcon": "factions/Laterano.png"
+  },
+  {
+    "id": "2BLH",
+    "name": "PhonoR-0",
+    "rarity": "1★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Ritualist"
+    },
+    "faction": "Rhodes Island",
+    "event": "Absolved Will Be the Seekers",
+    "release": "2024-10-31",
+    "limited": false,
+    "birthdate": "September 2nd",
+    "illustrator": "M1917史密斯维森 抽象Rotate (Primordial Ode)",
+    "portrait": "portraits/2BLH.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "1LLT",
+    "name": "Friston-3",
+    "rarity": "1★",
+    "gender": "Male",
+    "class": {
+      "main": "Defender",
+      "subclass": "Protector"
+    },
+    "faction": "Rhodes Island",
+    "event": "Pinch-Out: Experimental Operation",
+    "release": "2023-12-05",
+    "limited": false,
+    "birthdate": "November 13th",
+    "illustrator": "过失帝国",
+    "portrait": "portraits/1LLT.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "ONZ3",
+    "name": "Terra Research Commission",
+    "rarity": "1★",
+    "gender": "Unknown",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Flinger"
+    },
+    "faction": "Rhodes Island",
+    "event": "A Flurry to the Flame",
+    "release": "2023-09-07",
+    "limited": false,
+    "birthdate": "Unknown",
+    "illustrator": "Peachy Miruku",
+    "portrait": "portraits/ONZ3.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "LB0R",
+    "name": "Justice Knight",
+    "rarity": "1★",
+    "gender": "",
+    "class": {
+      "main": "Sniper",
+      "subclass": "Marksman"
+    },
+    "faction": "Pinus Sylvestris",
+    "event": "Near Light",
+    "release": "2022-04-28",
+    "limited": false,
+    "birthdate": "",
+    "illustrator": "",
+    "portrait": "portraits/LB0R.png",
+    "factionIcon": "factions/Pinus_Sylvestris.png"
+  },
+  {
+    "id": "6SCC",
+    "name": "THRM-EX",
+    "rarity": "1★",
+    "gender": "Male",
+    "class": {
+      "main": "Specialist",
+      "subclass": "Executor"
+    },
+    "faction": "Rhodes Island",
+    "event": "1st Anniversary Celebration",
+    "release": "2020-12-30",
+    "limited": false,
+    "birthdate": "February 15th",
+    "illustrator": "TOKI Anisotropy (Dual-threat Quarterback)",
+    "portrait": "portraits/6SCC.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "7JCK",
+    "name": "Lancet-2",
+    "rarity": "1★",
+    "gender": "Female",
+    "class": {
+      "main": "Medic",
+      "subclass": "Medic"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "May 12th",
+    "illustrator": "TOKI 过失帝国 (Shore Rescue Modification)",
+    "portrait": "portraits/7JCK.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "L5IC",
+    "name": "Castle-3",
+    "rarity": "1★",
+    "gender": "Male",
+    "class": {
+      "main": "Guard",
+      "subclass": "Dreadnought"
+    },
+    "faction": "Rhodes Island",
+    "event": "Opening Event Part 1",
+    "release": "2020-01-16",
+    "limited": false,
+    "birthdate": "December 10th",
+    "illustrator": "TOKI",
+    "portrait": "portraits/L5IC.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  },
+  {
+    "id": "GB6A",
+    "name": "U-Official",
+    "rarity": "1★",
+    "gender": "Female",
+    "class": {
+      "main": "Supporter",
+      "subclass": "Bard"
+    },
+    "faction": "Rhodes Island",
+    "event": "",
+    "release": "",
+    "limited": false,
+    "birthdate": "January 4th",
+    "illustrator": "折射镜 (original design by 织布机loom)",
+    "portrait": "portraits/GB6A.png",
+    "factionIcon": "factions/Rhodes_Island.png"
+  }
+]
