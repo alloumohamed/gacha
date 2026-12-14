@@ -1,0 +1,2228 @@
+[
+  {
+    "number": "001",
+    "name": "Airi",
+    "familyName": "Kurimura",
+    "school": "Trinity",
+    "stars": 2,
+    "illustrator": "まきあっと",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Airi",
+    "source": {
+      "portrait": "0821c5f6c81e5eabea858d162f538023bc4d6067367a08ad94577851d99fd867",
+      "collection": "8341bd258cf0f2865ab8e503582e86afd6d16c73fb359004339d678923a255ef"
+    }
+  },
+  {
+    "number": "002",
+    "name": "Akane",
+    "familyName": "Murokasa",
+    "school": "Millennium",
+    "stars": 2,
+    "edition": "Akane (School Uniform)",
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Akane",
+    "editionWiki": "https://bluearchive.wiki/wiki/Akane_(School_Uniform)",
+    "source": {
+      "portrait": "3fc2b8b1cddb2c9bf7391c07baa4ab9d8c35d90c9cbee8cc6dc4ba8fccede981",
+      "collection": "2dc7c46c019e13cecd46b251b7f566c13b7c82fafdb5976846be4c43edd31b25"
+    }
+  },
+  {
+    "number": "003",
+    "name": "Akari",
+    "familyName": "Wanibuchi",
+    "school": "Gehenna",
+    "stars": 2,
+    "edition": "Akari (New Year)",
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Akari",
+    "editionWiki": "https://bluearchive.wiki/wiki/Akari_(New_Year)",
+    "source": {
+      "portrait": "e00382b072ffe52245b5a3b914ace5d096f55f433699b8a08df19d23ba0dddd7",
+      "collection": "2d5dea495e70563db624da022fac7004a7b958f3f3b6bbba46800ffcf1bf5a13"
+    }
+  },
+  {
+    "number": "004",
+    "name": "Ako",
+    "familyName": "Amau",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Ako",
+    "source": {
+      "portrait": "9111b0937b854cacfc7c2335d6117ddd1214231a773179e8a0aba668d81b7fa6",
+      "collection": "1d6beafa1c2936c616a7e8f237bb048ca66346bdda8cf8f07cea7336e695a9e7"
+    }
+  },
+  {
+    "number": "005",
+    "name": "Aoba",
+    "familyName": "Utsumi",
+    "school": "Highlander",
+    "stars": 1,
+    "illustrator": "nemoga",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Aoba",
+    "source": {
+      "portrait": "db50e28b47d4cb13c06fc848771ad2496dd9097b44cc8e4aed43c7ee08c756af",
+      "collection": "d88df43e0bf5034b58e6ea94fa19a1f776efcf2c8ff378052c6b8732a94ca3c1"
+    }
+  },
+  {
+    "number": "007",
+    "name": "Aris",
+    "familyName": "Tendou",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Arisu",
+    "source": {
+      "portrait": "836052ff43f3488000020f4523477a8821ac2f049e10eed5c96af58e9593b096",
+      "collection": "71ed8af7c27ed514a05b51c47cb540717c0eb9f120fd2643fe7b7f901926b8d1"
+    }
+  },
+  {
+    "number": "012",
+    "name": "Aru",
+    "familyName": "Rikuhachima",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Aru",
+    "source": {
+      "portrait": "06b4814863effe8c56e35e6b62023e245c8fb62d97d98cce9feb771b8c061bc1",
+      "collection": "8c3b86bb4e054f9670483b278c790a45b0cb108f859a16690df9ad9c7579a891"
+    }
+  },
+  {
+    "number": "008",
+    "name": "Asuna",
+    "familyName": "Ichinose",
+    "school": "Millennium",
+    "stars": 1,
+    "edition": "Asuna (School Uniform)",
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Asuna",
+    "editionWiki": "https://bluearchive.wiki/wiki/Asuna_(School_Uniform)",
+    "source": {
+      "portrait": "b3780037147455b908943059eec38f2484d31f21e3d94eaff334d52af678753f",
+      "collection": "742fd436fda1d2240ea3319cb618d3a3481bdf5a543af10958b46e08b50a458c"
+    }
+  },
+  {
+    "number": "009",
+    "name": "Atsuko",
+    "familyName": "Hakari",
+    "school": "Arius",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Atsuko",
+    "source": {
+      "portrait": "bf6d7232f051d0da37091851870588bf94416dd60fe0c9fe5d264dc595550dae",
+      "collection": "1a892eda79dfae7671f128efcf1889675361ace303fbcd9205cd85b76fafaafb"
+    }
+  },
+  {
+    "number": "010",
+    "name": "Ayane",
+    "familyName": "Okusora",
+    "school": "Abydos",
+    "stars": 2,
+    "illustrator": "Hwansang",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Ayane",
+    "source": {
+      "portrait": "fa3055fb2e847920d8c029db61de0c8210709add68d60864bc3c0eacc61f7d6f",
+      "collection": "35299749ef560453bdaca6e322555fd31791fee68ccccaaa38b2fd5fa7d49379"
+    }
+  },
+  {
+    "number": "013",
+    "name": "Azusa",
+    "familyName": "Shirasu",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "NAMYO",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Azusa",
+    "source": {
+      "portrait": "6952b37c57458a19a57972b920f6d7f9be6fca625a77e9bdecf0998e8e3aeb2d",
+      "collection": "823de14ebbe7c2ea45004d765d8eadc85af1da3a8d14f4c7beec413e46fe5241"
+    }
+  },
+  {
+    "number": "014",
+    "name": "Cherino",
+    "familyName": "Renkawa",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "Hwansang",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Cherino",
+    "source": {
+      "portrait": "b350afde044c2e9176b3acc481dc35f2632097c01f1642feeeb3b555971fcabe",
+      "collection": "258749e936bb666eee5b708da2ed4f3dd658db796798781c1e55924d1426bd9c"
+    }
+  },
+  {
+    "number": "015",
+    "name": "Chiaki",
+    "familyName": "Motomiya",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "dydldidl",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Chiaki",
+    "source": {
+      "portrait": "aaf6510ed9383a0a274c4317df1d0cff753846dbea0eaa60f6f3765498fd5c52",
+      "collection": "4c8105ac5b7d8c667114d66a19c077fea6963f76c3f8d9fc63145973f57f6af6"
+    }
+  },
+  {
+    "number": "016",
+    "name": "Chihiro",
+    "familyName": "Kagami",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "ni02",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Chihiro",
+    "source": {
+      "portrait": "3c4c9b32273a720913fb2db373dce99ba5aa6ba6c0193b73adef4ce286a95e3e",
+      "collection": "ecdd6962ff2ee66694af5f9b02ca0c8cdb94a52eb8a2081745d7b8086106cfee"
+    }
+  },
+  {
+    "number": "018",
+    "name": "Chinatsu",
+    "familyName": "Hinomiya",
+    "school": "Gehenna",
+    "stars": 1,
+    "edition": "Chinatsu (Hot Spring)",
+    "illustrator": "Mx2J",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Chinatsu",
+    "editionWiki": "https://bluearchive.wiki/wiki/Chinatsu_(Hot_Spring)",
+    "source": {
+      "portrait": "db0bcafa82e63f8e3bbfe92c8d80119ab9cba8d3bbcf671a9785a6794f531d88",
+      "collection": "9cde6ed1042d19d94c1333b81a5f67a97d6695c49307f7dabe58d5e7660ea16f"
+    }
+  },
+  {
+    "number": "019",
+    "name": "Chise",
+    "familyName": "Waraku",
+    "school": "Hyakkiyako",
+    "stars": 2,
+    "edition": "Chise (Swimsuit)",
+    "illustrator": "Hwansang",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Chise",
+    "editionWiki": "https://bluearchive.wiki/wiki/Chise_(Swimsuit)",
+    "source": {
+      "portrait": "6077fff758296bb3f606b8dd8741d6e61506266019cb08c65e14b2f7ed51dc2e",
+      "collection": "1969c28c0cf449728ca5f637314d18a7d0b377c801bc8d78247cb0e44e1496d9"
+    }
+  },
+  {
+    "number": "020",
+    "name": "Eimi",
+    "familyName": "Izumimoto",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "ポップキュン",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Eimi",
+    "source": {
+      "portrait": "a554ef61425188ec7e17464577b3ac4d7957b99acb93813b61f4dadf2805cfc2",
+      "collection": "f5338952f4aac1117141a5b848e303cc2032eb5e2f9a5f1831dd3a5e4f290148"
+    }
+  },
+  {
+    "number": "021",
+    "name": "Eri",
+    "familyName": "Shirao",
+    "school": "WildHunt",
+    "stars": 3,
+    "illustrator": "GULIM",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Eri",
+    "source": {
+      "portrait": "54497cd9221c8c9b2e996eadfcf9f9de4540e8d93c6d42cb8426cf9c6354209c",
+      "collection": "0f51a08f9db1648022be22ecd3c0b80102447519bc638e7a3ab2c7f157de590b"
+    }
+  },
+  {
+    "number": "023",
+    "name": "Erika",
+    "familyName": "Hatami",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Erika",
+    "source": {
+      "portrait": "d9d29a92dbba6b92c88ac51fcd8b8312860ff1d0441d6da86bcc4dc7d0eb56a9",
+      "collection": "88582437745392cbc6d97832c5184bb0ce01167ba57439956bbdbf441407b39a"
+    }
+  },
+  {
+    "number": "024",
+    "name": "Fubuki",
+    "familyName": "Nemugaki",
+    "school": "Valkyrie",
+    "stars": 1,
+    "edition": "Fubuki (Swimsuit)",
+    "illustrator": "ミミトケ",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Fubuki",
+    "editionWiki": "https://bluearchive.wiki/wiki/Fubuki_(Swimsuit)",
+    "source": {
+      "portrait": "adb33f4965a491df67ed761855824bfefca5ff75cc90f182084a5f938849849a",
+      "collection": "bb8463036eb539b0bae3edb6933540d4a2bfcb251eff2aa9b9e3046eb4d6fc6c"
+    }
+  },
+  {
+    "number": "025",
+    "name": "Fuuka",
+    "familyName": "Aikiyo",
+    "school": "Gehenna",
+    "stars": 2,
+    "edition": "Fuuka (New Year)",
+    "illustrator": "ヌードル",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Fuuka",
+    "editionWiki": "https://bluearchive.wiki/wiki/Fuuka_(New_Year)",
+    "source": {
+      "portrait": "289a78a9cff044233681ebf88853e8910e609ca70a9563e6fbb7123a1eeae7a6",
+      "collection": "c1b86194cd02bfb8262815e00a317b78b93a2edcc2de9c2e5718983f4b1b664a"
+    }
+  },
+  {
+    "number": "026",
+    "name": "Fuyu",
+    "familyName": "Wakasa",
+    "school": "WildHunt",
+    "stars": 3,
+    "illustrator": "Paruru",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Fuyu",
+    "source": {
+      "portrait": "cf78cb8e6ba54f6bd21d72b3555024f9b9d176bd9fefbef4b162699f5d41675d",
+      "collection": "3d96bbc1cd8177c93bff7cb5c87a298f1deb1d11291f8e2bf01bc2f3833e7f1f"
+    }
+  },
+  {
+    "number": "028",
+    "name": "Hanae",
+    "familyName": "Asagao",
+    "school": "Trinity",
+    "stars": 2,
+    "edition": "Hanae (Christmas)",
+    "illustrator": "tonito",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hanae",
+    "editionWiki": "https://bluearchive.wiki/wiki/Hanae_(Christmas)",
+    "source": {
+      "portrait": "a1c5a68ec10a0dbda5c0dca10cd14c5bfc35838b6975d65ff52f8f8ba3a27c0b",
+      "collection": "7cbf714f3d3efc09f4cbb07605ba01000f9b8a2a911a49d703aea08aa842d995"
+    }
+  },
+  {
+    "number": "034",
+    "name": "Hanako",
+    "familyName": "Urawa",
+    "school": "Trinity",
+    "stars": 2,
+    "edition": "Hanako (Swimsuit)",
+    "illustrator": "Hwansang",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hanako",
+    "editionWiki": "https://bluearchive.wiki/wiki/Hanako_(Swimsuit)",
+    "source": {
+      "portrait": "fcae84beb723a3d952557e1e284f35d12ba3a774b3f7effd907486c1d02c9645",
+      "collection": "d13f71c550ffa6ccb2ba9d4661aedab6dc3011185c1e9404b261bd67f156daff"
+    }
+  },
+  {
+    "number": "029",
+    "name": "Hare",
+    "familyName": "Omagari",
+    "school": "Millennium",
+    "stars": 2,
+    "edition": "Hare (Camping)",
+    "illustrator": "9ml",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hare",
+    "editionWiki": "https://bluearchive.wiki/wiki/Hare_(Camping)",
+    "source": {
+      "portrait": "ab293e2c6540bdcfcb397d8f3bec458506f798d08c5e7e853f89445b60acb7b1",
+      "collection": "695575888cba0e38830203d65289b15e921bf1ef138f62c2554c948ac3fd5cbd"
+    }
+  },
+  {
+    "number": "030",
+    "name": "Haruka",
+    "familyName": "Igusa",
+    "school": "Gehenna",
+    "stars": 1,
+    "edition": "Haruka (Dress)",
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Haruka",
+    "editionWiki": "https://bluearchive.wiki/wiki/Haruka_(Dress)",
+    "source": {
+      "portrait": "3975cf2f355cfcfdad4a2c8cb729d68b4e1591e730a7e2e5d46cac33c29c4973",
+      "collection": "aa287edffba88da58f4eab196afe19a26c70cf867a13d9e731a8aec94e87ee12"
+    }
+  },
+  {
+    "number": "031",
+    "name": "Haruna",
+    "familyName": "Kurodate",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "whoisshe",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Haruna",
+    "source": {
+      "portrait": "ed2cda6c3a46320bc5cefc443b806d608a37e5d50683809fc6adf7bbf1419968",
+      "collection": "82af42f109b686ac7f0e89bd1ba23fdfb0b23fe920c3c321c55b6040556048a3"
+    }
+  },
+  {
+    "number": "043",
+    "name": "Hasumi",
+    "familyName": "Hanekawa",
+    "school": "Trinity",
+    "stars": 2,
+    "edition": "Hasumi (Swimsuit)",
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hasumi",
+    "editionWiki": "https://bluearchive.wiki/wiki/Hasumi_(Swimsuit)",
+    "source": {
+      "portrait": "842a6683b4790e71887c2047f91fb28ec94410fa8ff2dc0959877c9471c75b6c",
+      "collection": "20c635aa9792ad92317b7fb421cb1d49c1931837fcf7309a9325f6c2657754ae"
+    }
+  },
+  {
+    "number": "032",
+    "name": "Hatsune Miku",
+    "familyName": "Hatsune",
+    "school": "ETC",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hatsune_Miku",
+    "source": {
+      "portrait": "23a95c504563c63cce6b5a0ad9615946608682598b3a0e66b0501fd85cca8838",
+      "collection": "a125aebe3cc55de93008d46896fb1526bbf73c1621fe5e66bf8230003c0221e2"
+    }
+  },
+  {
+    "number": "046",
+    "name": "Hibiki",
+    "familyName": "Nekozuka",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "ミミトケ",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hibiki",
+    "source": {
+      "portrait": "3e38c79f52db9fc469bed9bedfb20f6b4e87d4bf02f4d5adab215d09f2cefb74",
+      "collection": "d942f6af2e7351d03f17a4a84bebab18d92389c1ea1223ff49296177dc5277fa"
+    }
+  },
+  {
+    "number": "035",
+    "name": "Hifumi",
+    "familyName": "Ajitani",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "Hwansang",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Hifumi",
+    "source": {
+      "portrait": "8b30d02a66d35009f0c15cd8b8d69d55c0a3a0b5981bb52b42c3827230e90f94",
+      "collection": "0b9b82f1dc8a9aac790ba1239c938b5c46b4ea47bc5dc4db3dd251119e1c837b"
+    }
+  },
+  {
+    "number": "036",
+    "name": "Hikari",
+    "familyName": "Tachibana",
+    "school": "Highlander",
+    "stars": 3,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Hikari",
+    "source": {
+      "portrait": "a8c5cc107d1545be05c96ecaf9ad68ca74cb1fe19130b24e7bf72c92dc7b9eb8",
+      "collection": "fef8fc20fcc72db18baf36dd6d032bcc7e7e7744c0fd2263aa8819e39ab6e81b"
+    }
+  },
+  {
+    "number": "037",
+    "name": "Himari",
+    "familyName": "Akeboshi",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "MISOM150",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Himari",
+    "source": {
+      "portrait": "8cec826cbd0c8a50aa27a97b607d82ce375d977bf5ca7c80259212f708fe8259",
+      "collection": "2b33087b85404efcd9d86b5d181597376de0d55bfbd4e52b9c137438f28ab99a"
+    }
+  },
+  {
+    "number": "038",
+    "name": "Hina",
+    "familyName": "Sorasaki",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hina",
+    "source": {
+      "portrait": "6db304e5103bb290384098aeb2e651abd36a55d08abfae91fc0b4a1e533ba081",
+      "collection": "01d38820e40da00996097304052e5ed4f7f02b67b39f1c682b9255f8f1f18689"
+    }
+  },
+  {
+    "number": "040",
+    "name": "Hinata",
+    "familyName": "Wakaba",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "tonito",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Hinata",
+    "source": {
+      "portrait": "af0e0e4f518d3ab7cdc782f62a484a7b7d8e5c4572ba18fbe5f62458b3cb5249",
+      "collection": "d32b6a16c0dcb79ac9e7438154f3f895a9552bb4768b10f99b01b89741f64911"
+    }
+  },
+  {
+    "number": "041",
+    "name": "Hiyori",
+    "familyName": "Tsuchinaga",
+    "school": "Arius",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Hiyori",
+    "source": {
+      "portrait": "d49f0039078e9a207535b3ef8ef882715e62c0e2a8cb716f8c7cc70bda4233a0",
+      "collection": "9b806e07ccb3e319973932104372b61e72623c8d14def16824b126305e808fef"
+    }
+  },
+  {
+    "number": "042",
+    "name": "Hoshino",
+    "familyName": "Takanashi",
+    "school": "Abydos",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Hoshino",
+    "source": {
+      "portrait": "8651e9a89585f8e70918c46a8ee29f77443030461fbb0581f4410f353c24d277",
+      "collection": "25ce07be101cc544557e8c0c0152a70bf05af241d43f2a874ed89b14729d0566"
+    }
+  },
+  {
+    "number": "044",
+    "name": "Ibuki",
+    "familyName": "Tanga",
+    "school": "Gehenna",
+    "stars": 1,
+    "edition": "Ibuki (Swimsuit)",
+    "illustrator": "ビョルチ",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Ibuki",
+    "editionWiki": "https://bluearchive.wiki/wiki/Ibuki_(Swimsuit)",
+    "source": {
+      "portrait": "aae40e698fa5c6156ef2cf9cef2d45a76222643407fa41de2fe45507306a5ef3",
+      "collection": "ecf95c54d22695e6c0fa4e6225c33eef431bda30948ca42310aba0b529691347"
+    }
+  },
+  {
+    "number": "047",
+    "name": "Ichika",
+    "familyName": "Nakamasa",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "7peach",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Ichika",
+    "source": {
+      "portrait": "664100088202f8ef8d8005e458fcd8cfc1ebf44b072172216812424e98147380",
+      "collection": "eb4f263017cd6c6c18d3201af673866c91d5d45bfd817461132f718317454de7"
+    }
+  },
+  {
+    "number": "048",
+    "name": "Iori",
+    "familyName": "Shiromi",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Iori",
+    "source": {
+      "portrait": "2ca888b318756cb22032718ffda4edbee172db5016c2060c34d224931505702f",
+      "collection": "13572b5addb2fdc39af9060b69cfd5288bf06fa1c4be9d56842dc3ae7105ebff"
+    }
+  },
+  {
+    "number": "049",
+    "name": "Iroha",
+    "familyName": "Natsume",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Iroha",
+    "source": {
+      "portrait": "2a21826535ed74e574210d584412167e75220f675e794523e3f3a648ba13f8ea",
+      "collection": "c093a64f7ad074ccf46e38514285c57d38579d3b8de9cfa8e169be9acf2da82b"
+    }
+  },
+  {
+    "number": "050",
+    "name": "Izumi",
+    "familyName": "Shishidou",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Izumi",
+    "source": {
+      "portrait": "c70b57f10b19be0470dc0a98627e664aad64b76c3b11cbb22435f73ec921c850",
+      "collection": "2757ade2114bb712cc1c2354172fdb79daaf8866fa903a5fc2e5fcd3f9efa860"
+    }
+  },
+  {
+    "number": "052",
+    "name": "Izuna",
+    "familyName": "Kuda",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "はねこと",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Izuna",
+    "source": {
+      "portrait": "2886fd3519ec393ebda98c95e0b54f76db8a2ed9b6eb10d1ce5b054995aa853c",
+      "collection": "9c3d57c95ea776863d653029c050d59d208583ec5f883789656348cb0467ed4d"
+    }
+  },
+  {
+    "number": "053",
+    "name": "Junko",
+    "familyName": "Akashi",
+    "school": "Gehenna",
+    "stars": 2,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Junko",
+    "source": {
+      "portrait": "359d015cd2a1505c210799287097f04595efd6e3c41155cbdc206e6e1630030a",
+      "collection": "22a404d74e869d79fe712c76e4fc8a11655ce6c6a52a6a17a787b96fdee39278"
+    }
+  },
+  {
+    "number": "054",
+    "name": "Juri",
+    "familyName": "Ushimaki",
+    "school": "Gehenna",
+    "stars": 1,
+    "edition": "Juri (Part-Timer)",
+    "illustrator": "nino",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Juri",
+    "editionWiki": "https://bluearchive.wiki/wiki/Juri_(Part-Timer)",
+    "source": {
+      "portrait": "992027c5be65a199f51fe9164a3fb45d98ffa5c4306d852daf06e3a0f1cb52af",
+      "collection": "0f4ab38fdecd99712c508e2123da0b9866f57f0b77adbdce432d42b11c0c4266"
+    }
+  },
+  {
+    "number": "055",
+    "name": "Kaede",
+    "familyName": "Isami",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "kokosando",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kaede",
+    "source": {
+      "portrait": "953066fd4bb1bdcf573718e915510caacc441a02558a715a4f4643ab9713e215",
+      "collection": "61529e0d472aff274e03dc89da3af8e7cf93abf99599dafe9e868b76cc997d96"
+    }
+  },
+  {
+    "number": "057",
+    "name": "Kaho",
+    "familyName": "Kuwakami",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "7peach",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Kaho",
+    "source": {
+      "portrait": "5bf1c65d8f9b88e307905622418b1ece9c41c1a158b341a11eb8421f5eb42e8a",
+      "collection": "7e372404df50872e788811c01329cf7fb359eee2f6f057eda70803550f3541d5"
+    }
+  },
+  {
+    "number": "058",
+    "name": "Kanna",
+    "familyName": "Ogata",
+    "school": "Valkyrie",
+    "stars": 3,
+    "illustrator": "kokosando",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kanna",
+    "source": {
+      "portrait": "a6d3a094d824f5434f6b3f415cfde3d9f6fb161e68a327417c14a3bc70ef4a56",
+      "collection": "7789ef22d09f685fab7f62f159414b600b53ddb60625830a58d836cb937a39a7"
+    }
+  },
+  {
+    "number": "059",
+    "name": "Kanoe",
+    "familyName": "Itagaki",
+    "school": "WildHunt",
+    "stars": 3,
+    "illustrator": "GULIM",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Kanoe",
+    "source": {
+      "portrait": "42f5f82dcaa4abe460f8aae70b02cf79fdfcb229f39e683eb952cfee45d293a3",
+      "collection": "55e7b2ed64d65cb5a3f84a073af8065894e2e19a91503f2212c5aea5fd36e03c"
+    }
+  },
+  {
+    "number": "060",
+    "name": "Karin",
+    "familyName": "Kakudate",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Karin",
+    "source": {
+      "portrait": "93a2a24313c1b905c11f5788b07ef9247cb16e43cf722d5f7842101df76a100e",
+      "collection": "f62a7a107296c2d20dbce79f2ae35169ff7fc28e446ad670410c308689427e3e"
+    }
+  },
+  {
+    "number": "061",
+    "name": "Kasumi",
+    "familyName": "Kinugawa",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Kasumi",
+    "source": {
+      "portrait": "b7a3085bbacade84709ced97517829fabefcc4da8900acd298e2c2480df5a621",
+      "collection": "f18c69982f0d758701ee4577769ac1dad59db9f278151bce7f27c1bf62015914"
+    }
+  },
+  {
+    "number": "063",
+    "name": "Kayoko",
+    "familyName": "Onikata",
+    "school": "Gehenna",
+    "stars": 2,
+    "edition": "Kayoko (Dress)",
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Kayoko",
+    "editionWiki": "https://bluearchive.wiki/wiki/Kayoko_(Dress)",
+    "source": {
+      "portrait": "64e84afd116982665fa38119c637d4e6638c04b59672c09904221277394cc71f",
+      "collection": "76327c0d3710bc1f0d4c6ddec9fa6c38eab904ef7f38342e58a644c0ddc2785c"
+    }
+  },
+  {
+    "number": "064",
+    "name": "Kazusa",
+    "familyName": "Kyoyama",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kazusa",
+    "source": {
+      "portrait": "8d3b98ff9d9c4d24c9f40fbe340287eaab1fd56fadb95c4b914857769902bcf8",
+      "collection": "bf3eb437bfce39dc41f9e27ef88399ed4711d90037c0e02ca97df6fc33c57bf5"
+    }
+  },
+  {
+    "number": "065",
+    "name": "Kei",
+    "familyName": "",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "GULIM",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kei",
+    "source": {
+      "portrait": "73900a0d34d15a5aad2261c1059d1e74a7b1923f427920ff350782156dd40915",
+      "collection": "2ddef6aade206912270eb6f391a9ca5e938e1dd7c286cdbcf10bf08b2525667c"
+    }
+  },
+  {
+    "number": "066",
+    "name": "Kikyou",
+    "familyName": "Kiryuu",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kikyou",
+    "source": {
+      "portrait": "4c620e88fab06e4a09a358863519c67c904e81e714c7b390fe4eb4246c51ed63",
+      "collection": "3e1c8d799b7e9b619af21866ac9132abcc8999c8da8c0ebad4bcacb51e957be1"
+    }
+  },
+  {
+    "number": "068",
+    "name": "Kirara",
+    "familyName": "Yozakura",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Kirara",
+    "source": {
+      "portrait": "eaa1e893559f6d26f43fd573fad031524594f1dae54e90584e6938599dfcd04c",
+      "collection": "e4ae4c00f4291a13ab7831fb21a20955281633ac68353278684263834e0b96e7"
+    }
+  },
+  {
+    "number": "069",
+    "name": "Kirino",
+    "familyName": "Nakatsukasa",
+    "school": "Valkyrie",
+    "stars": 2,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Kirino",
+    "source": {
+      "portrait": "2f4325fee2786dc7093f9193d4d50bf015c4ee4ac0619d98502b2e662a8ee4f0",
+      "collection": "f3f4e5e48b9621eb0365eca54dfe86130be89c9b4a5ae7d97e0f7fa088d79f2f"
+    }
+  },
+  {
+    "number": "070",
+    "name": "Kisaki",
+    "familyName": "Ryuuge",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kisaki",
+    "source": {
+      "portrait": "8f3702bb264177ebe930639373d67d511566e2387a3aeddf3ac4e4a9eda909ea",
+      "collection": "7966b6fcbdfdb82c82db264d29256d0dc371878e987072ee8006427c34f947d6"
+    }
+  },
+  {
+    "number": "071",
+    "name": "Koharu",
+    "familyName": "Shimoe",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Koharu",
+    "source": {
+      "portrait": "b7b7c7c927c09d8650993557e44fdb6358b9054a699ef919c6df9777cab84cb3",
+      "collection": "aa0b0a4822cdc29d58b572503e654aff93715196e383ec37198f0f700b54c547"
+    }
+  },
+  {
+    "number": "073",
+    "name": "Kokona",
+    "familyName": "Sunohara",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "seicoh",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Kokona",
+    "source": {
+      "portrait": "810bcd3cfab9915800732a5bd4e12b889377f01704b42d6779647b904c19407b",
+      "collection": "fdf77687bfa07f69c10cacf980fb06476d33ad9ba6d98d19bf6fc33b35f282b8"
+    }
+  },
+  {
+    "number": "074",
+    "name": "Konoka",
+    "familyName": "Shima",
+    "school": "Valkyrie",
+    "stars": 3,
+    "illustrator": "dydldidl",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Konoka",
+    "source": {
+      "portrait": "c64c11ff798836ce11983b0c9cceee04cda6bd5050b185530e9a4f42b79a3b6f",
+      "collection": "edb93a096b2700e54723b129839acbfdc0992e40b42bad0ed1e8fe9b16d39dc2"
+    }
+  },
+  {
+    "number": "075",
+    "name": "Kotama",
+    "familyName": "Otose",
+    "school": "Millennium",
+    "stars": 1,
+    "edition": "Kotama (Camping)",
+    "illustrator": "mona",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kotama",
+    "editionWiki": "https://bluearchive.wiki/wiki/Kotama_(Camping)",
+    "source": {
+      "portrait": "e0816707429ce23ecb7d62f974d44b6c92456bbfd1d341ff823d54cbc6d7f06d",
+      "collection": "f0525a2238ea8700102bc7aea7209cd98f0de11bc823e3f4050f728e6cdd3ddb"
+    }
+  },
+  {
+    "number": "076",
+    "name": "Kotori",
+    "familyName": "Toyomi",
+    "school": "Millennium",
+    "stars": 1,
+    "edition": "Kotori (Cheerleader)",
+    "illustrator": "三脚たこ",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Kotori",
+    "editionWiki": "https://bluearchive.wiki/wiki/Kotori_(Cheerleader)",
+    "source": {
+      "portrait": "1ea943fc55ef0c7c0b7d0aeb3bd2cea8cd75a30d5ecb73d16a2854155942174a",
+      "collection": "981e22e0eb5c782001a29ae4f3dddcd0431a571be63eac04fd804d097a6556aa"
+    }
+  },
+  {
+    "number": "078",
+    "name": "Koyuki",
+    "familyName": "Kurosaki",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "MISOM150",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Koyuki",
+    "source": {
+      "portrait": "2db6cf87e8356db084b9109fd24ed91dc68e5e824962b724dba7b3f7f8c7188d",
+      "collection": "daaa16185b6a841c32774b7d70a0f0d1665528d7ada01753f3473f582b0d00aa"
+    }
+  },
+  {
+    "number": "079",
+    "name": "Kurumi",
+    "familyName": "Takakura",
+    "school": "SRT",
+    "stars": 3,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Kurumi",
+    "source": {
+      "portrait": "20c8b07cd28c7e9c5c062e370ab6c5fcba259d5414e66c1dd65a4f4ed4413577",
+      "collection": "2937c751f4442e5c94a483d11d85d15c580e846b0f84413aece38d25709fc1ac"
+    }
+  },
+  {
+    "number": "080",
+    "name": "Maki",
+    "familyName": "Konuri",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Maki",
+    "source": {
+      "portrait": "d121e2104a3f42b32d8006d5b47af5dccf5539b060a740928c1453a741e846a9",
+      "collection": "867b97d41b1adcfd473fd858d0f969fc36ab788581cbdf28bed4d8b65d1b2270"
+    }
+  },
+  {
+    "number": "081",
+    "name": "Makoto",
+    "familyName": "Hanuma",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Makoto",
+    "source": {
+      "portrait": "b6bfa259f441a60efe28c87b669c74ec3ee7c6289a644bdbc0f3d23c3afb5060",
+      "collection": "a464d11c46815b20eefbb4eed560a488d2445000cdd25d49380e6c12bb043b04"
+    }
+  },
+  {
+    "number": "083",
+    "name": "Mari",
+    "familyName": "Iochi",
+    "school": "Trinity",
+    "stars": 2,
+    "edition": "Mari (Idol)",
+    "illustrator": "DoReMi",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Mari",
+    "editionWiki": "https://bluearchive.wiki/wiki/Mari_(Idol)",
+    "source": {
+      "portrait": "515a20f566a80c6d4923134bdfe98edc3ba3abf9bf43f5b6ea5bf343a6f166fe",
+      "collection": "970e4048ed595dbccaab2b96f3f8cbb2b0409240d08e93c99fb15b85ee7e9506"
+    }
+  },
+  {
+    "number": "084",
+    "name": "Marina",
+    "familyName": "Ikekura",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Marina",
+    "source": {
+      "portrait": "a8b11a9adbaf77dbe05e3d8269fa0eae9e3b4d8cf6e8fff8a1172bbddb1afa7f",
+      "collection": "cfe08d5d59277784f316028c9037a05d00c45169d1a1fa80ed66bafc2b76714b"
+    }
+  },
+  {
+    "number": "085",
+    "name": "Mashiro",
+    "familyName": "Shizuyama",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "ポップキュン",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Mashiro",
+    "source": {
+      "portrait": "6c57022a23bbd91343d1753acc043be580790324b4b717bf327d7dec852cfa0d",
+      "collection": "861e1e15826dbf93201ea040589ceca8cb6dda8e8e6383ee43f05d35bbf57e78"
+    }
+  },
+  {
+    "number": "086",
+    "name": "Megu",
+    "familyName": "Shimokura",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "NAMYO",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Megu",
+    "source": {
+      "portrait": "c886c8d2278cc8c95d382ba17a564eaff33d4ffb875d54616e11b557e22312b0",
+      "collection": "cce547b2f5b0f6004116aa651dd7ff2215819299bd948257771a08da61c66c2f"
+    }
+  },
+  {
+    "number": "088",
+    "name": "Meru",
+    "familyName": "Himeki",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "ぶくろて",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Meru",
+    "source": {
+      "portrait": "cd65c0f6a565a946d5846e765187e1dc57914482e8aa84ec7375da94da93ae5e",
+      "collection": "58f4a1877081444eafe7ad58747ba7123ca99143918bbc7e8dd84c9736ca8e2b"
+    }
+  },
+  {
+    "number": "089",
+    "name": "Michiru",
+    "familyName": "Chidori",
+    "school": "Hyakkiyako",
+    "stars": 1,
+    "edition": "Michiru (Dress)",
+    "illustrator": "seicoh",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Michiru",
+    "editionWiki": "https://bluearchive.wiki/wiki/Michiru_(Dress)",
+    "source": {
+      "portrait": "fca0ddde0968b40ade175eb19a1f9939a18e5428a9dbac855157b302f117f5a1",
+      "collection": "8ee2524f10217567bf43540cfd8fbd2c796545ec7e54ac02bc0ec116bff46178"
+    }
+  },
+  {
+    "number": "090",
+    "name": "Midori",
+    "familyName": "Saiba",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "キキ",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Midori",
+    "source": {
+      "portrait": "4179317174f1187ec99b9d5a2c9e3699a056bf3f525a8c3af959be3b20888d0f",
+      "collection": "90c557133b567f529492e42d4b5dbd9097cb68174328cfac0efc26bfea2c0506"
+    }
+  },
+  {
+    "number": "091",
+    "name": "Mika",
+    "familyName": "Misono",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Mika",
+    "source": {
+      "portrait": "bba1481ef6c2485bbf68f08f9bdfc3c11fb34745e949c3f609215be3d2b981c5",
+      "collection": "30bc0dc52083d2f697274699b962cf135a4217b929007675ab2792d277ef3bb2"
+    }
+  },
+  {
+    "number": "092",
+    "name": "Mimori",
+    "familyName": "Mizuha",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "tokki",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Mimori",
+    "source": {
+      "portrait": "2b1c6fbdd9dd290814a35813982b9253e63aaf7dd80e4e912d7e5027bee77255",
+      "collection": "aeefdcbf4048969a512ac3e06d6aac059ee5a9719614697446c4e103fe582846"
+    }
+  },
+  {
+    "number": "094",
+    "name": "Mina",
+    "familyName": "Konoe",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "MISOM150",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Mina",
+    "source": {
+      "portrait": "da6edd7f7067e56b05d9b66dcf9f7c2a4579658bf76d14fe50b7d7f211623126",
+      "collection": "3820cd5cf1a0119b72da524d694aa5443bbb5568e7ae5f0879399c2abe3caaea"
+    }
+  },
+  {
+    "number": "095",
+    "name": "Mine",
+    "familyName": "Aomori",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "ni02",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Mine",
+    "source": {
+      "portrait": "4723cad2e3e24c0ab98cda4fe929561cfec21cb38d09fc832ed169105980077f",
+      "collection": "f86cf557cb1f902adc4466fe577c784a92570764a79bbdff5a8073f4d9bb78ba"
+    }
+  },
+  {
+    "number": "096",
+    "name": "Minori",
+    "familyName": "Yasumori",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "7peach",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Minori",
+    "source": {
+      "portrait": "3bc58b2d524d0197729d75f33c4a6edb3ab4d231e42a8648bb819f20909970bc",
+      "collection": "32d25fe89a8cf27cae1db9017941c244f1782e2d5292d11c47f999818bfdd7a6"
+    }
+  },
+  {
+    "number": "097",
+    "name": "Misaka Mikoto",
+    "familyName": "Misaka",
+    "school": "Tokiwadai",
+    "stars": 3,
+    "illustrator": "ミミトケ",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Misaka_Mikoto",
+    "source": {
+      "portrait": "2869a0322032ed6012a1309232e5a4bc10cbdd70db1a83ec06bcea3ee8fe53fe",
+      "collection": "4c52c038b38b0f35d78de9067d3ea08e0d8ef27a906b45b962c4372498930b04"
+    }
+  },
+  {
+    "number": "099",
+    "name": "Misaki",
+    "familyName": "Imashino",
+    "school": "Arius",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Misaki",
+    "source": {
+      "portrait": "6e70f83a625c7f65a106ed950bcc31c6a7b87b9b2e3e0fcb35d061a0f14eef5a",
+      "collection": "a4abe179edb40949a4e80cb128f99a995e924e84269b5294b229db2cddaf7144"
+    }
+  },
+  {
+    "number": "100",
+    "name": "Miyako",
+    "familyName": "Tsukiyuki",
+    "school": "SRT",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Miyako",
+    "source": {
+      "portrait": "74ede543db85be87f08ce3dd0c780074ee408e258f2bde0f76b328638276bbe2",
+      "collection": "2f8a525944fc3f8e254112dd9b985734b7664fbe1aa9e47b484548fe209f9dfa"
+    }
+  },
+  {
+    "number": "101",
+    "name": "Miyo",
+    "familyName": "Sakurai",
+    "school": "WildHunt",
+    "stars": 3,
+    "illustrator": "Paruru",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Miyo",
+    "source": {
+      "portrait": "da76873645f3ea07abef785fd19eeef9d3f9fabb060fe12ab0bc8175012afe55",
+      "collection": "04460b4bac10233e87823ba2825aab8b08ab726ad00dcd37c35fff818b83c504"
+    }
+  },
+  {
+    "number": "102",
+    "name": "Miyu",
+    "familyName": "Kasumizawa",
+    "school": "SRT",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Miyu",
+    "source": {
+      "portrait": "cb3ab93cb37618522e5033dfe3471187287ce433f82b9feece19249105ace54a",
+      "collection": "03dbe73fc086ecd9956c34b5b262b1cc096170c308af198d21784720c301a9b8"
+    }
+  },
+  {
+    "number": "104",
+    "name": "Moe",
+    "familyName": "Kazekura",
+    "school": "SRT",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Moe",
+    "source": {
+      "portrait": "118ee87d7ebe6ac4032268899358c5ae2663a633689fd5418ba592196e04a61a",
+      "collection": "f1eb7fd50f2bb466760c4aa45822c7cdb5e958074bc2e58c783879198c700533"
+    }
+  },
+  {
+    "number": "105",
+    "name": "Momiji",
+    "familyName": "Akiizumi",
+    "school": "RedWinter",
+    "stars": 2,
+    "illustrator": "キキ",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Momiji",
+    "source": {
+      "portrait": "f17a695e2a523f6d02f4b409118606af49578e6204fedb8e2e9b2fc7c86ffb6d",
+      "collection": "e5f4a97e99b271795bb5a185fe65a7acbbba2f723bc079a7a5c23636c76515fd"
+    }
+  },
+  {
+    "number": "106",
+    "name": "Momoi",
+    "familyName": "Saiba",
+    "school": "Millennium",
+    "stars": 2,
+    "edition": "Momoi (Maid)",
+    "illustrator": "キキ",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Momoi",
+    "editionWiki": "https://bluearchive.wiki/wiki/Momoi_(Maid)",
+    "source": {
+      "portrait": "d1afc005911fcd12a1e5aaa4bfd3cb5b30296ce56b71b54e75de7f88ec976120",
+      "collection": "6eec8ed8daa8da13e383629cc63d086797b6b293c1898733d599442bb4f3504d"
+    }
+  },
+  {
+    "number": "107",
+    "name": "Mutsuki",
+    "familyName": "Asagi",
+    "school": "Gehenna",
+    "stars": 2,
+    "edition": "Mutsuki (Dress)",
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Mutsuki",
+    "editionWiki": "https://bluearchive.wiki/wiki/Mutsuki_(Dress)",
+    "source": {
+      "portrait": "29c32b29b07429490427f04ca1a8399084f7d51d45a181bd3515943329d1be5d",
+      "collection": "17022b1fce75a5145487403b8c4f10d3670521d8d2bda6960adc0fa52780f378"
+    }
+  },
+  {
+    "number": "109",
+    "name": "Nagisa",
+    "familyName": "Kirifuji",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Nagisa",
+    "source": {
+      "portrait": "5dcb4b1b4e4d6949d696711e5e1bae4c2180837c6e808a504206ea41ede06330",
+      "collection": "f0e470ce10460ffce33102ef47a15ad7fa7958b515b67917a53282f771ad1fa9"
+    }
+  },
+  {
+    "number": "110",
+    "name": "Nagusa",
+    "familyName": "Goryou",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Nagusa",
+    "source": {
+      "portrait": "2557f5b86e4fae714e413c3057477e56020e98f3a79daf869af09a25845049ab",
+      "collection": "a19256bd99d373356cd436efe50fd058db338cef4b35339439298b26aebb40bf"
+    }
+  },
+  {
+    "number": "111",
+    "name": "Natsu",
+    "familyName": "Yutori",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "kokosando",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Natsu",
+    "source": {
+      "portrait": "6960d7d6107e381a57dc1024fc0e22e7fad888abd67358b16411615383943cd6",
+      "collection": "a78f0a126562f2a803e059d366868e92e3420d19e623ac44782999b44cff96c7"
+    }
+  },
+  {
+    "number": "112",
+    "name": "Neru",
+    "familyName": "Mikamo",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Neru",
+    "source": {
+      "portrait": "e1e486125b5c86559084161fb41848759acf5f773e8b1811122390c81f156098",
+      "collection": "66b663da4bead8887b61ca10c976f9b38fd69c29df5c42b8d715897c3b9adf92"
+    }
+  },
+  {
+    "number": "114",
+    "name": "Niko",
+    "familyName": "Yoshino",
+    "school": "SRT",
+    "stars": 3,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Niko",
+    "source": {
+      "portrait": "f018ce04a214d686b3f2ca8a08eb84d6dbd279e552e9127d931f379564a7a380",
+      "collection": "2aabbfe7152c0593fc7933f5278889d1e44e25106b058c98cb5446e6d3a740ad"
+    }
+  },
+  {
+    "number": "115",
+    "name": "Niya",
+    "familyName": "Amachi",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "にぎりうさぎ",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Niya",
+    "source": {
+      "portrait": "2cf4c7e55c0c17159905d902fdeb668ee9ad213a140d040540a17cf6501a8a8b",
+      "collection": "44dd15f60cc12f4594db61503e74cd7c62fdc8bce806eada1fe480f08291f61d"
+    }
+  },
+  {
+    "number": "116",
+    "name": "Noa",
+    "familyName": "Ushio",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Noa",
+    "source": {
+      "portrait": "592d83dafdbcad30f72e938716872095bd99bcbcbf4d7c196b3a1ffc703cc563",
+      "collection": "161a68b46d7147907162bf8ebb8059b64ff90179e58709fa8f85088a918c4ff4"
+    }
+  },
+  {
+    "number": "117",
+    "name": "Nodoka",
+    "familyName": "Amami",
+    "school": "RedWinter",
+    "stars": 1,
+    "edition": "Nodoka (Hot Spring)",
+    "illustrator": "日下雲",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Nodoka",
+    "editionWiki": "https://bluearchive.wiki/wiki/Nodoka_(Hot_Spring)",
+    "source": {
+      "portrait": "1b9f8863d557f4ecec0e2ca31b0cee3ef5b88b3e0fd1f98bd13965b4abe800e0",
+      "collection": "657c5a1b0eef8eab39141fce8350c67798de22df0c1dc8a439f9d13e4f3e87e0"
+    }
+  },
+  {
+    "number": "126",
+    "name": "Nonomi",
+    "familyName": "Izayoi",
+    "school": "Abydos",
+    "stars": 2,
+    "edition": "Nonomi (Swimsuit)",
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Nonomi",
+    "editionWiki": "https://bluearchive.wiki/wiki/Nonomi_(Swimsuit)",
+    "source": {
+      "portrait": "11a999bb2edd1b8ec0cad8d8144d1c4f43537396047c9311785e234e20b5a596",
+      "collection": "c4f214d3c871b9d121a8c48e3ed13d0e2c278b7a8304f10fb1a18a9dbeeb76f7"
+    }
+  },
+  {
+    "number": "118",
+    "name": "Nozomi",
+    "familyName": "Tachibana",
+    "school": "Highlander",
+    "stars": 3,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Nozomi",
+    "source": {
+      "portrait": "29439af479f5bcec081ec9eed14494ddbcffbddbd8d7e879f48fd8136adff5b8",
+      "collection": "0100109b6e3f8d9b7df1cf682261a371113c656f476d8880a2cb556ead9ec8b9"
+    }
+  },
+  {
+    "number": "120",
+    "name": "Otogi",
+    "familyName": "Tenjinyama",
+    "school": "SRT",
+    "stars": 1,
+    "illustrator": "MISOM150",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Otogi",
+    "source": {
+      "portrait": "1f15287ab87b42a176456506d6461420cbe323862701e3641e39987522765035",
+      "collection": "b0607e26dd595f8ef13da1fc1b7f86f947ef23e46862ba5af2508a36ab6114e2"
+    }
+  },
+  {
+    "number": "121",
+    "name": "Pina",
+    "familyName": "Asahina",
+    "school": "Hyakkiyako",
+    "stars": 1,
+    "edition": "Pina (Guide)",
+    "illustrator": "OSUK2",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Pina",
+    "editionWiki": "https://bluearchive.wiki/wiki/Pina_(Guide)",
+    "source": {
+      "portrait": "7ec69af6629daa05f1b687ebbda7c770f8c059198358dca71b5f27eedb05e75c",
+      "collection": "d3e1d65ad80b31e92913b7ee1cf6a65b55ef91c53da461b104d21260235f9e23"
+    }
+  },
+  {
+    "number": "122",
+    "name": "Rabu",
+    "familyName": "Komakaze",
+    "school": "Trinity",
+    "stars": 1,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Rabu",
+    "source": {
+      "portrait": "025bcc7ea3bd2c10de595661adbf37ce21cfd35d5cf25105dc683014949a9eff",
+      "collection": "77606c2e7bfc1cc81f5b39c3893b0c933ec2dddc899554e93a73a700ec9857ac"
+    }
+  },
+  {
+    "number": "123",
+    "name": "Rei",
+    "familyName": "Nomasa",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "MISOM150",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Rei",
+    "source": {
+      "portrait": "e758d2e3cfc3ad8eb902dd2efa566e9719ac9937ff88bb0de9e8ea627d64e34c",
+      "collection": "abb85891762ce9fb7da7e2f4d44bb8f0b097d4c6a73ee294c4aaebf645e86f34"
+    }
+  },
+  {
+    "number": "125",
+    "name": "Reijo",
+    "familyName": "Kayama",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "MISOM150",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Reijo",
+    "source": {
+      "portrait": "4a0a556597cb2dfb4c1a568bda6714809a798d0a623722a87dfd79b4d50f5bea",
+      "collection": "0cc50fbf72f171dfd35e4a789e3cccaad443e014a3d988d79269803e18437067"
+    }
+  },
+  {
+    "number": "127",
+    "name": "Reisa",
+    "familyName": "Uzawa",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "kokosando",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Reisa",
+    "source": {
+      "portrait": "379ae7c2d92117dd8fc6674843af5e39938fc616af45ba4991ea6fc6aae4f5ae",
+      "collection": "2e6173dd09be0eadfbaca9de763a0fb436dd9f2720fd8baa0633169fa591b2ab"
+    }
+  },
+  {
+    "number": "128",
+    "name": "Rena",
+    "familyName": "Kinui",
+    "school": "WildHunt",
+    "stars": 3,
+    "illustrator": "GULIM",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Rena",
+    "source": {
+      "portrait": "fa7a3c63a4d49deba3723cd908b70973c1e7e2bfa78718fdaba411c195715dc3",
+      "collection": "e6f736e97a65dcfa62a63020d371207e8fe7c1b8d0407db8e139f156e82fca15"
+    }
+  },
+  {
+    "number": "130",
+    "name": "Renge",
+    "familyName": "Fuwa",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Renge",
+    "source": {
+      "portrait": "b0e7d93f340cec7fc6a91f33e221f11379d67287212b3bd55f6db491e16c2476",
+      "collection": "718306efd66563cc8ec43732d331ebd9957f1a575e233683cbacc9bca703c4f4"
+    }
+  },
+  {
+    "number": "129",
+    "name": "Rio",
+    "familyName": "Tsukatsuki",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Rio",
+    "source": {
+      "portrait": "40f3aeec7e06d36c59565b52223e3dc251d8b69504c754cc9cdfc3fc7ff51c91",
+      "collection": "08921123d86a0ef2d05486f34b80075fe6458ded6d0a66a2c95ef546799a1130"
+    }
+  },
+  {
+    "number": "132",
+    "name": "Ritsu",
+    "familyName": "Usuba",
+    "school": "WildHunt",
+    "stars": 3,
+    "illustrator": "Paruru",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Ritsu",
+    "source": {
+      "portrait": "f9614cc3c21328c25cd1ab398d5d52a8d2e965ad5d0bb585a0122b222559b1c5",
+      "collection": "70104f23d2a6b7044a0743553c8d481530b92febe6abd7a1e4fb98e2d9bb62d8"
+    }
+  },
+  {
+    "number": "133",
+    "name": "Rumi",
+    "familyName": "Akeshiro",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "カンザリン",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Rumi",
+    "source": {
+      "portrait": "89f5478d0a1f9ebf3bcf15586a9c1483ca2376a69ff8cc1df4850f9b581053ce",
+      "collection": "ccc24cd88d261250988174e7b68ed01ba62b8ee7b6a47a8fb330dd12b0033d6d"
+    }
+  },
+  {
+    "number": "134",
+    "name": "Saki",
+    "familyName": "Sorai",
+    "school": "SRT",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Saki",
+    "source": {
+      "portrait": "6f01084997bf16ac66f0c23381b2ff6e6d7844753cbccf40ccb6877ce668e5fd",
+      "collection": "134c09c7e85c7bf2cb706a1dd9018d7090fd41526deaa5fe8f56d6c4e57d502a"
+    }
+  },
+  {
+    "number": "135",
+    "name": "Sakurako",
+    "familyName": "Utazumi",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Sakurako",
+    "source": {
+      "portrait": "cea466b428a04b83f315a6330c9389b88d251b9107c6195e705162701eba9165",
+      "collection": "885070d9f0964d25ce72561d14e0b4a5f7cd183e0e152c246247d6e8c1956af4"
+    }
+  },
+  {
+    "number": "137",
+    "name": "Saori",
+    "familyName": "Joumae",
+    "school": "Arius",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Saori",
+    "source": {
+      "portrait": "59e7f1c6b41f19787abd4a30713c8b02d65e70f83a4d8ca408415b110cef2d5e",
+      "collection": "b8e7aaf89d365c8fb27dff17782193a6fb22a8091c37cf5a0c871acda88eb8fb"
+    }
+  },
+  {
+    "number": "138",
+    "name": "Saten Ruiko",
+    "familyName": "Saten",
+    "school": "Sakugawa",
+    "stars": 1,
+    "illustrator": "ミミトケ",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Saten_Ruiko",
+    "source": {
+      "portrait": "0236cba25dc1d92ff546bb84327e3cc3415b7a3515eb916c890d58d09278cd2e",
+      "collection": "a30922ced6be4d9ba9151393717bcc4c9a69f36e9144bd43bfaf46683f10030e"
+    }
+  },
+  {
+    "number": "139",
+    "name": "Satsuki",
+    "familyName": "Kyougoku",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Satsuki",
+    "source": {
+      "portrait": "3f6a8f46670fc50da3a0d88cc7355da5f38d94294564e97e02564f93b78d54ef",
+      "collection": "7e4305a8a78f1e65ac037c3afd6f32fe2bd3969979f43ae0e992d06c5c07aec7"
+    }
+  },
+  {
+    "number": "140",
+    "name": "Saya",
+    "familyName": "Yakushi",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "whoisshe",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Saya",
+    "source": {
+      "portrait": "c5a38528c6c062113cdbeab080422e1e6902d369339848ee8c051e7901d7bd22",
+      "collection": "2fc64e3a5b97ab1c8c0131f2d6e444fec49d5c76b69e9b17a9fa656d1971bf57"
+    }
+  },
+  {
+    "number": "142",
+    "name": "Seia",
+    "familyName": "Yurizono",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "kokosando",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Seia",
+    "source": {
+      "portrait": "760e9f16f2276c055691c75bfac8d9084c266827e093d1c14971efd20a651dd5",
+      "collection": "e7f4b5e1c41aa28a1c1279fc0f101335f70fa051a2077d867810725083616c7a"
+    }
+  },
+  {
+    "number": "143",
+    "name": "Sena",
+    "familyName": "Himuro",
+    "school": "Gehenna",
+    "stars": 3,
+    "illustrator": "イコモチ",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Sena",
+    "source": {
+      "portrait": "8d9a82b5557d01f3352bfc629fd78e6dbf10d27008c99ff863143c6a7768122a",
+      "collection": "bfa3fb22fa7b7e1db11df7a52c34e0ecfb7ff11cf56a9abbc317610aaba222cb"
+    }
+  },
+  {
+    "number": "144",
+    "name": "Serika",
+    "familyName": "Kuromi",
+    "school": "Abydos",
+    "stars": 2,
+    "edition": "Serika (Swimsuit)",
+    "illustrator": "Hwansang",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Serika",
+    "editionWiki": "https://bluearchive.wiki/wiki/Serika_(Swimsuit)",
+    "source": {
+      "portrait": "99b2a16b68379e40625a8e50af59cc89b744f884c097e85ba6593666cb73153e",
+      "collection": "8c40527d96456c36860aef345146122dccd53c7079f5f7623794276025415c4b"
+    }
+  },
+  {
+    "number": "145",
+    "name": "Serina",
+    "familyName": "Sumi",
+    "school": "Trinity",
+    "stars": 1,
+    "edition": "Serina (Christmas)",
+    "illustrator": "RONOPU",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Serina",
+    "editionWiki": "https://bluearchive.wiki/wiki/Serina_(Christmas)",
+    "source": {
+      "portrait": "c3898fcdbf14839c7f8169e46c77525ff2f577a73dbce11e2d9fddbba719944b",
+      "collection": "9f9ada2f7a8d35ff8333ae6e064b8320b878f1a56e47f4e88ff0c067c8befb12"
+    }
+  },
+  {
+    "number": "146",
+    "name": "Shigure",
+    "familyName": "Mayoi",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "ミミトケ",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Shigure",
+    "source": {
+      "portrait": "79a5bff017436a7dd41ac1ac2a2b9abb11a46390c3fb70a6f72dbf623c65c879",
+      "collection": "2336d943083619f41442e98a2720cdceb56a3b334c348c5f3055da90c7ab39c4"
+    }
+  },
+  {
+    "number": "148",
+    "name": "Shimiko",
+    "familyName": "Endou",
+    "school": "Trinity",
+    "stars": 1,
+    "edition": "Shimiko (Magical)",
+    "illustrator": "あやみ",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Shimiko",
+    "editionWiki": "https://bluearchive.wiki/wiki/Shimiko_(Magical)",
+    "source": {
+      "portrait": "e1c9e1050882d56ab858ea1581b72ea069fc528af3d9011a7f686190325b9159",
+      "collection": "98414d100b0fe34d9fd4c11e260aee3954cb505981ea2251956213b35916bd85"
+    }
+  },
+  {
+    "number": "149",
+    "name": "Shiroko",
+    "familyName": "Sunaookami",
+    "school": "Abydos",
+    "stars": 3,
+    "illustrator": "Hwansang",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Shiroko",
+    "source": {
+      "portrait": "bc69c765c70e31a8ce8e029091d6bf3392ab1f18d1ea16b9f179daeefe1543aa",
+      "collection": "26513b6e70745364925aaa56a8a6197a59ce0ba565e247b963bb9314d1de60da"
+    }
+  },
+  {
+    "number": "150",
+    "name": "Shiroko*Terror",
+    "familyName": "Sunaookami",
+    "school": "Abydos",
+    "stars": 3,
+    "illustrator": "Doremsan2j",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Shiroko%EF%BC%8ATerror",
+    "source": {
+      "portrait": "663c7f4432188e87cfea5d311afcdc11857d30bd2e1ac37c74533e66ba145117",
+      "collection": "d47ec3db0971725fded4e01f210e4d07a6f27bb8e26665cab355d36424a952c7"
+    }
+  },
+  {
+    "number": "151",
+    "name": "Shizuko",
+    "familyName": "Kawawa",
+    "school": "Hyakkiyako",
+    "stars": 2,
+    "illustrator": "whoisshe",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Shizuko",
+    "source": {
+      "portrait": "24f9b51fabc5312a5761864edf9cb18d0c99a4a9cf95beefb2770a3b6198a869",
+      "collection": "a42baee27012e7bd896e356c8ed0139bdca57c734b56f0b4352d60e9be69adf0"
+    }
+  },
+  {
+    "number": "153",
+    "name": "Shokuhou Misaki",
+    "familyName": "Shokuhou",
+    "school": "Tokiwadai",
+    "stars": 3,
+    "illustrator": "ミミトケ",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Shokuhou_Misaki",
+    "source": {
+      "portrait": "a24cf0eee3805ae68ade926918146b2e6a8d4ede6f19430e65861ebe3cf2645f",
+      "collection": "422b54a087b5d59509c330791160ff6e11509a8dc73c51a9fa4867c27d27740a"
+    }
+  },
+  {
+    "number": "154",
+    "name": "Shun",
+    "familyName": "Sunohara",
+    "school": "Shanhaijing",
+    "stars": 3,
+    "illustrator": "9ml",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Shun",
+    "source": {
+      "portrait": "c01236736a695d84c9096fe44e341428b3ab6bd3022c5d1813ecc747ca9d4b03",
+      "collection": "11ab48fb2317115fb57b25603ab206e74ac4e7db5a20658bcc1de701322139b4"
+    }
+  },
+  {
+    "number": "155",
+    "name": "Subaru",
+    "familyName": "Kakehashi",
+    "school": "Arius",
+    "stars": 3,
+    "illustrator": "nemoga",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Subaru",
+    "source": {
+      "portrait": "f8490de20111776a1a002b9a66b14f187830d32cfffefe6e4b132c8d7fa9b411",
+      "collection": "6bd55867fc66d35915280c2d77b70bd6cea65498a3cbc36a18fa7017188c4c3f"
+    }
+  },
+  {
+    "number": "156",
+    "name": "Sumire",
+    "familyName": "Otohana",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "Fame",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Sumire",
+    "source": {
+      "portrait": "e14b0dbb57fc2f5101819ba6727f09a3dea09303c15bd40db84e93e17730285f",
+      "collection": "7accc1623a124ab158f26ad2570883a72d9c4d1a3bbcd825981148ee1f4a581c"
+    }
+  },
+  {
+    "number": "158",
+    "name": "Suzumi",
+    "familyName": "Morizuki",
+    "school": "Trinity",
+    "stars": 1,
+    "edition": "Suzumi (Magical)",
+    "illustrator": "Empew",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Suzumi",
+    "editionWiki": "https://bluearchive.wiki/wiki/Suzumi_(Magical)",
+    "source": {
+      "portrait": "75e81a3ab0e7b64aeace0dc0d39ad8fab15a9d722c57da075c4e8ea4a28f1b9b",
+      "collection": "10d3cadecb335deff2d9ac2cb87d125ba6726c9cc5e16db7334bb40d0dba0f14"
+    }
+  },
+  {
+    "number": "159",
+    "name": "Takane",
+    "familyName": "Miyoshi",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Takane",
+    "source": {
+      "portrait": "00365da8663d70d1b5c0605c2ae07a1c145422571e25c41fc657b95458e78813",
+      "collection": "fe5004f8da2900390616e3570d43402f109f962fb0b997e327d9f0a3bc594d9a"
+    }
+  },
+  {
+    "number": "160",
+    "name": "Toki",
+    "familyName": "Asuma",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "DoReMi",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Toki",
+    "source": {
+      "portrait": "db53b0ae921c23d24b49524d619646586e4195e72d7ab42ac1b15870d382d0e2",
+      "collection": "94b8b07aa3abaf82d7bfa7d57bbc5864bbab01c15f3ca143c133d240394df22d"
+    }
+  },
+  {
+    "number": "161",
+    "name": "Tomoe",
+    "familyName": "Sashiro",
+    "school": "RedWinter",
+    "stars": 1,
+    "edition": "Tomoe (Qipao)",
+    "illustrator": "mery",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Tomoe",
+    "editionWiki": "https://bluearchive.wiki/wiki/Tomoe_(Qipao)",
+    "source": {
+      "portrait": "2cc46cbfe34d9b732169f7c2520cfef7b17639004cb50effbf65283a46b0056f",
+      "collection": "7fe381711d9fea9e0fb7e0eb588d78182caa2598b3c8fbca20adb7c263411d6e"
+    }
+  },
+  {
+    "number": "164",
+    "name": "Tsubaki",
+    "familyName": "Kasuga",
+    "school": "Hyakkiyako",
+    "stars": 2,
+    "edition": "Tsubaki (Guide)",
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Tsubaki",
+    "editionWiki": "https://bluearchive.wiki/wiki/Tsubaki_(Guide)",
+    "source": {
+      "portrait": "6fd2befbefa5e59d10e18004694841ae8697ce6dff45823e47187f8acf2e6ae9",
+      "collection": "4f336d78d6ba948e9005def55101ca03b3fe244ee6fc3eaa50d9f283c4834427"
+    }
+  },
+  {
+    "number": "166",
+    "name": "Tsukuyo",
+    "familyName": "Ono",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "にぎりうさぎ",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Tsukuyo",
+    "source": {
+      "portrait": "9c6e21f460c259f4187b61d40c3e380682d0bf0dedbc2f24001fbe4396830f01",
+      "collection": "1442fa57b2f672591690318bf3c37bf7cedd3a55aeae6ebd4f68d2fc585a5dbc"
+    }
+  },
+  {
+    "number": "163",
+    "name": "Tsurugi",
+    "familyName": "Kenzaki",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Tsurugi",
+    "source": {
+      "portrait": "2d98b3d758defd556a59f0481e3938b7f3f0c51865cc0af3d1dcf13a15e0aba5",
+      "collection": "a7cf88a7e00e555d922a5410f428adf4db6ed91cb547161b94911d8c21c4e941"
+    }
+  },
+  {
+    "number": "165",
+    "name": "Ui",
+    "familyName": "Kozeki",
+    "school": "Trinity",
+    "stars": 3,
+    "illustrator": "CHILD",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Ui",
+    "source": {
+      "portrait": "53913214d96cb10b4c01525f954e9abe8bf6a56e428678c599c6fbc954afe54a",
+      "collection": "311c505082f14fef5b764f43b3a598a13bfe5e76e35a79d172bacd0f6677853b"
+    }
+  },
+  {
+    "number": "167",
+    "name": "Umika",
+    "familyName": "Satohama",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "eno",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Umika",
+    "source": {
+      "portrait": "6f1d61d02d19be449688a43cfe0dd9f40ac141b2c058c475210ebb1656733efb",
+      "collection": "88527a707a3915fae7960f2c4d9e9a7d752460fe64f0bd81bfa910156ad7858d"
+    }
+  },
+  {
+    "number": "168",
+    "name": "Utaha",
+    "familyName": "Shiraishi",
+    "school": "Millennium",
+    "stars": 2,
+    "edition": "Utaha (Cheerleader)",
+    "illustrator": "やまかわ",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Utaha",
+    "editionWiki": "https://bluearchive.wiki/wiki/Utaha_(Cheerleader)",
+    "source": {
+      "portrait": "a1755fd654166a09e3759364ac90b11aae86fdf4c7305074a9b65c325bd68a41",
+      "collection": "8b8cd5bab8fd29a34e80796644d787617dc5cf61d41f9214f50305a8b30c4966"
+    }
+  },
+  {
+    "number": "170",
+    "name": "Wakamo",
+    "familyName": "Kosaka",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "NAMYO",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Wakamo",
+    "source": {
+      "portrait": "146e967ad3a2b3cde192a9a3518fe14ebca28ee011160f52dcb81ef5cd477aeb",
+      "collection": "51ebbc1f3e6a423d83cb7c6a7af434c7973233818b459182dc38850f6eb84087"
+    }
+  },
+  {
+    "number": "171",
+    "name": "Yakumo",
+    "familyName": "Aramaki",
+    "school": "RedWinter",
+    "stars": 3,
+    "illustrator": "kokosando",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Yakumo",
+    "source": {
+      "portrait": "a20fde991560df2d2f69b7e6c231f7f55ab04df35cc1c9ddfa8650239075caaa",
+      "collection": "7659b29e897ab0fb730898276328f03c0b73521c0cad8cd6b31274de056650ba"
+    }
+  },
+  {
+    "number": "172",
+    "name": "Yoshimi",
+    "familyName": "Ibaragi",
+    "school": "Trinity",
+    "stars": 1,
+    "edition": "Yoshimi (Band)",
+    "illustrator": "Mx2J",
+    "type": "special",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Yoshimi",
+    "editionWiki": "https://bluearchive.wiki/wiki/Yoshimi_(Band)",
+    "source": {
+      "portrait": "6298fe28fc650ca424a7c7786df3c3775c5873805a709d8bdb2e2b8b7ef6388d",
+      "collection": "740960a5a7e660ceadce4c6b8c4bbeba16cd87df513e136cc8cccebb7813fe8f"
+    }
+  },
+  {
+    "number": "173",
+    "name": "Yukari",
+    "familyName": "Kadenokouji",
+    "school": "Hyakkiyako",
+    "stars": 3,
+    "illustrator": "Mx2J",
+    "type": "striker",
+    "position": "back",
+    "wiki": "https://bluearchive.wiki/wiki/Yukari",
+    "source": {
+      "portrait": "0b4c87aed80ce7767e1f0089f8fa7d2b7d065fdd513d1e535df5e86a57ebcb67",
+      "collection": "26dbfcd761deacad9a0a23367267f4184c5dc0973cb5c804430b32f5ea63e580"
+    }
+  },
+  {
+    "number": "174",
+    "name": "Yuuka",
+    "familyName": "Hayase",
+    "school": "Millennium",
+    "stars": 2,
+    "edition": "Yuuka (Pajama)",
+    "illustrator": "Hwansang",
+    "type": "striker",
+    "position": "front",
+    "wiki": "https://bluearchive.wiki/wiki/Yuuka",
+    "editionWiki": "https://bluearchive.wiki/wiki/Yuuka_(Pajama)",
+    "source": {
+      "portrait": "84c59e4a369002b01cb6330c8f5933b0de95f454a4fcdbd5b44500a87c728e83",
+      "collection": "3771753744fdf808186006de9f060e10daf19bc501c15dd30591a4f7aaaa6af4"
+    }
+  },
+  {
+    "number": "176",
+    "name": "Yuzu",
+    "familyName": "Hanaoka",
+    "school": "Millennium",
+    "stars": 3,
+    "illustrator": "YutokaMizu",
+    "type": "striker",
+    "position": "middle",
+    "wiki": "https://bluearchive.wiki/wiki/Yuzu",
+    "source": {
+      "portrait": "970be111fa72198426f9fc81ffd67ee98cb941a5c807ec817497cf56dc7b63eb",
+      "collection": "14d3381ee00bd3a2334a06801345c124eb506b65e3277370c050ac822493a84a"
+    }
+  }
+]

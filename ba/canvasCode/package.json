@@ -1,0 +1,10 @@
+{
+  "name": "blue-archive-canvas",
+  "private": true,
+  "scripts": {
+    "start": "node example.js"
+  },
+  "dependencies": {
+    "canvas": "3.2.0"
+  }
+}
