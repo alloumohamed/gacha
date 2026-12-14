@@ -7,6 +7,8 @@ The [roster](arkn.json) contains 181 operators. Each operator has two images, bo
 
 The [faction emblems](factions) and [interface graphics](ui) are separate.
 
+![Durin and Virtuosa as rendered by YukiBot on the pull and show cards](card-preview.jpg)
+
 | Rarity | Operators |
 | --- | ---: |
 | 6★ | 60 |
