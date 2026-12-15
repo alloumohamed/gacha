@@ -1,0 +1,508 @@
+{
+  "files": {
+    "cards/1001.jpg": {
+      "bytes": 406525,
+      "sha256": "8872be2d802121b105cf87eaf11ed04e444f4486726561ae6e1c02ae7b0c16d0"
+    },
+    "portraits/1001.jpg": {
+      "bytes": 85114,
+      "sha256": "41db0ae21af2913bf3c1cd816be2f03fdfb51c5b85ae6d14f56d8b905ebd76f6"
+    },
+    "cards/1008.jpg": {
+      "bytes": 358822,
+      "sha256": "19fb494380673f38ae704482da4b685c3336f2078b65987d46931b4fc4d9041f"
+    },
+    "portraits/1008.jpg": {
+      "bytes": 79252,
+      "sha256": "61dde5fc09168698f9975ae569b873f5adb52cc3dd8701a52cf72febcdb9b41a"
+    },
+    "cards/1009.jpg": {
+      "bytes": 354147,
+      "sha256": "dbf38b69c681f185d295463dd5f6fc1bc6cd5addd39f12f7910a4827bb733d88"
+    },
+    "portraits/1009.jpg": {
+      "bytes": 70952,
+      "sha256": "35ca10f6891c9f4dd6a520f9ba7c7b21665de8d9b949372382ba8f6cb30fed1c"
+    },
+    "cards/1013.jpg": {
+      "bytes": 343523,
+      "sha256": "fbb6b0cd31c083f015aaf20020f1e2c1cffa21a0a8f61d4fa99289f0f2bdb13c"
+    },
+    "portraits/1013.jpg": {
+      "bytes": 84244,
+      "sha256": "42312c30a81d97594fac9bcf570e856249f7fa2a704891b2cd9be3b4cbcbb5e6"
+    },
+    "cards/1015.jpg": {
+      "bytes": 375318,
+      "sha256": "b9bd1b4264174d1819823255b6c5585276e321a501b320eeb3eb2d4f176387f4"
+    },
+    "portraits/1015.jpg": {
+      "bytes": 76743,
+      "sha256": "7d8760c07ac35de595faa49fb8f8781295af67de2922ff93f0335520a3c20f5d"
+    },
+    "cards/1017.jpg": {
+      "bytes": 368773,
+      "sha256": "d3820c26742b5ff50a756941641b2fb07bda9d19e53eff56c3a21c6ba0c0f465"
+    },
+    "portraits/1017.jpg": {
+      "bytes": 84875,
+      "sha256": "745d438b3ba93c6ca3cb5b0da1e31b6791dc80841427de53c6f9906f8d724265"
+    },
+    "cards/1021.jpg": {
+      "bytes": 387952,
+      "sha256": "d20bee51e61700b85a71da1709b1771ea965f5ad8109e9789cf9781f0c52cda1"
+    },
+    "portraits/1021.jpg": {
+      "bytes": 78534,
+      "sha256": "ae30782340cf55176f089baebd277de556f1adb7fd42b8d9377a308acf0ab5ee"
+    },
+    "cards/1022.jpg": {
+      "bytes": 296998,
+      "sha256": "f6ba23fa6bc0e3cd0171f4064cbdefa0719ba87aa937845e25c0efd45b902f5a"
+    },
+    "portraits/1022.jpg": {
+      "bytes": 71643,
+      "sha256": "85e71c926379503aeea4b3771835b4ba6c53478afedfa142562068d3a114a0ef"
+    },
+    "cards/1023.jpg": {
+      "bytes": 338115,
+      "sha256": "fad367726ec6153082bedc9a3e3e8014cc9f8eb50d457a70c369e8868165d5a1"
+    },
+    "portraits/1023.jpg": {
+      "bytes": 76257,
+      "sha256": "1366c8909f652a13dd123eea36d53ec97e9c533aa989d9046b94cd3d1d30efa6"
+    },
+    "cards/1024.jpg": {
+      "bytes": 354422,
+      "sha256": "33a4b7372a65dc3ba4fe4b76f57ea6a15894124ad343cb8e12d52ea5570f01d2"
+    },
+    "portraits/1024.jpg": {
+      "bytes": 70681,
+      "sha256": "876cb8feb0eb4219f32b62f7ef42d38875a3f02fd991cb450544f2510f2f3f42"
+    },
+    "cards/1025.jpg": {
+      "bytes": 338836,
+      "sha256": "9cb0848fda06cf53c3de402ec5fa90bd06cf3e6cd3e0030e3985f95acd22cb59"
+    },
+    "portraits/1025.jpg": {
+      "bytes": 81715,
+      "sha256": "c5f66bf183e6120543f91483877b44aaf28ddfea56300a1e83c5385e503f9557"
+    },
+    "cards/1026.jpg": {
+      "bytes": 384801,
+      "sha256": "944a45672fce3089a63afaff9efbe08bcbba61e5a04695ab59787534dd4d228f"
+    },
+    "portraits/1026.jpg": {
+      "bytes": 89020,
+      "sha256": "2b02bcd8361044d3a4947b9874f43bfeefc41c751270620d5896ec778bac8e21"
+    },
+    "cards/1027.jpg": {
+      "bytes": 391892,
+      "sha256": "c20f43c9f427566e0d4f603b795c93687cde1db2afeec7cd6fc7916b9ffbd47b"
+    },
+    "portraits/1027.jpg": {
+      "bytes": 82409,
+      "sha256": "3497b6185576a6c1f8741a3743e4e30ec5357f4fcb31662d135e5723fa1fbc86"
+    },
+    "cards/1028.jpg": {
+      "bytes": 400912,
+      "sha256": "0dc455e30e569f1c7834050ff623661e70dc0e027e600c52a2cf1f1e9e7705d0"
+    },
+    "portraits/1028.jpg": {
+      "bytes": 91234,
+      "sha256": "a697acd524835b79f14b8dfa80ac392f113372871a4d7551805569dd5ccbb978"
+    },
+    "cards/1029.jpg": {
+      "bytes": 363637,
+      "sha256": "23f3a3d5e3ff1af5f9f5da83ce072f9c63273535394ef499328ddee19daab061"
+    },
+    "portraits/1029.jpg": {
+      "bytes": 81287,
+      "sha256": "e3f34dca27e85bf20598f55c3e78bf878538f48be5c801b45ec3199bb2603dba"
+    },
+    "cards/1032.jpg": {
+      "bytes": 405569,
+      "sha256": "768a7dd6573644e3a8a22fe12b5a69fb868d362cccd681e3d68dffc2e32c681e"
+    },
+    "portraits/1032.jpg": {
+      "bytes": 84216,
+      "sha256": "3fd57981b653d0910e75428be982eb264fb618ff709ca5ca638b975a6091e670"
+    },
+    "cards/1033.jpg": {
+      "bytes": 411337,
+      "sha256": "13d048c5132cf72b64ca7ada61bd2b35d944714c24371e5b8cc0abe33fe3bbaa"
+    },
+    "portraits/1033.jpg": {
+      "bytes": 86867,
+      "sha256": "fe8ebb82d4082b9619df62d501b64acf0d248e9edb4a3692682d7229cb955f84"
+    },
+    "cards/1034.jpg": {
+      "bytes": 393587,
+      "sha256": "bf6fd21635b001b009d78574321b6b7e7b795d0ebff6443bd67fa22705336e6a"
+    },
+    "portraits/1034.jpg": {
+      "bytes": 86914,
+      "sha256": "797d8bf26886bd64264f8254dcf0e2450ed3cdd9e01759abf8c9d8df09098158"
+    },
+    "cards/1035.jpg": {
+      "bytes": 380363,
+      "sha256": "a99987f36a14b42d929775bdf81695b2a84877041ea3948d4dc5bacffd6883f7"
+    },
+    "portraits/1035.jpg": {
+      "bytes": 78916,
+      "sha256": "4c6a8082ad928b06cbf8e75f68f826e2e159df4c1dcaa7341ec61fe34f5b441a"
+    },
+    "cards/1036.jpg": {
+      "bytes": 387685,
+      "sha256": "ad09d3bba5e392577e2c5aedd14d5cfde5bab381339b45659d5e6ce67d8a0201"
+    },
+    "portraits/1036.jpg": {
+      "bytes": 79047,
+      "sha256": "bfd73e83578509052764eaecaa530e5834da4604fe92a7016bfef645ebbc1c66"
+    },
+    "cards/1037.jpg": {
+      "bytes": 337541,
+      "sha256": "12bd617ffb8308f3306d407fe30857f13eea97dc39488b9fd7f64eac0331a9fa"
+    },
+    "portraits/1037.jpg": {
+      "bytes": 71321,
+      "sha256": "d18b093d4fffa99d45fdb9d9cef082b364e349bb05a73a6c18d8d4a6d1b2ef96"
+    },
+    "cards/1038.jpg": {
+      "bytes": 419726,
+      "sha256": "a5f06bbb51bc9cfab303e205287ca5288ea4b64de1a1b4e215027188689e1599"
+    },
+    "portraits/1038.jpg": {
+      "bytes": 91684,
+      "sha256": "21052cda9062f6d385528da204b4a43ddf8ce52965aadc263368aa6aa98619b2"
+    },
+    "cards/1039.jpg": {
+      "bytes": 314281,
+      "sha256": "3e4d4d82b3ac3e00698055879f6af90b88b3be4b10386cc02700e2e86514d5b7"
+    },
+    "portraits/1039.jpg": {
+      "bytes": 72209,
+      "sha256": "e4577224cfe45872d8fa21ac5cbdb565cad8d29157c174de37041e43c3b9f9d1"
+    },
+    "cards/1040.jpg": {
+      "bytes": 344394,
+      "sha256": "5b9b53275098c075532a8e0c1104448a801327eeca8e96daf398d109142578a7"
+    },
+    "portraits/1040.jpg": {
+      "bytes": 74142,
+      "sha256": "57334edf9c8c0ce351da70c430e2a6a139a953e2b8408cc5fc4346371b1709ed"
+    },
+    "cards/1041.jpg": {
+      "bytes": 340289,
+      "sha256": "56daa4b3db0c9c89cc2a976e084b1385336b443dd224afb66f2f8f8f350b41ce"
+    },
+    "portraits/1041.jpg": {
+      "bytes": 67433,
+      "sha256": "37d329d5352ce398e761c070fb758b085ce700c83235ecaf9b80ac9ec4b9d57e"
+    },
+    "cards/1042.jpg": {
+      "bytes": 327860,
+      "sha256": "989aef6f16226d2d7fe5c77140f3dcbb182ab756eda088d921a239ffde5fece5"
+    },
+    "portraits/1042.jpg": {
+      "bytes": 78216,
+      "sha256": "d28258f809c234a6fd3613255c410c060db60587b46dc7c8305b5a58f4301a7d"
+    },
+    "cards/1043.jpg": {
+      "bytes": 347987,
+      "sha256": "9fa58dca089f8d9fd2bc7f34e89e2515372764005fad78bb0ebbd1b6e39657f0"
+    },
+    "portraits/1043.jpg": {
+      "bytes": 76081,
+      "sha256": "acbb79f52115b7ac2be8e35a9c64cf64ffcbb2e9163bc9e49d6b9c8012978e7b"
+    },
+    "cards/1044.jpg": {
+      "bytes": 366942,
+      "sha256": "557201bd4296755c52a7e4f3cadcd6a81d7c8f40359bb53042a13e4934e57a80"
+    },
+    "portraits/1044.jpg": {
+      "bytes": 74703,
+      "sha256": "0c5cd18f5d302f85f94fff6c70accc08e6155655142afbbbf63a9c7c234021d8"
+    },
+    "cards/1045.jpg": {
+      "bytes": 324658,
+      "sha256": "18e839799a499ebc79be5279b31f998b4d1b48747c1272b31b4404ce111fffa7"
+    },
+    "portraits/1045.jpg": {
+      "bytes": 79312,
+      "sha256": "ec1bb9e987b205bad27692e6bbabb28817a480a28c00333f0f16c16f6bd4b5c3"
+    },
+    "cards/1047.jpg": {
+      "bytes": 368560,
+      "sha256": "55bbc060721a532fc58c772680b1432e2478f22042bc14e8194c6d7e2fc20c55"
+    },
+    "portraits/1047.jpg": {
+      "bytes": 77996,
+      "sha256": "80f7add2b74423acf81164be8ef918dff7eb922017e9086dc4e77baef6a3dd95"
+    },
+    "cards/1048.jpg": {
+      "bytes": 354616,
+      "sha256": "0aba93ee488a682d8d89de65d517fa31bf3e8964c19d64be976fb9b346c02dbd"
+    },
+    "portraits/1048.jpg": {
+      "bytes": 84277,
+      "sha256": "b189417a787d334ea82f1798b2894a033bc5ad8206e0f6d080bf309e8a5fa385"
+    },
+    "cards/1049.jpg": {
+      "bytes": 357330,
+      "sha256": "c57a26d328a45eaec13892236f23694830f06f2e0551eaa2ce5d6bf9558905d5"
+    },
+    "portraits/1049.jpg": {
+      "bytes": 79450,
+      "sha256": "7614bd0de1a1069eb79a6fe6c10c31bf364c9d13492124bc5be3ca8a49662f83"
+    },
+    "cards/1050.jpg": {
+      "bytes": 409372,
+      "sha256": "55db115e37b9d244b9b5bf7b12754ebbf7dc9329c10d50e315df5ad3feeab441"
+    },
+    "portraits/1050.jpg": {
+      "bytes": 86453,
+      "sha256": "b7c612a5f64f5a9aa7e8a26e8e4f1c78f176148cbce37c7f5df5dc3dd9de0ef7"
+    },
+    "cards/1051.jpg": {
+      "bytes": 278031,
+      "sha256": "5a4667858e029ea8d62a1ea708a87f1151754777ea3a5e1cf387fe07ed7a111f"
+    },
+    "portraits/1051.jpg": {
+      "bytes": 66044,
+      "sha256": "4c037341295b6e7552b5527b65097d3c14f81e91c71281644e81162623d7e2e9"
+    },
+    "cards/1052.jpg": {
+      "bytes": 305012,
+      "sha256": "de3ae495e5fb2b4955d498bc9c5e3acab04c44cf2bbaf7d8da8c0949415f0ef8"
+    },
+    "portraits/1052.jpg": {
+      "bytes": 65442,
+      "sha256": "a37784b269a6398539c4007f36eb05ad128484d8128693fb3c3258c44d5804ef"
+    },
+    "cards/1053.jpg": {
+      "bytes": 420997,
+      "sha256": "c40d862f9a6a794b58443f1393f84621320edbe8065a2699fb07e3d4333977c8"
+    },
+    "portraits/1053.jpg": {
+      "bytes": 89410,
+      "sha256": "d51880c042678ca0e2a733cdd6209945f07ce35a04aea4551535bdea3e559b70"
+    },
+    "cards/1054.jpg": {
+      "bytes": 384176,
+      "sha256": "c490fa1206d145fb4f61a8118859e661cee9faa9ddfd137084bfcd7018c58d9f"
+    },
+    "portraits/1054.jpg": {
+      "bytes": 84826,
+      "sha256": "0a5f9fc34ffe005b29d9262f76bc4bc291d4ad2527d05ba456ba40b2694bf32b"
+    },
+    "cards/1055.jpg": {
+      "bytes": 366924,
+      "sha256": "095ecb49b84a5c95912ab238cf9dd73a25f6fe31aa5186e5c5fb8603ede89b10"
+    },
+    "portraits/1055.jpg": {
+      "bytes": 84202,
+      "sha256": "66ad39baa5a421a0882f8944164b4d734478ed66898efc247abad9d076d60f15"
+    },
+    "cards/1056.jpg": {
+      "bytes": 440804,
+      "sha256": "d80ba9a5b48d90354bd886b63722f8312b2bd0ea7d8a737b3d913ec0fedacf5d"
+    },
+    "portraits/1056.jpg": {
+      "bytes": 94700,
+      "sha256": "88b7a0f8fae145aea3feb940f1f7e49b0611d1ee5c2397afcc965e60fd3531ea"
+    },
+    "cards/1057.jpg": {
+      "bytes": 362953,
+      "sha256": "878356c05f500dfee6f825597dbb32fc4240c808c02bed17a12bdeb5d2193b90"
+    },
+    "portraits/1057.jpg": {
+      "bytes": 79848,
+      "sha256": "7a80e519e593a24a3140d5494a9638c49bb6115c45568828493762a94a5fd82c"
+    },
+    "cards/1058.jpg": {
+      "bytes": 345520,
+      "sha256": "fb25fad12ab983f3dddb4d72a6d8056534ce6b2ccae9395fe86b92e25a699ec0"
+    },
+    "portraits/1058.jpg": {
+      "bytes": 78381,
+      "sha256": "b9f0fda7680595ec7c4346ab06a4089bcdf3221a9f297907190f58c869af6076"
+    },
+    "cards/1059.jpg": {
+      "bytes": 374903,
+      "sha256": "c9261f7ced92c6a281b629b9a3e652c0ce9282b4e7d1ab5d223070910f475950"
+    },
+    "portraits/1059.jpg": {
+      "bytes": 74789,
+      "sha256": "52912a4442950fcb54ff471d9f00a911e3981895955db24b9f52bbd20cb91388"
+    },
+    "cards/1060.jpg": {
+      "bytes": 407289,
+      "sha256": "9f2244fcd931760748bae4126531d238bbbd04450b1fc8b37aba7bd8d6a50ade"
+    },
+    "portraits/1060.jpg": {
+      "bytes": 90458,
+      "sha256": "6246d4ca0790a02a8a5f7f42619694d51595dd90455e00679d73edb14fd59839"
+    },
+    "cards/1061.jpg": {
+      "bytes": 420346,
+      "sha256": "6a12e970c4a66a42bbd3bde50f3de77b296b300d9c3dd1298d9834f8e1c45495"
+    },
+    "portraits/1061.jpg": {
+      "bytes": 90795,
+      "sha256": "878b07588e292ec264f1e6a0516edbd837cda5b69121199f486589c032fc8e7f"
+    },
+    "cards/1062.jpg": {
+      "bytes": 394720,
+      "sha256": "081af804c35b2648fe467f2f408c0871d55fb1bd4486952206a32a73ad0a3f63"
+    },
+    "portraits/1062.jpg": {
+      "bytes": 82024,
+      "sha256": "eb8ede234da01887f79eb8db851673401ec4bbed1be309ab8c7bc26ef8de21c9"
+    },
+    "cards/1063.jpg": {
+      "bytes": 347414,
+      "sha256": "b75fa8a1ad8bfb158c3389786f4b15a6c3ccbafc6d1aac78a73d318dd6ec879a"
+    },
+    "portraits/1063.jpg": {
+      "bytes": 75669,
+      "sha256": "4bc0fbb701c6017283e1618ddafeaa8d05cd6dd1a11ccd6f7da10d87dd1577dc"
+    },
+    "cards/1064.jpg": {
+      "bytes": 406435,
+      "sha256": "baa7bb672bbc48f9d7475319bb6e65fc742924ec8b439aaaf9ef188ca1942446"
+    },
+    "portraits/1064.jpg": {
+      "bytes": 85894,
+      "sha256": "8957658f2343a33426c4a887aa7dc328c31eec90c48147a28cf261db009ba894"
+    },
+    "cards/1065.jpg": {
+      "bytes": 317056,
+      "sha256": "58f33ba3f87760ff4a04f18a2c822e1263b39194304eb158efa50ba7f8369304"
+    },
+    "portraits/1065.jpg": {
+      "bytes": 74926,
+      "sha256": "dbb662f08a41cda6234fc0c31478aefb73d5b44967c27e21c186e8c521d48eb7"
+    },
+    "cards/1066.jpg": {
+      "bytes": 371312,
+      "sha256": "8bde9db369ec2b10968c502d6548c2057972c84d20d7cc4d9df401e73841f90b"
+    },
+    "portraits/1066.jpg": {
+      "bytes": 83355,
+      "sha256": "bb3ec7db6580055438633387bdc0149720eca083f33f81e2bbe4bf5d80d081bf"
+    },
+    "cards/1067.jpg": {
+      "bytes": 324998,
+      "sha256": "e2ddd17512c27a61c0af6044be3eda93b601cd885505a1d55433e1f17f951041"
+    },
+    "portraits/1067.jpg": {
+      "bytes": 65286,
+      "sha256": "44b54c6913cfff7e76e704613da65242dfefa55aeb20250d2d5081fa7521d4b7"
+    },
+    "cards/1068.jpg": {
+      "bytes": 307494,
+      "sha256": "512a800f56fd2ff8948df2085c6e1bd99b0fc06c6a8ec32b1f2892beaacb4b46"
+    },
+    "portraits/1068.jpg": {
+      "bytes": 71245,
+      "sha256": "33c9f82620bcad8af61d93ae066ed7c6bb099f229ba01c8aac99ff6b65723b5b"
+    },
+    "cards/1069.jpg": {
+      "bytes": 355058,
+      "sha256": "d1f8fdbf3763963544aca04944c81ef57e1604cf2295c9a1fe491bd446a29f63"
+    },
+    "portraits/1069.jpg": {
+      "bytes": 81841,
+      "sha256": "a1dc21a8bf7bee12a8ea72e844941c50a6204250dccdd783614fc30af20aebb6"
+    },
+    "cards/1070.jpg": {
+      "bytes": 392414,
+      "sha256": "4fe85efd549e1336b8e70ef97c78d6ae02fd5db349596d6feabb5d7f9317d654"
+    },
+    "portraits/1070.jpg": {
+      "bytes": 81916,
+      "sha256": "4c10873a5f0bc4e81dfb761ea9fd11aac64b2865eed2e93f655e2b29c7d84be1"
+    },
+    "cards/1071.jpg": {
+      "bytes": 349157,
+      "sha256": "b7da85ec75c5f11a5cc1bda2844be048ef88741815acb559cd09a7f4d9246999"
+    },
+    "portraits/1071.jpg": {
+      "bytes": 83816,
+      "sha256": "0f63ccc737f5565d92d8158bf535e816345ab56ecdaa7cd44bff8e4b9c0ea255"
+    },
+    "cards/1072.jpg": {
+      "bytes": 333946,
+      "sha256": "1f091191c8ec3fda1b24c4f2961405e89b31f6003988a4c1d240ccbb66c0ffcb"
+    },
+    "portraits/1072.jpg": {
+      "bytes": 73146,
+      "sha256": "85419ee392ae56ceae32201335afd7968fdfc5d64c08e98cb9cfc92b6503cbaa"
+    },
+    "cards/1073.jpg": {
+      "bytes": 381188,
+      "sha256": "e94d4898a1978af13823d3a0e483c4b77667fecf002d324b814dfcfb9761796d"
+    },
+    "portraits/1073.jpg": {
+      "bytes": 80535,
+      "sha256": "f70850120e121d5a32f763c2e6411e3861844e7b35017accdd7dc415985f4133"
+    },
+    "cards/1074.jpg": {
+      "bytes": 328946,
+      "sha256": "522132bf2b6fe426579656b31160d017a95055f7152f754baddc6d1b5c2bd1dc"
+    },
+    "portraits/1074.jpg": {
+      "bytes": 80400,
+      "sha256": "895324ff50503bdd26f5fcb6b030a64def867ec81987d39b79abb04e20ac19c2"
+    },
+    "cards/1075.jpg": {
+      "bytes": 350519,
+      "sha256": "9ac641bef6467c3659ed99fcff55051d1f2694b56ff29dbbc25b4dfdb8ee5522"
+    },
+    "portraits/1075.jpg": {
+      "bytes": 79086,
+      "sha256": "2234b37fd611c822e82e4e070379df38cbe9210305b0c980cb32576fcaed0415"
+    },
+    "cards/1076.jpg": {
+      "bytes": 384571,
+      "sha256": "e01982019257d75b062b8f36cd6b7a69309c20e47558c97061d69d07ef8de694"
+    },
+    "portraits/1076.jpg": {
+      "bytes": 75293,
+      "sha256": "a9c519b9a3ef460c0931cb12e07d7c11caeb410b739ee02f1a8ba1bd6456d5e0"
+    },
+    "cards/1077.jpg": {
+      "bytes": 299406,
+      "sha256": "da86e90ba378c020729b73e05cc5fb87f44e2640911b06cb6adf64c18cfe1e52"
+    },
+    "portraits/1077.jpg": {
+      "bytes": 70616,
+      "sha256": "374d5ba4086968cd7422029f7f380cb2349f6a4d56881fe75acae7aae56c2083"
+    },
+    "cards/1078.jpg": {
+      "bytes": 349670,
+      "sha256": "8a876256ef194fccb64d793882b6f28990098673fbd79dddecf12d17b9737144"
+    },
+    "portraits/1078.jpg": {
+      "bytes": 78872,
+      "sha256": "cf20ba97622c6291f3803809884ed73278aa35ce7538b50593d8bd294fac65c0"
+    },
+    "cards/1079.jpg": {
+      "bytes": 401975,
+      "sha256": "0f137f5ecd5fe37c2fac0e276a0bae2e464c29810615258038ea19ea69a56ee7"
+    },
+    "portraits/1079.jpg": {
+      "bytes": 86703,
+      "sha256": "c0639e6185bf94c331a4ed921ca53a3244dcb4b755b078109a8229022ba468f9"
+    },
+    "cards/1080.jpg": {
+      "bytes": 366665,
+      "sha256": "00853ef5a9b5a68b426b525a519275cb8cceff4581b381e370820cc7dfa9c7e0"
+    },
+    "portraits/1080.jpg": {
+      "bytes": 79525,
+      "sha256": "dec6ec337f56cd1b4f0cf566237f1c71f16d60a58ea6e82cfdf6a2119fb10e6f"
+    }
+  }
+}
