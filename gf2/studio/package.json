@@ -1,9 +1,9 @@
 {
-  "name": "night-relay-studio",
+  "name": "yuki-gf2-studio",
   "private": true,
   "scripts": {
     "start": "node example.js",
-    "illustrate": "node illustrate.js"
+    "prepare-art": "python3 prepare-art.py"
   },
   "dependencies": {
     "canvas": "3.2.0"

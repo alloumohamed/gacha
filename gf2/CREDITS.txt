@@ -1,0 +1,21 @@
+GIRLS' FRONTLINE 2: EXILIUM
+© Sunborn Information Technology Co., Ltd. © HAOPLAY Limited All rights reserved.
+
+Official directory of names, role numbers, and class groups
+https://gf2.haoplay.com/en/roleinfo/allroles.html
+
+The gfl2 archive supplied for this project includes the game illustrations,
+portraits, logos and character profiles. The original files and metadata are
+in images/ and gfl.json. The source links for each profile are in gfl.json.
+https://gf2.haoplay.com/en/roleinfo/
+
+Independent YukiBot fan project. Card frames, store, inventory, class symbols,
+rarities, prices and odds are YukiBot designs. The images in cards/ are crops
+of the supplied illustrations. All character and logo rights belong to their
+respective owners.
+
+Typefaces are distributed under the SIL Open Font License 1.1.
+Barlow Condensed by the Barlow Project Authors
+JetBrains Mono by JetBrains
+Readex Pro by the Readex Pro Project Authors
+The complete notices are in studio/fonts under each family's OFL.txt.

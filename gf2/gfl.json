@@ -1,0 +1,1918 @@
+{
+  "title": "GIRLS' FRONTLINE 2: EXILIUM - Character Database",
+  "description": "Character names, classes, bios, voice actors, artwork and voice-line URLs scraped from the official global site.",
+  "source": "https://gf2.haoplay.com/en/roleinfo/allroles.html",
+  "detail_source": "https://gf2.haoplay.com/en/roleinfo/",
+  "language": "en",
+  "scraped_at": "2026-12-15",
+  "counts": {
+    "total_characters": 64,
+    "with_description": 63,
+    "with_full_art": 63,
+    "by_class": {
+      "Sentinel": 26,
+      "Vanguard": 12,
+      "Support": 20,
+      "Bulwark": 6
+    }
+  },
+  "site": {
+    "name": "GIRLS' FRONTLINE 2: EXILIUM",
+    "url": "https://gf2.haoplay.com/en/",
+    "logo": "images/logo/gfl2-exilium-logo.png",
+    "roster_title": "images/logo/character-list-title.png",
+    "footer_logo": "images/logo/gfl2-footer-logo.png"
+  },
+  "classes": [
+    {
+      "id": 1,
+      "name": "Sentinel",
+      "name_cn": "火力",
+      "image": "images/classes/sentinel.png"
+    },
+    {
+      "id": 2,
+      "name": "Vanguard",
+      "name_cn": "尖兵",
+      "image": "images/classes/vanguard.png"
+    },
+    {
+      "id": 3,
+      "name": "Support",
+      "name_cn": "支援",
+      "image": "images/classes/support.png"
+    },
+    {
+      "id": 4,
+      "name": "Bulwark",
+      "name_cn": "防御",
+      "image": "images/classes/bulwark.png"
+    }
+  ],
+  "characters": [
+    {
+      "id": 0,
+      "name": "Suomi",
+      "slug": "suomi",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A cute, conscientious and kind-hearted Doll who will do what it takes for a mission. She bravely steps forward for her companions in the Community whilst she wanders the lands in search for those she treasures dearly. You need not worry when entrusting her with assignments; she will never fail to fulfill your expectations and any missions.",
+      "voice_actors": {
+        "korean": "이보희 (LEE BOHEE)",
+        "japanese": "豊崎愛生 (Aki Toyosaki)",
+        "chinese": "陶典 (Tao Dian)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-0.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-0.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-0.mp3"
+      },
+      "video": "https://www.youtube.com/embed/wDkti14jRb4?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/suomi.png",
+        "full": "images/full/suomi.png",
+        "full_mobile": "images/full/suomi-mobile.png",
+        "illustration": "images/illustrations/suomi.png",
+        "nameplate": "images/nameplates/suomi.png",
+        "head": "images/heads/suomi.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=0",
+      "roster_listed": true
+    },
+    {
+      "id": 1,
+      "name": "Ullrid",
+      "slug": "ullrid",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "A Doll with great ambitions. She draws friends to her side with her bold nature and strong decisiveness. However, she occasionally longs for a quiet corner to unload her burden and rest.",
+      "voice_actors": {
+        "korean": "문유정 (MOON YOOJEONG)",
+        "japanese": "斉藤佑圭 (Yuka Saito)",
+        "chinese": "菊花花 (Ju Hua Hua)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-1.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-1.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-1.mp3"
+      },
+      "video": "https://www.youtube.com/embed/48FcbIshn9c?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/ullrid.png",
+        "full": "images/full/ullrid.png",
+        "full_mobile": "images/full/ullrid-mobile.png",
+        "illustration": "images/illustrations/ullrid.png",
+        "nameplate": "images/nameplates/ullrid.png",
+        "head": "images/heads/ullrid.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=1",
+      "roster_listed": true
+    },
+    {
+      "id": 2,
+      "name": "Lotta",
+      "slug": "lotta",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "This Doll, who is both exceedingly shy and cautious, has a knack for noticing subtle details that others miss. Do keep in mind that her slow and reserved nature when socializing may require some extra patience and understanding.",
+      "voice_actors": {
+        "korean": "손정민 (SON JUNGMIN)",
+        "japanese": "藤田茜 (Akane Fujita)",
+        "chinese": "裴致莹 (Pei ZhiYing)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-2.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-2.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-2.mp3"
+      },
+      "video": "https://www.youtube.com/embed/9cgtEG-tLpg?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/lotta.png",
+        "full": "images/full/lotta.png",
+        "full_mobile": "images/full/lotta-mobile.png",
+        "illustration": "images/illustrations/lotta.png",
+        "nameplate": "images/nameplates/lotta.png",
+        "head": "images/heads/lotta.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=2",
+      "roster_listed": true
+    },
+    {
+      "id": 3,
+      "name": "GROZA",
+      "slug": "groza",
+      "class": "Bulwark",
+      "class_cn": "防御",
+      "description": "A mature and composed elite Doll, she is undeniably the squad's core. Despite the squad members' diverse personalities, she seamlessly unites their strengths. With her presence, nothing will become a problem.",
+      "voice_actors": {
+        "korean": "이다은 (LEE DAEUN)",
+        "japanese": "井上麻里奈 (Marina Inoue)",
+        "chinese": "虫虫 (Jen Zhang)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-3.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-3.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-3.mp3"
+      },
+      "video": "https://www.youtube.com/embed/VK4zNtvIOrM?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/groza.png",
+        "full": "images/full/groza.png",
+        "full_mobile": "images/full/groza-mobile.png",
+        "illustration": "images/illustrations/groza.webp",
+        "nameplate": "images/nameplates/groza.png",
+        "head": "images/heads/groza.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=3",
+      "roster_listed": true
+    },
+    {
+      "id": 4,
+      "name": "NEMESIS",
+      "slug": "nemesis",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "Passionate in mysticism and divination, she always carries a magical divination tool known as the \"Prism\". Her divination results are often expressed in a cryptic and enigmatic manner. Though she can be difficult to communicate with, she remains a dependable companion.",
+      "voice_actors": {
+        "korean": "신나리 (SHIN NARI)",
+        "japanese": "遠藤綾 (Aya Endo)",
+        "chinese": "秦紫翼 (Qin ZiYi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-4.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-4.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-4.mp3"
+      },
+      "video": "https://www.youtube.com/embed/snVKCeyguzU?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/nemesis.png",
+        "full": "images/full/nemesis.png",
+        "full_mobile": "images/full/nemesis-mobile.png",
+        "illustration": "images/illustrations/nemesis.webp",
+        "nameplate": "images/nameplates/nemesis.png",
+        "head": "images/heads/nemesis.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=4",
+      "roster_listed": true,
+      "name_detail": "ネメシス"
+    },
+    {
+      "id": 5,
+      "name": "KROLIK",
+      "slug": "krolik",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": null,
+      "voice_actors": {},
+      "voice_clips": {},
+      "video": null,
+      "images": {
+        "portrait": "images/portraits/krolik.png",
+        "full": null,
+        "full_mobile": null,
+        "illustration": null,
+        "nameplate": null,
+        "head": null
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=5",
+      "roster_listed": true,
+      "notes": "Listed on the roster page, but missing from the official character detail page; only the roster portrait is available."
+    },
+    {
+      "id": 6,
+      "name": "COLPHNE",
+      "slug": "colphne",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "Although she often appears cheerful and enthusiastic, her face can sometimes take on a completely different, cold expression. The syringe in her hand—is it meant to save lives, or take them?",
+      "voice_actors": {
+        "korean": "성예원 (SUNG YEWON)",
+        "japanese": "大空直美 (Naomi Ohzora)",
+        "chinese": "皛四白 (Shi Haku)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-6.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-6.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-6.mp3"
+      },
+      "video": "https://www.youtube.com/embed/9jTaxwxjiZI?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/colphne.png",
+        "full": "images/full/colphne.png",
+        "full_mobile": "images/full/colphne-mobile.png",
+        "illustration": "images/illustrations/colphne.webp",
+        "nameplate": "images/nameplates/colphne.png",
+        "head": "images/heads/colphne.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=6",
+      "roster_listed": true,
+      "name_detail": "コルフェン"
+    },
+    {
+      "id": 7,
+      "name": "PERITYA",
+      "slug": "peritya",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "Combat, survival, and a spectrum of emotions are all part of this vast world. Compared to the digital realm, she finds countless undiscovered pleasures in this expansive reality. Hm... that cloud has finally covered the sun. Time to lie down and rest for a while.",
+      "voice_actors": {
+        "korean": "강새봄 (KANG SAEBOM)",
+        "japanese": "日髙のり子 (Noriko Hidaka)",
+        "chinese": "张安琪 (Zhang Anqi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-7.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-7.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-7.mp3"
+      },
+      "video": "https://www.youtube.com/embed/qBVBaehlcK0?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/peritya.png",
+        "full": "images/full/peritya.png",
+        "full_mobile": "images/full/peritya-mobile.png",
+        "illustration": "images/illustrations/peritya.png",
+        "nameplate": "images/nameplates/peritya.png",
+        "head": "images/heads/peritya.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=7",
+      "roster_listed": true,
+      "name_detail": "ペリティア"
+    },
+    {
+      "id": 8,
+      "name": "Vepley",
+      "slug": "vepley",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "An idol who shines on the unique stage, the \"battlefield\"! She prepares meticulously every day for her next performance—this way, she will not easily trip or bump into others again.",
+      "voice_actors": {
+        "korean": "정혜원 (JUNG HYEWON)",
+        "japanese": "原田ひとみ (Hitomi Harada)",
+        "chinese": "闲踏梧桐 (Cotton Candy)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-8.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-8.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-8.mp3"
+      },
+      "video": "https://www.youtube.com/embed/B5iLfSwrqFI?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/vepley.png",
+        "full": "images/full/vepley.png",
+        "full_mobile": "images/full/vepley-mobile.png",
+        "illustration": "images/illustrations/vepley.webp",
+        "nameplate": "images/nameplates/vepley.png",
+        "head": "images/heads/vepley.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=8",
+      "roster_listed": true,
+      "name_detail": "ヴェプリー"
+    },
+    {
+      "id": 9,
+      "name": "TOLOLO",
+      "slug": "tololo",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A serene Doll who finds solace under the starry sky. Hidden beneath her reticence is a delicate and sensitive soul. When the world slumbers, she confides in the vast cosmos and delights in the stars that seem to shine just for her.",
+      "voice_actors": {
+        "korean": "이세레나 (LEE SERENA)",
+        "japanese": "鬼頭明里 (Akari Kito)",
+        "chinese": "翁媛 (Weng Yuan)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-9.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-9.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-9.mp3"
+      },
+      "video": "https://www.youtube.com/embed/vlIJM6Cy1Lc?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/tololo.png",
+        "full": "images/full/tololo.png",
+        "full_mobile": "images/full/tololo-mobile.png",
+        "illustration": "images/illustrations/tololo.png",
+        "nameplate": "images/nameplates/tololo.png",
+        "head": "images/heads/tololo.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=9",
+      "roster_listed": true,
+      "name_detail": "トロロ"
+    },
+    {
+      "id": 10,
+      "name": "Qiongjiu",
+      "slug": "qiongjiu",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A Doll who steps up to shoulder heavy responsibilities. She dedicates her time and energy to Griffin, while perfectly maintaining her individuality, thanks to her precise and efficient work planning. She never deviates, never breaks the rules; rather than changing the plan, she prefers to change reality.",
+      "voice_actors": {
+        "korean": "이새벽 (LEE SAEBYEOK)",
+        "japanese": "井口裕香 (Yuka Iguchi)",
+        "chinese": "徐慧 (Xu Hui)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-10.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-10.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-10.mp3"
+      },
+      "video": "https://www.youtube.com/embed/YFa_UmKBpTc?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/qiongjiu.png",
+        "full": "images/full/qiongjiu.png",
+        "full_mobile": "images/full/qiongjiu-mobile.png",
+        "illustration": "images/illustrations/qiongjiu.png",
+        "nameplate": "images/nameplates/qiongjiu.png",
+        "head": "images/heads/qiongjiu.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=10",
+      "roster_listed": true,
+      "name_detail": "瓊玖"
+    },
+    {
+      "id": 11,
+      "name": "SABRINA",
+      "slug": "sabrina",
+      "class": "Bulwark",
+      "class_cn": "防御",
+      "description": "For a Doll who is a passionate foodie and gourmet connoisseuse, the kitchen is her new battlefield. She loves sharing her cooking process, and though the Internet can't fully capture the allure of aromas, her infectious smile still manages to spread joy to viewers all over the world.",
+      "voice_actors": {
+        "korean": "이다슬 (LEE DASEUL)",
+        "japanese": "小堀幸 (Miyuki Kobori)",
+        "chinese": "阮从青 (Ruan CongQing)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-11.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-11.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-11.mp3"
+      },
+      "video": "https://www.youtube.com/embed/mUepq5sIHMA?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/sabrina.png",
+        "full": "images/full/sabrina.png",
+        "full_mobile": "images/full/sabrina-mobile.png",
+        "illustration": "images/illustrations/sabrina.png",
+        "nameplate": "images/nameplates/sabrina.png",
+        "head": "images/heads/sabrina.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=11",
+      "roster_listed": true,
+      "name_detail": "サブリナ"
+    },
+    {
+      "id": 12,
+      "name": "SHARKRY",
+      "slug": "sharkry",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A mischievous, impish Doll whose sweet smiles hide a cute cunning. She is hungry not only for the stage but also for the boundless adoration from her customers. ♥",
+      "voice_actors": {
+        "korean": "방시우 (BANG SIU)",
+        "japanese": "Machico",
+        "chinese": "刘雯 (Liu Wen)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-12.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-12.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-12.mp3"
+      },
+      "video": "https://www.youtube.com/embed/vPJlMVv-IjU?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/sharkry.png",
+        "full": "images/full/sharkry.png",
+        "full_mobile": "images/full/sharkry-mobile.png",
+        "illustration": "images/illustrations/sharkry.png",
+        "nameplate": "images/nameplates/sharkry.png",
+        "head": "images/heads/sharkry.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=12",
+      "roster_listed": true,
+      "name_detail": "シャークリー"
+    },
+    {
+      "id": 13,
+      "name": "CHEETA",
+      "slug": "cheeta",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "This Doll with a ceaseless fountain of inspiration is Griffin's Queen of Inventions. Undeterred by countless setbacks, her mind churns out a whirlwind of quirky, headache-inducing ideas. Yet, when the moment demands it, she always manages to come up with ingenious solutions.",
+      "voice_actors": {
+        "korean": "윤아영 (YOON AYONG)",
+        "japanese": "Lynn",
+        "chinese": "韩娇娇 (Han JiaoJiao)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-13.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-13.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-13.mp3"
+      },
+      "video": "https://www.youtube.com/embed/iSUgoG_7JZI?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/cheeta.png",
+        "full": "images/full/cheeta.png",
+        "full_mobile": "images/full/cheeta-mobile.png",
+        "illustration": "images/illustrations/cheeta.webp",
+        "nameplate": "images/nameplates/cheeta.png",
+        "head": "images/heads/cheeta.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=13",
+      "roster_listed": true,
+      "name_detail": "チータ"
+    },
+    {
+      "id": 14,
+      "name": "NAGANT",
+      "slug": "nagant",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A Doll who likes to play the mature grown-up but looks up to heroes and also aspires to be one. Even after leaving the battlefield, she continues to shine as a security Doll, ensuring peaceful nights.",
+      "voice_actors": {
+        "korean": "김연우 (KIM YEONWOO)",
+        "japanese": "篠原なるみ (Narumi Shinohara)",
+        "chinese": "虚元 (Kyogen)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-14.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-14.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-14.mp3"
+      },
+      "video": "https://www.youtube.com/embed/2ShppissV-U?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/nagant.png",
+        "full": "images/full/nagant.png",
+        "full_mobile": "images/full/nagant-mobile.png",
+        "illustration": "images/illustrations/nagant.png",
+        "nameplate": "images/nameplates/nagant.png",
+        "head": "images/heads/nagant.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=14",
+      "roster_listed": true,
+      "name_detail": "ナガン"
+    },
+    {
+      "id": 15,
+      "name": "Mosin-Nagant",
+      "slug": "mosin-nagant",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A Doll who loves to help others and strives to improve her negative mindset. Her motto is to never avoid challenges; once motivated, she gives her all. While negative thoughts may linger in her neural cloud, her radiant smile and enthusiastic actions surely inspire many of her companions.",
+      "voice_actors": {
+        "korean": "김채하 (KIM CHAEHA)",
+        "japanese": "上坂すみれ (Sumire Uesaka)",
+        "chinese": "陈睿婕 (Chen RuiJie)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-15.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-15.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-15.mp3"
+      },
+      "video": "https://www.youtube.com/embed/SOFzc5a8VGU?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/mosin-nagant.png",
+        "full": "images/full/mosin-nagant.png",
+        "full_mobile": "images/full/mosin-nagant-mobile.png",
+        "illustration": "images/illustrations/mosin-nagant.png",
+        "nameplate": "images/nameplates/mosin-nagant.png",
+        "head": "images/heads/mosin-nagant.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=15",
+      "roster_listed": true,
+      "name_detail": "モシン・ナガン"
+    },
+    {
+      "id": 16,
+      "name": "Littara",
+      "slug": "littara",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "An extremely introverted Doll who needs to communicate through writing. However, she is meticulous and thorough, taking on a \"strategist\" role within the team. After changing her Imprint Model, she has become even more reliable, supporting her companions' dreams day after day.",
+      "voice_actors": {
+        "korean": "김채린 (KIM CHAERIN)",
+        "japanese": "野田真理愛 (Maria Noda)",
+        "chinese": "苏婉 (Su Wan)"
+      },
+      "voice_clips": {
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-16.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-16.mp3"
+      },
+      "video": "https://www.youtube.com/embed/tEymn8BQ7sI?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/littara.png",
+        "full": "images/full/littara.png",
+        "full_mobile": "images/full/littara-mobile.png",
+        "illustration": "images/illustrations/littara.png",
+        "nameplate": "images/nameplates/littara.png",
+        "head": "images/heads/littara.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=16",
+      "roster_listed": true,
+      "name_detail": "リッタラ"
+    },
+    {
+      "id": 17,
+      "name": "Makiatto",
+      "slug": "makiatto",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A calm, proud, yet awkward Doll who isn't good at expressing herself. She loves fluffy little animals and overly sweet macchiatos. Always a loner, her gaze often lingers somewhere. When will she finally get the response she's been longing for?",
+      "voice_actors": {
+        "korean": "이명호 (LEE MYEONGHO)",
+        "japanese": "戸松遥 (Haruka Tomatsu)",
+        "chinese": "谢莹 (Xie Ying)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-19.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-19.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-19.mp3"
+      },
+      "video": "https://www.youtube.com/embed/bSGl3Q3ThDY?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/makiatto.png",
+        "full": "images/full/makiatto.png",
+        "full_mobile": "images/full/makiatto-mobile.png",
+        "illustration": "images/illustrations/makiatto.webp",
+        "nameplate": "images/nameplates/makiatto.png",
+        "head": "images/heads/makiatto.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=17",
+      "roster_listed": true
+    },
+    {
+      "id": 18,
+      "name": "Papasha",
+      "slug": "papasha",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A warm-hearted Doll who doesn't know how to say \"no\", she has become a versatile helper through self-study in order to better handle any request. She is willing to give everything to protect everyone. When you encounter difficulties, feel free to rely on her—no matter what it is, Papasha will make it happen!",
+      "voice_actors": {
+        "korean": "권다예 (KWON DAYE)",
+        "japanese": "上坂すみれ (Sumire Uesaka)",
+        "chinese": "潘丹妮 (Pan DanNi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-20.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-20.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-20.mp3"
+      },
+      "video": "https://www.youtube.com/embed/y5nsvg_3ETE?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/papasha.png",
+        "full": "images/full/papasha.png",
+        "full_mobile": "images/full/papasha-mobile.png",
+        "illustration": "images/illustrations/papasha.webp",
+        "nameplate": "images/nameplates/papasha.png",
+        "head": "images/heads/papasha.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=18",
+      "roster_listed": true
+    },
+    {
+      "id": 19,
+      "name": "Daiyan",
+      "slug": "daiyan",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "A gentle and reserved Doll, she roams the lands with her guzheng and her bandmates from \"Monsoon\". When she plucks the strings, she evokes the deepest desires buried in the hearts of her listeners—listening to all, and embracing all.",
+      "voice_actors": {
+        "korean": "사문영 (SA MOONYOUNG)",
+        "japanese": "田澤茉純 (Masumi Tazawa)",
+        "chinese": "柳之萧 (Liu ZhiXiao)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-21.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-21.mp3"
+      },
+      "video": "https://www.youtube.com/embed/BH_sOknp-F8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/daiyan.png",
+        "full": "images/full/daiyan.png",
+        "full_mobile": "images/full/daiyan-mobile.png",
+        "illustration": "images/illustrations/daiyan.webp",
+        "nameplate": "images/nameplates/daiyan.png",
+        "head": "images/heads/daiyan.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=19",
+      "roster_listed": true
+    },
+    {
+      "id": 20,
+      "name": "Dushevnaya",
+      "slug": "dushevnaya",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A highly sensitive doll who has lost her neural records, persistently searching for her past and wholeheartedly fulfilling the requests of others. The way she expresses her emotions can be both somewhat exaggerated and immature, often leaving others puzzled in her wake. In truth, these mannerisms are simply a way to mask her own awkwardness and insecurities.",
+      "voice_actors": {
+        "korean": "오로아 (OH ROAH)",
+        "japanese": "大関英里 (Eri Ohzeki)",
+        "chinese": "吴哲茹 (Wu ZheRu)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-22.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-22.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-22.mp3"
+      },
+      "video": "https://www.youtube.com/embed/D4s_h14GCLI?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/dushevnaya.png",
+        "full": "images/full/dushevnaya.png",
+        "full_mobile": "images/full/dushevnaya-mobile.png",
+        "illustration": "images/illustrations/dushevnaya.webp",
+        "nameplate": "images/nameplates/dushevnaya.png",
+        "head": "images/heads/dushevnaya.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=20",
+      "roster_listed": true
+    },
+    {
+      "id": 21,
+      "name": "Ksenia",
+      "slug": "ksenia",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A Doll with an unusual obsession with making money, she finds a sense of security by working hard to earn it and then spending it all. However, the time she spends working with her reliable companions is equally her treasure.",
+      "voice_actors": {
+        "korean": "장예나 (JANG YENA)",
+        "japanese": "喜多村英梨 (Eri Kitamura)",
+        "chinese": "吱毛 (MAO)"
+      },
+      "voice_clips": {},
+      "video": "https://www.youtube.com/embed/NbQtnahkmKc?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/ksenia.png",
+        "full": "images/full/ksenia.png",
+        "full_mobile": "images/full/ksenia-mobile.png",
+        "illustration": "images/illustrations/ksenia.webp",
+        "nameplate": "images/nameplates/ksenia.png",
+        "head": "images/heads/ksenia.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=21",
+      "roster_listed": true
+    },
+    {
+      "id": 22,
+      "name": "Centaureissi",
+      "slug": "centaureissi",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A humble yet principled Doll. She brews aromatic coffee and stands as the steadfast guardian of the café—she is the irreplaceable shield of \"Zucchero\".",
+      "voice_actors": {
+        "korean": "김가령 (KIM GARYUNG)",
+        "japanese": "小清水亜美 (Ami Koshimizu)",
+        "chinese": "贺文潇 (HE WenXiao)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-23.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-23.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-23.mp3"
+      },
+      "video": "https://www.youtube.com/embed/pOAi6f11jzk?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/centaureissi.png",
+        "full": "images/full/centaureissi.png",
+        "full_mobile": "images/full/centaureissi-mobile.png",
+        "illustration": "images/illustrations/centaureissi.webp",
+        "nameplate": "images/nameplates/centaureissi.png",
+        "head": "images/heads/centaureissi.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=22",
+      "roster_listed": true
+    },
+    {
+      "id": 23,
+      "name": "Klukai",
+      "slug": "klukai",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "Elegant and composed; a Doll brimming with confidence. She aspires to make every member of H.I.D.E. 404 into an elite. Only those who are familiar with her know the tenderness that lays behind her cold, strong-willed demeanor.",
+      "voice_actors": {
+        "korean": "장채연 (JANG CHAEYEON)",
+        "japanese": "野中藍 (Ai Nonaka)",
+        "chinese": "中可 (Zhong Ke)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-24.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-24.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-24.mp3"
+      },
+      "video": "https://www.youtube.com/embed/3I8V_rZSCJw?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/klukai.png",
+        "full": "images/full/klukai.png",
+        "full_mobile": "images/full/klukai-mobile.png",
+        "illustration": "images/illustrations/klukai.webp",
+        "nameplate": "images/nameplates/klukai.png",
+        "head": "images/heads/klukai.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=23",
+      "roster_listed": true
+    },
+    {
+      "id": 24,
+      "name": "Mechty",
+      "slug": "mechty",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A Doll who approaches everything with peak laziness—except for gaming and reading manga. She's mastered the ultimate skill: falling asleep anytime, anywhere, under any circumstance. Although she seems to embody the philosophy of \"lying flat\" to the extreme, she reveals her dependable side in times of crisis—though in her words, \"It'd be better if we just never ran into any 'crisis' at all…\"",
+      "voice_actors": {
+        "korean": "김아롱 (KIM ARONG)",
+        "japanese": "福原綾香 (Ayaka Fukuhara)",
+        "chinese": "虫虫 (Chong Chong)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-25.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-25.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-25.mp3"
+      },
+      "video": "https://www.youtube.com/embed/NZmU1teg7Uc?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/mechty.png",
+        "full": "images/full/mechty.png",
+        "full_mobile": "images/full/mechty-mobile.png",
+        "illustration": "images/illustrations/mechty.webp",
+        "nameplate": "images/nameplates/mechty.png",
+        "head": "images/heads/mechty.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=24",
+      "roster_listed": true
+    },
+    {
+      "id": 25,
+      "name": "Vector",
+      "slug": "vector",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A regularly pessimistic Doll. However, as the leader of H.I.D.E. 404's Team B, Vector will absolutely push through and endure till the very last moment with her squadmates in the face of adversity, no matter how depressing the outcomes of her calculations.",
+      "voice_actors": {
+        "korean": "손선영 (SON SEONYEONG)",
+        "japanese": "早見沙織 (Saori Hayami)",
+        "chinese": "陈彦亦 (Chen YanYi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-26.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-26.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-26.mp3"
+      },
+      "video": "https://www.youtube.com/embed/4bUlOgI9894?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/vector.png",
+        "full": "images/full/vector.png",
+        "full_mobile": "images/full/vector-mobile.png",
+        "illustration": "images/illustrations/vector.webp",
+        "nameplate": "images/nameplates/vector.png",
+        "head": "images/heads/vector.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=25",
+      "roster_listed": true
+    },
+    {
+      "id": 26,
+      "name": "Yoohee",
+      "slug": "yoohee",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A passionate and responsible Doll who's devoted to the art of dancing. A compliment from the Commander set her on the path to becoming a dancer, and she founded the dancing troupe called \"Sparkle Squad\" to provide wandering Dolls with a place to call home and thus do justice to her position as a veteran Doll.",
+      "voice_actors": {
+        "korean": "여윤미 (YEO YOONMI)",
+        "japanese": "藤井ゆきよ (Yukiyo Fujii)",
+        "chinese": "格林 (Gelin Tian)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-27.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-27.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-27.mp3"
+      },
+      "video": "https://www.youtube.com/embed/Acl9l57yXsE?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/yoohee.png",
+        "full": "images/full/yoohee.png",
+        "full_mobile": "images/full/yoohee-mobile.png",
+        "illustration": "images/illustrations/yoohee.webp",
+        "nameplate": "images/nameplates/yoohee.png",
+        "head": "images/heads/yoohee.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=26",
+      "roster_listed": true
+    },
+    {
+      "id": 27,
+      "name": "ZHAOHUI",
+      "slug": "zhaohui",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "A stoic Doll with rich combat experience, she is unpretentious and decisive in action. As the leader of Monsoon Squad, she excels in combat and handling team affairs but is still a novice at lightening the mood. Don't hesitate to welcome her—a hero pursuing justice is always worthy of trust.",
+      "voice_actors": {
+        "korean": "강시현 (KANG SHI HYUN)",
+        "japanese": "佐藤利奈 (Rina Satō)",
+        "chinese": "沐霏 (Li MuFei)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-28.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-28.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-28.mp3"
+      },
+      "video": "https://www.youtube.com/embed/P6gtzpSyEV8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/zhaohui.png",
+        "full": "images/full/zhaohui.png",
+        "full_mobile": "images/full/zhaohui-mobile.png",
+        "illustration": "images/illustrations/zhaohui.webp",
+        "nameplate": "images/nameplates/zhaohui.png",
+        "head": "images/heads/zhaohui.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=27",
+      "roster_listed": true
+    },
+    {
+      "id": 28,
+      "name": "Springfield",
+      "slug": "springfield",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "Gentle, strong, and understanding of others, she is a tactful and witty Doll who mingles well with different groups of people without allowing anyone to take advantage of her. Behind her tolerance lies an adherence to principles, that being Springfield's one and only principle—She shall always protect her friends and those who are important to her.",
+      "voice_actors": {
+        "korean": "윤아영 (YOON A YOUNG)",
+        "japanese": "堀江由衣 (Yui Horie)",
+        "chinese": "梁爽 (Liang Shuang)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-29.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-29.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-29.mp3"
+      },
+      "video": "https://www.youtube.com/embed/SuetkAj_F6Y?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/springfield.png",
+        "full": "images/full/springfield.png",
+        "full_mobile": "images/full/springfield-mobile.png",
+        "illustration": "images/illustrations/springfield.webp",
+        "nameplate": "images/nameplates/springfield.png",
+        "head": "images/heads/springfield.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=28",
+      "roster_listed": true,
+      "name_detail": "春田"
+    },
+    {
+      "id": 29,
+      "name": "Peri",
+      "slug": "peri",
+      "class": "Bulwark",
+      "class_cn": "防御",
+      "description": "A cute little Doll with big dreams, Peri has grown into a strong, independent Doll while following in the footsteps of her master. Her cheerful and lively personality has won the trust of many clients while her wits and experience have allowed her to avoid many pitfalls. All her efforts are to become a super cool and reliable Doll, so why not try relying on her a little?",
+      "voice_actors": {
+        "korean": "신나리 (SHIN NA RI)",
+        "japanese": "向山直美 (Naomi Mukaiyama)",
+        "chinese": "閆夜橋 (Yan YeQiao)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-30.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-30.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-30.mp3"
+      },
+      "video": "https://www.youtube.com/embed/STamGOT3_JU?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/peri.png",
+        "full": "images/full/peri.png",
+        "full_mobile": "images/full/peri-mobile.png",
+        "illustration": "images/illustrations/peri.webp",
+        "nameplate": "images/nameplates/peri.png",
+        "head": "images/heads/peri.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=29",
+      "roster_listed": true,
+      "name_detail": "佩莉"
+    },
+    {
+      "id": 30,
+      "name": "Faye",
+      "slug": "faye",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "A Doll whose appearance contrasts greatly with her personality. Small in stature yet imposing, she carries a gun in one hand and an axe in another, creating a presence that would scare off most people. However, if you are willing to look past her appearance and get to understand her better, you will find that, behind her intolerant expression and irritable tone lies a delicate, sensitive soul. She too, is awaiting your warmth.",
+      "voice_actors": {
+        "korean": "성예원 (SUNG YE WON)",
+        "japanese": "古城門志帆 (Shiho Kokido)",
+        "chinese": "陈婷婷 (Chen TingTing)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-31.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-31.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-31.mp3"
+      },
+      "video": "https://www.youtube.com/embed/VtkkB4v_j40?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/faye.png",
+        "full": "images/full/faye.png",
+        "full_mobile": "images/full/faye-mobile.png",
+        "illustration": "images/illustrations/faye.webp",
+        "nameplate": "images/nameplates/faye.png",
+        "head": "images/heads/faye.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=30",
+      "roster_listed": true,
+      "name_detail": "緋"
+    },
+    {
+      "id": 31,
+      "name": "QIUHUA",
+      "slug": "qiuhua",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "A passionate, high-energy Doll with an optimistic outlook on life. As a gourmet hunter in the Yellow Zone, she's made it her mission to develop new ingredients to tackle food shortages. Standing against injustice is a way of life for her and her credo is to never let a conversation trail off. \"While I can't say I approve of adding ketchup to deep fried pork, if that's how you like it, then I suppose I can live with it.\"",
+      "voice_actors": {
+        "korean": "김태리 (KIM TAE RI)",
+        "japanese": "大坪由佳 (Yuka Ōtsubo)",
+        "chinese": "卓思源 (Gloria Zhuo)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-32.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-32.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-32.mp3"
+      },
+      "video": "https://www.youtube.com/embed/mEmGb_ftK-A?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/qiuhua.png",
+        "full": "images/full/qiuhua.png",
+        "full_mobile": "images/full/qiuhua-mobile.png",
+        "illustration": "images/illustrations/qiuhua.webp",
+        "nameplate": "images/nameplates/qiuhua.png",
+        "head": "images/heads/qiuhua.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=31",
+      "roster_listed": true,
+      "name_detail": "Qiuhua"
+    },
+    {
+      "id": 32,
+      "name": "Nikketa",
+      "slug": "nikketa",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A security officer who upholds justice, a kind older sister figure who cherishes children, a big spender who uses up all her monthly earnings— Who is to say that these three identities can't belong to the same person? Nikketa fights in the frontlines of justice, calmly demonstrating her values and beliefs. Yet when she faces you, another side of her emerges. \"My work has taught me not to trust anyone. Boss is the exception though. We are fellow partners in the pursuit of justice.\"",
+      "voice_actors": {
+        "korean": "수현 (SOO HYUN)",
+        "japanese": "加隈亜衣 (Ai Kakuma)",
+        "chinese": "昱头 (Elise Zhang)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-33.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-33.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-33.mp3"
+      },
+      "video": "https://www.youtube.com/embed/OzALRBwZIQM?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/nikketa.png",
+        "full": "images/full/nikketa.png",
+        "full_mobile": "images/full/nikketa-mobile.png",
+        "illustration": "images/illustrations/nikketa.webp",
+        "nameplate": "images/nameplates/nikketa.png",
+        "head": "images/heads/nikketa.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=32",
+      "roster_listed": true
+    },
+    {
+      "id": 33,
+      "name": "Andoris",
+      "slug": "andoris",
+      "class": "Bulwark",
+      "class_cn": "防御",
+      "description": "A gentle, approachable Doll. Although she has performance limitations, she does not indulge in self pity, but instead proactively searches for a place she can call home. A Doll who embraces and accomodates everyone around her, she has become a source of refuge for others without realizing it.",
+      "voice_actors": {
+        "korean": "이슬 (Lee Seul)",
+        "japanese": "安野希世乃 (Kiyono Yasuno)",
+        "chinese": "张晶 (Zhang Jing)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-34.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-34.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-34.mp3"
+      },
+      "video": "https://www.youtube.com/embed/YTF7MgjA6Po?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/andoris.png",
+        "full": "images/full/andoris.png",
+        "full_mobile": "images/full/andoris-mobile.png",
+        "illustration": "images/illustrations/andoris.webp",
+        "nameplate": "images/nameplates/andoris.png",
+        "head": "images/heads/andoris.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=33",
+      "roster_listed": true
+    },
+    {
+      "id": 34,
+      "name": "Belka",
+      "slug": "belka",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "Her innocence, liveliness and considerate personality is written on her face. Absolutely loyal to the Commander and her big sister, she is a Doll who strives to become an elite Doll loved by everyone. With her around, awkward silences are no longer a thing!",
+      "voice_actors": {
+        "korean": "김순미 (Kim Soonmi)",
+        "japanese": "山本希望 (Nozomi Yamamoto)",
+        "chinese": "赵爽 (Zhao Shuang)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-35.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-35.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-35.mp3"
+      },
+      "video": "https://www.youtube.com/embed/k9l5zTv3LOQ?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/belka.png",
+        "full": "images/full/belka.png",
+        "full_mobile": "images/full/belka-mobile.png",
+        "illustration": "images/illustrations/belka.webp",
+        "nameplate": "images/nameplates/belka.png",
+        "head": "images/heads/belka.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=34",
+      "roster_listed": true
+    },
+    {
+      "id": 35,
+      "name": "JIANGYU",
+      "slug": "jiangyu",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A lively and enthusiastic Doll who follows in her older sister's footsteps with a carefree spirit. She roams the lands with her bandmates, bringing fresh and fiery notes to \"Monsoon\".",
+      "voice_actors": {
+        "korean": "김예림 (Kim Yerim)",
+        "japanese": "佐倉綾音 (Ayane Sakura)",
+        "chinese": "陈雨 (Chen Yu)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-36.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-36.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-36.mp3"
+      },
+      "video": "https://www.youtube.com/embed/EFWu9aISQOo?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/jiangyu.png",
+        "full": "images/full/jiangyu.png",
+        "full_mobile": "images/full/jiangyu-mobile.png",
+        "illustration": "images/illustrations/jiangyu.webp",
+        "nameplate": "images/nameplates/jiangyu.png",
+        "head": "images/heads/jiangyu.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=35",
+      "roster_listed": true,
+      "name_detail": "Jiangyu"
+    },
+    {
+      "id": 36,
+      "name": "Florence",
+      "slug": "florence",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A medical Doll who craves excitement and amusement, she's extremely forward and given to coquetry. Both her medical and pharmaceutical techniques are top-notch, but her personality often makes her passion hard to bear. \"Now, which would you prefer? This pill, this syringe, or my punishment? All of them will make you feel reeeeeally good~\"",
+      "voice_actors": {
+        "korean": "채림 (Chae Rim)",
+        "japanese": "M‧A‧O",
+        "chinese": "陈阳 (Chen Yang)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-37.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-37.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-37.mp3"
+      },
+      "video": "https://www.youtube.com/embed/SlCPVDHy6P8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/florence.png",
+        "full": "images/full/florence.png",
+        "full_mobile": "images/full/florence-mobile.png",
+        "illustration": "images/illustrations/florence.webp",
+        "nameplate": "images/nameplates/florence.png",
+        "head": "images/heads/florence.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=36",
+      "roster_listed": true
+    },
+    {
+      "id": 37,
+      "name": "Lind",
+      "slug": "lind",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A Doll with a prickly exterior but who has a sensitive soul. She often ends up forcing herself to do things she's poor at and hating herself as a result. She enjoys listening to late-night radio channels, and gets extremely irritable if she doesn't replenish her sugar levels in time.",
+      "voice_actors": {
+        "korean": "조경이 (Jo Kyoung-i)",
+        "japanese": "本多真梨子 (Mariko Honda)",
+        "chinese": "蔡娜 (Cai Na)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-38.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-38.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-38.mp3"
+      },
+      "video": "https://www.youtube.com/embed/LwbcDfct8-w?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/lind.png",
+        "full": "images/full/lind.png",
+        "full_mobile": "images/full/lind-mobile.png",
+        "illustration": "images/illustrations/lind.webp",
+        "nameplate": "images/nameplates/lind.png",
+        "head": "images/heads/lind.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=37",
+      "roster_listed": true
+    },
+    {
+      "id": 38,
+      "name": "Leva",
+      "slug": "leva",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "If you think the Doll you're looking at is kind and friendly, then you're one foot into her trap already. If you don't realize it in time, then Leva's not going to take responsibility for anything you lose as a result... Unless it's you.",
+      "voice_actors": {
+        "korean": "김하영 (Kim Ha Young)",
+        "japanese": "篠原侑 (Yu Sasahara)",
+        "chinese": "王雅欣 (Wang YaXin)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-39.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-39.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-39.mp3"
+      },
+      "video": "https://www.youtube.com/embed/SO1iSM18rtg?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/leva.png",
+        "full": "images/full/leva.png",
+        "full_mobile": "images/full/leva-mobile.png",
+        "illustration": "images/illustrations/leva.webp",
+        "nameplate": "images/nameplates/leva.png",
+        "head": "images/heads/leva.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=38",
+      "roster_listed": true
+    },
+    {
+      "id": 39,
+      "name": "Lenna",
+      "slug": "lenna",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A cheerful and friendly Doll who goes to great lengths to protect her cherished family. Over time, she has become more composed and developed a perfect smile when interacting with others. She also \"forcibly\" gives her family heartfelt hugs whenever she sees them.",
+      "voice_actors": {
+        "korean": "이새아 (Yi Sae Ah)",
+        "japanese": "能登麻美子 (Mamiko Noto)",
+        "chinese": "侯小菲 (Hou XiaoFei)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-40.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-40.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-40.mp3"
+      },
+      "video": "https://www.youtube.com/embed/_84AEoPwAKU?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/lenna.png",
+        "full": "images/full/lenna.png",
+        "full_mobile": "images/full/lenna-mobile.png",
+        "illustration": "images/illustrations/lenna.webp",
+        "nameplate": "images/nameplates/lenna.png",
+        "head": "images/heads/lenna.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=39",
+      "roster_listed": true
+    },
+    {
+      "id": 40,
+      "name": "ROBELLA",
+      "slug": "robella",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "Robella is the very picture of decisiveness and swift action, but the truth is, she has been struggling with herself for a long time now, although it is not something others would see. Witnessing her sensitivity, kindness and delicacy are a privilege for you and you alone.",
+      "voice_actors": {
+        "korean": "주예진 (Joo Ye jin)",
+        "japanese": "福原綾香 (Ayaka Fukuhara)",
+        "chinese": "姜英俊 (Jiang YingJun)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-41.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-41.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-41.mp3"
+      },
+      "video": "https://www.youtube.com/embed/VQTs2RduP0E?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/robella.png",
+        "full": "images/full/robella.png",
+        "full_mobile": "images/full/robella-mobile.png",
+        "illustration": "images/illustrations/robella.webp",
+        "nameplate": "images/nameplates/robella.png",
+        "head": "images/heads/robella.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=40",
+      "roster_listed": true
+    },
+    {
+      "id": 41,
+      "name": "Lewis",
+      "slug": "lewis",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A pure-hearted and innocent Tactical Doll who forever holds on to a childlike heart. She's incredibly strong and can't keep her hands off all things cute. Despite being a celebrity in the world of toys and collectibles, Lewis doesn't crave recognition or personal gain, only the joy she can bring others and protecting the smiles of children.",
+      "voice_actors": {
+        "korean": "류지아 (Ryu Ji Ah)",
+        "japanese": "日笠陽子 (Yōko Hikasa)",
+        "chinese": "王冰甜 (Wang Bing Tian)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-42.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-42.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-42.mp3"
+      },
+      "video": "https://www.youtube.com/embed/mQYqopNqx7A?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/lewis.png",
+        "full": "images/full/lewis.png",
+        "full_mobile": "images/full/lewis-mobile.png",
+        "illustration": "images/illustrations/lewis.webp",
+        "nameplate": "images/nameplates/lewis.png",
+        "head": "images/heads/lewis.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=41",
+      "roster_listed": true
+    },
+    {
+      "id": 42,
+      "name": "Sakura",
+      "slug": "sakura",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "As both the founder and an employee of \"Ouka Kyuso\", she is primarily active in the satellite cities and the contaminated zone around them. Together with her vehicle navigation system \"colleague\", they aim to make life a better place for the locals through speedy and efficient deliveries. Despite being introverted and unfortunate, her hardworking and diligent attitude has allowed her to earn the title of \"Ace Courier\".",
+      "voice_actors": {
+        "korean": "미소 (Miso)",
+        "japanese": "加隈亜衣 (Ai Kakuma)",
+        "chinese": "朔小兔 (Zhao Xin)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-43.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-43.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-43.mp3"
+      },
+      "video": "https://www.youtube.com/embed/6HpsKn6HLoU?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/sakura.png",
+        "full": "images/full/sakura.png",
+        "full_mobile": "images/full/sakura-mobile.png",
+        "illustration": "images/illustrations/sakura.webp",
+        "nameplate": "images/nameplates/sakura.png",
+        "head": "images/heads/sakura.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=42",
+      "roster_listed": true
+    },
+    {
+      "id": 43,
+      "name": "Alva",
+      "slug": "alva",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A tactical Doll who is outwardly cold, but who has a delicate heart. While she might seem to agree with others without much thought, the truth is that she takes their opinions to heart and tries her best to satisfy them. She notices little details and reactions that are otherwise overlooked and she is quite sensitive to her surroundings. However, this also leads to her being influenced easily by her environment.",
+      "voice_actors": {
+        "korean": "윤은서 (Yoon Eun-seo)",
+        "japanese": "沼倉愛美 (Manami Numakura)",
+        "chinese": "段艺璇 (Duan Yixuan)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-44.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-44.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-44.mp3"
+      },
+      "video": "https://www.youtube.com/embed/-JmRMznpPjo?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/alva.png",
+        "full": "images/full/alva.png",
+        "full_mobile": "images/full/alva-mobile.png",
+        "illustration": "images/illustrations/alva.webp",
+        "nameplate": "images/nameplates/alva.png",
+        "head": "images/heads/alva.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=43",
+      "roster_listed": true
+    },
+    {
+      "id": 44,
+      "name": "Bathilde",
+      "slug": "bathilde",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "The first impression she makes on others is being an impatient Doll, often getting anxious when communicating with others. This only gets more obvious after her words end up getting misunderstood, which tends to lead to her hyperfocusing on irrelevant issues after being driven to her wits' end. However, this is simply because she doesn't know how to properly express herself.",
+      "voice_actors": {
+        "korean": "이주은 (Lee Joo-eun)",
+        "japanese": "明坂聡美 (Satomi Akesaka)",
+        "chinese": "良二 (Liang Er)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-45.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-45.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-45.mp3"
+      },
+      "video": "https://www.youtube.com/embed/UoKUheooqI4?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/bathilde.png",
+        "full": "images/full/bathilde.png",
+        "full_mobile": "images/full/bathilde-mobile.png",
+        "illustration": "images/illustrations/bathilde.webp",
+        "nameplate": "images/nameplates/bathilde.png",
+        "head": "images/heads/bathilde.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=44",
+      "roster_listed": true
+    },
+    {
+      "id": 45,
+      "name": "Voymastina",
+      "slug": "voymastina",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "No matter how difficult her mission, Voymastina will always come up with a way to complete it. In her team, she is the sharpest blade, the strongest shield, and the most reliable linchpin of any plan that involves her. At times, you will be grateful that she's not the one on the opposing side.",
+      "voice_actors": {
+        "korean": "권선영 (Kwon Seon-yeong)",
+        "japanese": "甲斐田裕子 ( Yūko Kaida )",
+        "chinese": "叶知秋 (ZhiQiu Ye)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-46.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-46.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-46.mp3"
+      },
+      "video": "https://www.youtube.com/embed/4cjuGRrmC4E?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/voymastina.png",
+        "full": "images/full/voymastina.png",
+        "full_mobile": "images/full/voymastina-mobile.png",
+        "illustration": "images/illustrations/voymastina.webp",
+        "nameplate": "images/nameplates/voymastina.png",
+        "head": "images/heads/voymastina.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=45",
+      "roster_listed": true,
+      "name_detail": "ヴォイマスティナ"
+    },
+    {
+      "id": 46,
+      "name": "Lainie",
+      "slug": "lainie",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A Doll who was \"reborn\" from Leva's neural logs, she's a little ball of sunshine and a decisive, resilient fighter. While her looks and personality are practically the same as the person she was modelled on, Lainie knows that her simulated past doesn't define her and that her future holds limitless possibilities. There is plenty of empty space in her neural cloud, just waiting to be filled with new experiences.",
+      "voice_actors": {
+        "korean": "수현 (Soo-hyun)",
+        "japanese": "上間江望 (Emi Uema)",
+        "chinese": "静宸 (Jing Chen)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-47.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-47.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-47.mp3"
+      },
+      "video": "https://www.youtube.com/embed/9kv2CdB8QH8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/lainie.png",
+        "full": "images/full/lainie.png",
+        "full_mobile": "images/full/lainie-mobile.png",
+        "illustration": "images/illustrations/lainie.webp",
+        "nameplate": "images/nameplates/lainie.png",
+        "head": "images/heads/lainie.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=46",
+      "roster_listed": true
+    },
+    {
+      "id": 47,
+      "name": "HELEN",
+      "slug": "helen",
+      "class": "Bulwark",
+      "class_cn": "防御",
+      "description": "Kind and gentle in appearance, she is also highly skilled at manipulating rules and exploiting loopholes to get what she wants. With her great insight, she's able to easily pierce the facades of humans and read their hearts. She tends to use pranks to close the distance to the people near her, guide others to realizations about themselves, and help them overcome their weaknesses. When necessary, she will gladly sacrifice herself to protect the people who are precious to her.",
+      "voice_actors": {
+        "korean": "김윤채 (Kim Yun-chae)",
+        "japanese": "甲斐田裕子 ( Yūko Kaida )",
+        "chinese": "空灵薇薇 (Yang Ruixin)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-48.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-48.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-48.mp3"
+      },
+      "video": "https://www.youtube.com/embed/eBYnPrNZgt0?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/helen.png",
+        "full": "images/full/helen.png",
+        "full_mobile": "images/full/helen-mobile.png",
+        "illustration": "images/illustrations/helen.webp",
+        "nameplate": "images/nameplates/helen.png",
+        "head": "images/heads/helen.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=47",
+      "roster_listed": true
+    },
+    {
+      "id": 48,
+      "name": "Phaetusa",
+      "slug": "phaetusa",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "Gentle and accepting like the spring wind, sharp and aloof, like cold steel; the former is called Phaetusa, while the latter is Sweeper. Of these two souls who inhabit the same frame, one is humanity's finest guardian, while the other is a fighting corpse from Sangvis Ferri Manufacturing. They met amidst the flames of war and saved each other, and they have decided to join hands and carve their own path through this tumultuous era.",
+      "voice_actors": {
+        "korean": "김진아 (Kim Jin-ah)",
+        "japanese": "柚木涼香 (Ryoka Yuzuki)",
+        "chinese": "赵秋融 (Zhao Qiurong)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-49.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-49.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-49.mp3"
+      },
+      "video": "https://www.youtube.com/embed/_fqdt3V45b8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/phaetusa.png",
+        "full": "images/full/phaetusa.png",
+        "full_mobile": "images/full/phaetusa-mobile.png",
+        "illustration": "images/illustrations/phaetusa.webp",
+        "nameplate": "images/nameplates/phaetusa.png",
+        "head": "images/heads/phaetusa.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=48",
+      "roster_listed": true
+    },
+    {
+      "id": 49,
+      "name": "BASTI",
+      "slug": "basti",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "It's hard to sum up Basti's past in a single word. To those in power, it's a criminal record. In the criminal underworld, it's a horror story. And to the Commander, it's a touching love letter.",
+      "voice_actors": {
+        "korean": "강해나 (Kang Hae-na)",
+        "japanese": "赤尾ひかる (Hikaru Akao)",
+        "chinese": "栾祥瑾 (Luan Xiang Jin)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-50.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-50.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-50.mp3"
+      },
+      "video": "https://www.youtube.com/embed/MrgBpsp6Uqc?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/basti.png",
+        "full": "images/full/basti.png",
+        "full_mobile": "images/full/basti-mobile.png",
+        "illustration": "images/illustrations/basti.webp",
+        "nameplate": "images/nameplates/basti.png",
+        "head": "images/heads/basti.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=49",
+      "roster_listed": true,
+      "name_detail": "Basti"
+    },
+    {
+      "id": 50,
+      "name": "LORELEY",
+      "slug": "loreley",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "Beneath her mysterious and elegant exterior hides a fathomless and bold desire. Nobody can tell what she is thinking; or perhaps her true feelings are reserved for a certain someone.",
+      "voice_actors": {
+        "korean": "권영지 (Kwon Young-ji)",
+        "japanese": "斉藤佑圭 (Yuka Saito)",
+        "chinese": "郑好 (Zheng Hao)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-51.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-51.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-51.mp3"
+      },
+      "video": "https://www.youtube.com/embed/NIzfDql_egg?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/loreley.png",
+        "full": "images/full/loreley.png",
+        "full_mobile": "images/full/loreley-mobile.png",
+        "illustration": "images/illustrations/loreley.webp",
+        "nameplate": "images/nameplates/loreley.png",
+        "head": "images/heads/loreley.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=50",
+      "roster_listed": true,
+      "name_detail": "Loreley"
+    },
+    {
+      "id": 51,
+      "name": "HARPSY",
+      "slug": "harpsy",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "She's a member of H.I.D.E. 404's Team B, providing powerful technical support. While she appears shy and timid at first blush, the fact that she sees things through to the end was an important factor in becoming a member of 404 in the first place. Despite preferring safety and security, she constantly hones her professional skills and works hard to overcome her weaknesses. Why not give this little kitten some encouragement with a pat on the head?",
+      "voice_actors": {
+        "korean": "김서현 (Kim Seo-hyun)",
+        "japanese": "長縄まりあ (Maria Naganawa)",
+        "chinese": "万纯 (Ivy)"
+      },
+      "voice_clips": {},
+      "video": "https://www.youtube.com/embed/pVqnfpTiXv8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/harpsy.png",
+        "full": "images/full/harpsy.png",
+        "full_mobile": "images/full/harpsy-mobile.png",
+        "illustration": "images/illustrations/harpsy.webp",
+        "nameplate": "images/nameplates/harpsy.png",
+        "head": "images/heads/harpsy.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=51",
+      "roster_listed": true,
+      "name_detail": "Harpsy"
+    },
+    {
+      "id": 52,
+      "name": "Liushih",
+      "slug": "liushih",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "She's a Doll who's gentle and polite, kind yet resilient. She seems to have no grasp of prices or arithmetic at all, which means just about everything she uses costs a bomb. She's well-known for being a rich girl, but she is also extremely generous, because she believes that unreservedly distributing her wealth to others is her natural responsibility.",
+      "voice_actors": {
+        "korean": "이엘리사 (Lee Elrisa)",
+        "japanese": "麻倉もも (Momo Asakura)",
+        "chinese": "孙艳琦 (Sun YanQi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-53.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-53.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-53.mp3"
+      },
+      "video": "https://www.youtube.com/embed/Fq5TOaAxchw?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/liushih.png",
+        "full": "images/full/liushih.png",
+        "full_mobile": "images/full/liushih-mobile.png",
+        "illustration": "images/illustrations/liushih.webp",
+        "nameplate": "images/nameplates/liushih.png",
+        "head": "images/heads/liushih.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=52",
+      "roster_listed": true
+    },
+    {
+      "id": 53,
+      "name": "Cheyanne",
+      "slug": "cheyanne",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A reserved and cautious Tactical Doll, she is introverted, bad at expressing herself, and gets embarrassed easily. Although it isn't related to her current job, she retains a tireless drive to explore unknown fields and dabble in various skills. This passion is hidden deep beneath her calm appearance, like a buried treasure, and only a Commander with keen insight can discover her unique brilliance.",
+      "voice_actors": {
+        "korean": "유혜지 (Yu Hye-ji)",
+        "japanese": "小倉唯 (Yui Ogura)",
+        "chinese": "潘丹妮 (Pan DanNi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-52.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-52.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-52.mp3"
+      },
+      "video": "https://www.youtube.com/embed/mxGJHkRS9wo?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/cheyanne.png",
+        "full": "images/full/cheyanne.png",
+        "full_mobile": "images/full/cheyanne-mobile.png",
+        "illustration": "images/illustrations/cheyanne.webp",
+        "nameplate": "images/nameplates/cheyanne.png",
+        "head": "images/heads/cheyanne.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=53",
+      "roster_listed": true
+    },
+    {
+      "id": 54,
+      "name": "Sextans",
+      "slug": "sextans",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "An agile and cunning Doll who was once under the command of the Orlog Conglomerate. She was abandoned after failing an important mission and suffered severe damage to her neural cloud. The Elmo rescued her and she has become a reliable friend to the crew.",
+      "voice_actors": {
+        "korean": "허예은 (Heo Ye-eun)",
+        "japanese": "三瓶由布子 (Yuko Sanpei)",
+        "chinese": "唐雅菁 (Tang Yajing)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-54.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-54.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-54.mp3"
+      },
+      "video": "https://www.youtube.com/embed/nVKaiHLPo_4?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/sextans.png",
+        "full": "images/full/sextans.png",
+        "full_mobile": "images/full/sextans-mobile.png",
+        "illustration": "images/illustrations/sextans.webp",
+        "nameplate": "images/nameplates/sextans.png",
+        "head": "images/heads/sextans.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=54",
+      "roster_listed": true
+    },
+    {
+      "id": 55,
+      "name": "OTs-14",
+      "slug": "ots-14",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "This third-generation Doll is calm, serious, proud, and confident. Her modifications have granted her unparalleled power, making her even stronger tougher than before—enough to hide her uneasiness and vulnerability.",
+      "voice_actors": {
+        "korean": "이다은 (Lee Daeun)",
+        "japanese": "井上麻里奈 (Marina Inoue)",
+        "chinese": "蟲蟲 (Jen Zhang)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-55.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-55.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-55.mp3"
+      },
+      "video": "https://www.youtube.com/embed/e37bRFTNXqg?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/ots-14.png",
+        "full": "images/full/ots-14.png",
+        "full_mobile": "images/full/ots-14-mobile.png",
+        "illustration": "images/illustrations/ots-14.webp",
+        "nameplate": "images/nameplates/ots-14.png",
+        "head": "images/heads/ots-14.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=55",
+      "roster_listed": true
+    },
+    {
+      "id": 56,
+      "name": "NEMESIS: GNOSIS",
+      "slug": "nemesis-gnosis",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "After returning to her first body, Nemesis has not only awakened brand-new powers related to the future, but she has also regained the ability to speak normally—those words which were once incomprehensible are no longer barrier to understanding. \"...The light is serene and the gentle winds call... Commander, would you like to hear today's predictions?\"",
+      "voice_actors": {
+        "korean": "신나리 (Shin Nari)",
+        "japanese": "遠藤綾 (Aya Endo)",
+        "chinese": "秦紫翼 (Qin ZiYi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-56.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-56.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-56.mp3"
+      },
+      "video": null,
+      "images": {
+        "portrait": "images/portraits/nemesis-gnosis.png",
+        "full": "images/full/nemesis-gnosis.png",
+        "full_mobile": "images/full/nemesis-gnosis-mobile.png",
+        "illustration": "images/illustrations/nemesis-gnosis.webp",
+        "nameplate": "images/nameplates/nemesis-gnosis.png",
+        "head": "images/heads/nemesis-gnosis.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=56",
+      "roster_listed": true,
+      "name_detail": "Nemesis: Gnosis"
+    },
+    {
+      "id": 57,
+      "name": "Soppo",
+      "slug": "soppo",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "An energetic and active Doll who loves to fight. Her thought process is simpler than most and she prefers doing things over thinking about them. She trusts her friends unconditionally and obeys your orders without question.",
+      "voice_actors": {
+        "korean": "이이로 (Lee I-ro)",
+        "japanese": "田村ゆかり (Yukari Tamura)",
+        "chinese": "黑特 (Hei Te)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-57.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-57.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-57.mp3"
+      },
+      "video": "https://www.youtube.com/embed/wkAN3BJrY_4?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/soppo.png",
+        "full": "images/full/soppo.png",
+        "full_mobile": "images/full/soppo-mobile.png",
+        "illustration": "images/illustrations/soppo.webp",
+        "nameplate": "images/nameplates/soppo.png",
+        "head": "images/heads/soppo.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=57",
+      "roster_listed": true
+    },
+    {
+      "id": 58,
+      "name": "Mityl",
+      "slug": "mityl",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "A lively girl who doesn't seem to have much presence. She likes hanging out in groups, but always ends up copying others and dislikes being alone. She does livestreams with Kuro when she has nothing to do, where her realistic impressions of others and natural ditziness have won her the audience's love.",
+      "voice_actors": {
+        "korean": "김유림 (Kim You-rim)",
+        "japanese": "諸星すみれ (Sumire Morohoshi)",
+        "chinese": "施丛昊 (Chloe Shi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-58.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-58.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-58.mp3"
+      },
+      "video": "https://www.youtube.com/embed/Ebc8FzEgU2Q?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/mityl.png",
+        "full": "images/full/mityl.png",
+        "full_mobile": "images/full/mityl-mobile.png",
+        "illustration": "images/illustrations/mityl.webp",
+        "nameplate": "images/nameplates/mityl.png",
+        "head": "images/heads/mityl.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=58",
+      "roster_listed": true
+    },
+    {
+      "id": 59,
+      "name": "Faelynn",
+      "slug": "faelynn",
+      "class": "Sentinel",
+      "class_cn": "火力",
+      "description": "Faelynn's memories are filled with anguish and repressed secrets, but her neural cloud still shines bright, because every cloud is lit up by the warm sunshine of innocence.",
+      "voice_actors": {
+        "korean": "정운 (Jungwoon)",
+        "japanese": "釘宮理恵 (Rie Kugimiya)",
+        "chinese": "安雪璃 (An Yuri)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-59.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-59.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-59.mp3"
+      },
+      "video": "https://www.youtube.com/embed/tUOZtCePuUk?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/faelynn.png",
+        "full": "images/full/faelynn.png",
+        "full_mobile": "images/full/faelynn-mobile.png",
+        "illustration": "images/illustrations/faelynn.webp",
+        "nameplate": "images/nameplates/faelynn.png",
+        "head": "images/heads/faelynn.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=59",
+      "roster_listed": true
+    },
+    {
+      "id": 60,
+      "name": "Welrod",
+      "slug": "welrod",
+      "class": "Bulwark",
+      "class_cn": "防御",
+      "description": "She's used to centering herself when she speaks and is quite harsh on her teammates. However, she deeply cherishes her friends and works hard to help everyone around her. She places great faith in her powers of discernment and is eager to pass judgement on people and things, while also taking action to uphold her sense of justice.",
+      "voice_actors": {
+        "korean": "박이서 (Park I-seo)",
+        "japanese": "今井麻美 (Asami Imai)",
+        "chinese": "斯诺 (Snow G)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-60.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-60.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-60.mp3"
+      },
+      "video": "https://www.youtube.com/embed/kSkt_ilQ7z8?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/welrod.png",
+        "full": "images/full/welrod.png",
+        "full_mobile": "images/full/welrod-mobile.png",
+        "illustration": "images/illustrations/welrod.webp",
+        "nameplate": "images/nameplates/welrod.png",
+        "head": "images/heads/welrod.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=60",
+      "roster_listed": true,
+      "name_detail": "WELROD"
+    },
+    {
+      "id": 61,
+      "name": "Koleda",
+      "slug": "koleda",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "The former alpha wolf of Task Force DEFY. After experiencing the worst day of her life, she took on the responsibility of leading her comrades for one last mission. Ultimately, she handed her duties and title as leader to her reliable friend and chose to continue fighting her war by other means.",
+      "voice_actors": {
+        "korean": "권다예 (Kwon Da-ye)",
+        "japanese": "和氣あず未 (Azumi Waki)",
+        "chinese": "张琦 (Zhang Qi)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-61.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-61.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-61.mp3"
+      },
+      "video": "https://www.youtube.com/embed/fgMWCQysN6w?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/koleda.png",
+        "full": "images/full/koleda.png",
+        "full_mobile": "images/full/koleda-mobile.png",
+        "illustration": "images/illustrations/koleda.webp",
+        "nameplate": "images/nameplates/koleda.png",
+        "head": "images/heads/koleda.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=61",
+      "roster_listed": true
+    },
+    {
+      "id": 62,
+      "name": "Asteria",
+      "slug": "asteria",
+      "class": "Support",
+      "class_cn": "支援",
+      "description": "A member of the AR Team, she's currently more calm and composed compared to how she was before. After first parting ways with M4 and then the Commander, she's come to cherish the friends beside her. She's very results-oriented when she does things and doesn't care too much about the means she employs.",
+      "voice_actors": {
+        "korean": "양은한 (Yang Eun-han)",
+        "japanese": "加藤英美里 (Emiri Kato)",
+        "chinese": "刘菁霞 (Liu Jing Xia)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-62.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-62.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-62.mp3"
+      },
+      "video": "https://www.youtube.com/embed/B6MgkTxdHRQ?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/asteria.png",
+        "full": "images/full/asteria.png",
+        "full_mobile": "images/full/asteria-mobile.png",
+        "illustration": "images/illustrations/asteria.webp",
+        "nameplate": "images/nameplates/asteria.png",
+        "head": "images/heads/asteria.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/?role=62",
+      "roster_listed": true
+    },
+    {
+      "id": 63,
+      "name": "Charolic",
+      "slug": "charolic",
+      "class": "Vanguard",
+      "class_cn": "尖兵",
+      "description": "She has a bit of a temper and shows little interest in matters unrelated to herself, but her sense of responsibility is beyond reproach. Even if she is assigned a mission she absolutely detests, such as \"serving as Nemesis' exclusive translator\", she will still give it her all.",
+      "voice_actors": {
+        "korean": "송하림 (SONG HARIM)",
+        "japanese": "大原さやか (Sayaka Oohara)",
+        "chinese": "吱毛 (MAO)"
+      },
+      "voice_clips": {
+        "korean": "https://res.17996cdn.net/gf2/kr/images/home/mp3/kr-5.mp3",
+        "japanese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/jp-5.mp3",
+        "chinese": "https://res.17996cdn.net/gf2/kr/images/home/mp3/cn-5.mp3"
+      },
+      "video": "https://www.youtube.com/embed/HamgwRt6crI?rel=0&autoplay=1&showinfo=0&controls=1&modestbranding=0&enablejsapi=1&loop=1",
+      "images": {
+        "portrait": "images/portraits/charolic.png",
+        "full": "images/full/charolic.png",
+        "full_mobile": "images/full/charolic-mobile.png",
+        "illustration": "images/illustrations/charolic.webp",
+        "nameplate": "images/nameplates/charolic.png",
+        "head": "images/heads/charolic.png"
+      },
+      "source_url": "https://gf2.haoplay.com/en/roleinfo/",
+      "roster_listed": false,
+      "notes": "Detail-page character missing from allroles.html; roster portrait was taken from the next unused asset in the same CDN sequence (allroles-roles-1080.png).",
+      "id_inferred": true
+    }
+  ]
+}

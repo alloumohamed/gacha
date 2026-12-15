@@ -1,0 +1,506 @@
+[
+  {
+    "id": "1001",
+    "name": "KROLIK",
+    "role": 5,
+    "group": "Vanguard",
+    "stars": 4,
+    "portrait": "images/portraits/krolik.png"
+  },
+  {
+    "id": "1008",
+    "name": "NEMESIS",
+    "role": 4,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/nemesis.png"
+  },
+  {
+    "id": "1009",
+    "name": "COLPHNE",
+    "role": 6,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/colphne.png"
+  },
+  {
+    "id": "1013",
+    "name": "Lenna",
+    "role": 39,
+    "group": "Support",
+    "stars": 4,
+    "portrait": "images/portraits/lenna.png"
+  },
+  {
+    "id": "1015",
+    "name": "Vepley",
+    "role": 8,
+    "group": "Vanguard",
+    "stars": 3,
+    "portrait": "images/portraits/vepley.png"
+  },
+  {
+    "id": "1017",
+    "name": "GROZA",
+    "role": 3,
+    "group": "Bulwark",
+    "stars": 5,
+    "portrait": "images/portraits/groza.png"
+  },
+  {
+    "id": "1021",
+    "name": "PERITYA",
+    "role": 7,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/peritya.png"
+  },
+  {
+    "id": "1022",
+    "name": "SHARKRY",
+    "role": 12,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/sharkry.png"
+  },
+  {
+    "id": "1023",
+    "name": "Dushevnaya",
+    "role": 20,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/dushevnaya.png"
+  },
+  {
+    "id": "1024",
+    "name": "CHEETA",
+    "role": 13,
+    "group": "Support",
+    "stars": 4,
+    "portrait": "images/portraits/cheeta.png"
+  },
+  {
+    "id": "1025",
+    "name": "TOLOLO",
+    "role": 9,
+    "group": "Sentinel",
+    "stars": 5,
+    "portrait": "images/portraits/tololo.png"
+  },
+  {
+    "id": "1026",
+    "name": "NAGANT",
+    "role": 14,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/nagant.png"
+  },
+  {
+    "id": "1027",
+    "name": "Qiongjiu",
+    "role": 10,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/qiongjiu.png"
+  },
+  {
+    "id": "1028",
+    "name": "Centaureissi",
+    "role": 22,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/centaureissi.png"
+  },
+  {
+    "id": "1029",
+    "name": "SABRINA",
+    "role": 11,
+    "group": "Bulwark",
+    "stars": 4,
+    "portrait": "images/portraits/sabrina.png"
+  },
+  {
+    "id": "1032",
+    "name": "Daiyan",
+    "role": 19,
+    "group": "Vanguard",
+    "stars": 5,
+    "portrait": "images/portraits/daiyan.png"
+  },
+  {
+    "id": "1033",
+    "name": "Mosin-Nagant",
+    "role": 15,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/mosin-nagant.png"
+  },
+  {
+    "id": "1034",
+    "name": "Makiatto",
+    "role": 17,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/makiatto.png"
+  },
+  {
+    "id": "1035",
+    "name": "JIANGYU",
+    "role": 35,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/jiangyu.png"
+  },
+  {
+    "id": "1036",
+    "name": "Ksenia",
+    "role": 21,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/ksenia.png"
+  },
+  {
+    "id": "1037",
+    "name": "Ullrid",
+    "role": 1,
+    "group": "Vanguard",
+    "stars": 3,
+    "portrait": "images/portraits/ullrid.png"
+  },
+  {
+    "id": "1038",
+    "name": "Littara",
+    "role": 16,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/littara.png"
+  },
+  {
+    "id": "1039",
+    "name": "Suomi",
+    "role": 0,
+    "group": "Support",
+    "stars": 5,
+    "portrait": "images/portraits/suomi.png"
+  },
+  {
+    "id": "1040",
+    "name": "Papasha",
+    "role": 18,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/papasha.png"
+  },
+  {
+    "id": "1041",
+    "name": "Lotta",
+    "role": 2,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/lotta.png"
+  },
+  {
+    "id": "1042",
+    "name": "Andoris",
+    "role": 33,
+    "group": "Bulwark",
+    "stars": 3,
+    "portrait": "images/portraits/andoris.png"
+  },
+  {
+    "id": "1043",
+    "name": "Faye",
+    "role": 30,
+    "group": "Vanguard",
+    "stars": 4,
+    "portrait": "images/portraits/faye.png"
+  },
+  {
+    "id": "1044",
+    "name": "Vector",
+    "role": 25,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/vector.png"
+  },
+  {
+    "id": "1045",
+    "name": "Belka",
+    "role": 34,
+    "group": "Vanguard",
+    "stars": 3,
+    "portrait": "images/portraits/belka.png"
+  },
+  {
+    "id": "1047",
+    "name": "Springfield",
+    "role": 28,
+    "group": "Support",
+    "stars": 4,
+    "portrait": "images/portraits/springfield.png"
+  },
+  {
+    "id": "1048",
+    "name": "QIUHUA",
+    "role": 31,
+    "group": "Vanguard",
+    "stars": 4,
+    "portrait": "images/portraits/qiuhua.png"
+  },
+  {
+    "id": "1049",
+    "name": "HARPSY",
+    "role": 51,
+    "group": "Vanguard",
+    "stars": 5,
+    "portrait": "images/portraits/harpsy.png"
+  },
+  {
+    "id": "1050",
+    "name": "ZHAOHUI",
+    "role": 27,
+    "group": "Vanguard",
+    "stars": 3,
+    "portrait": "images/portraits/zhaohui.png"
+  },
+  {
+    "id": "1051",
+    "name": "Mechty",
+    "role": 24,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/mechty.png"
+  },
+  {
+    "id": "1052",
+    "name": "Klukai",
+    "role": 23,
+    "group": "Sentinel",
+    "stars": 5,
+    "portrait": "images/portraits/klukai.png"
+  },
+  {
+    "id": "1053",
+    "name": "Peri",
+    "role": 29,
+    "group": "Bulwark",
+    "stars": 3,
+    "portrait": "images/portraits/peri.png"
+  },
+  {
+    "id": "1054",
+    "name": "Yoohee",
+    "role": 26,
+    "group": "Support",
+    "stars": 4,
+    "portrait": "images/portraits/yoohee.png"
+  },
+  {
+    "id": "1055",
+    "name": "Nikketa",
+    "role": 32,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/nikketa.png"
+  },
+  {
+    "id": "1056",
+    "name": "Leva",
+    "role": 38,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/leva.png"
+  },
+  {
+    "id": "1057",
+    "name": "ROBELLA",
+    "role": 40,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/robella.png"
+  },
+  {
+    "id": "1058",
+    "name": "Lainie",
+    "role": 46,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/lainie.png"
+  },
+  {
+    "id": "1059",
+    "name": "Lind",
+    "role": 37,
+    "group": "Sentinel",
+    "stars": 5,
+    "portrait": "images/portraits/lind.png"
+  },
+  {
+    "id": "1060",
+    "name": "Phaetusa",
+    "role": 48,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/phaetusa.png"
+  },
+  {
+    "id": "1061",
+    "name": "Bathilde",
+    "role": 44,
+    "group": "Support",
+    "stars": 4,
+    "portrait": "images/portraits/bathilde.png"
+  },
+  {
+    "id": "1062",
+    "name": "Lewis",
+    "role": 41,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/lewis.png"
+  },
+  {
+    "id": "1063",
+    "name": "Welrod",
+    "role": 60,
+    "group": "Bulwark",
+    "stars": 4,
+    "portrait": "images/portraits/welrod.png"
+  },
+  {
+    "id": "1064",
+    "name": "Florence",
+    "role": 36,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/florence.png"
+  },
+  {
+    "id": "1065",
+    "name": "Alva",
+    "role": 43,
+    "group": "Support",
+    "stars": 5,
+    "portrait": "images/portraits/alva.png"
+  },
+  {
+    "id": "1066",
+    "name": "Voymastina",
+    "role": 45,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/voymastina.png"
+  },
+  {
+    "id": "1067",
+    "name": "HELEN",
+    "role": 47,
+    "group": "Bulwark",
+    "stars": 3,
+    "portrait": "images/portraits/helen.png"
+  },
+  {
+    "id": "1068",
+    "name": "Sakura",
+    "role": 42,
+    "group": "Vanguard",
+    "stars": 3,
+    "portrait": "images/portraits/sakura.png"
+  },
+  {
+    "id": "1069",
+    "name": "LORELEY",
+    "role": 50,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/loreley.png"
+  },
+  {
+    "id": "1070",
+    "name": "Cheyanne",
+    "role": 53,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/cheyanne.png"
+  },
+  {
+    "id": "1071",
+    "name": "BASTI",
+    "role": 49,
+    "group": "Support",
+    "stars": 3,
+    "portrait": "images/portraits/basti.png"
+  },
+  {
+    "id": "1072",
+    "name": "Liushih",
+    "role": 52,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/liushih.png"
+  },
+  {
+    "id": "1073",
+    "name": "Sextans",
+    "role": 54,
+    "group": "Support",
+    "stars": 4,
+    "portrait": "images/portraits/sextans.png"
+  },
+  {
+    "id": "1074",
+    "name": "OTs-14",
+    "role": 55,
+    "group": "Sentinel",
+    "stars": 5,
+    "portrait": "images/portraits/ots-14.png"
+  },
+  {
+    "id": "1075",
+    "name": "NEMESIS: GNOSIS",
+    "role": 56,
+    "group": "Sentinel",
+    "stars": 4,
+    "portrait": "images/portraits/nemesis-gnosis.png"
+  },
+  {
+    "id": "1076",
+    "name": "Soppo",
+    "role": 57,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/soppo.png"
+  },
+  {
+    "id": "1077",
+    "name": "Mityl",
+    "role": 58,
+    "group": "Sentinel",
+    "stars": 3,
+    "portrait": "images/portraits/mityl.png"
+  },
+  {
+    "id": "1078",
+    "name": "Faelynn",
+    "role": 59,
+    "group": "Sentinel",
+    "stars": 5,
+    "portrait": "images/portraits/faelynn.png"
+  },
+  {
+    "id": "1079",
+    "name": "Koleda",
+    "role": 61,
+    "group": "Vanguard",
+    "stars": 4,
+    "portrait": "images/portraits/koleda.png"
+  },
+  {
+    "id": "1080",
+    "name": "Asteria",
+    "role": 62,
+    "group": "Support",
+    "stars": 5,
+    "portrait": "images/portraits/asteria.png"
+  }
+]
