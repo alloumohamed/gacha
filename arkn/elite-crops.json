@@ -1,0 +1,2709 @@
+{
+  "source": {
+    "repository": "yuanyan3060/ArknightsGameResource",
+    "revision": "37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4"
+  },
+  "coordinates": "Rectangles are [left, top, width, height] in the source artwork pixels. The original scenery stays behind the operator. Transparent edges use a plain neutral backing.",
+  "cards": {
+    "GA5GE2": {
+      "baseId": "GA5G",
+      "name": "Haruka",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4202_haruka_2b.png",
+      "sourceSha256": "6b055756eb599e02e9f8530e3cb91d94021b9e6ab252f178c02b04a0d44cb13f",
+      "cardCrop": [
+        537.0259322731358,
+        256.38710883047685,
+        613.9290620083219,
+        753.7684594657729
+      ],
+      "portraitCrop": [
+        706.3856735168109,
+        338.84295673917694,
+        275.2095795209719,
+        344.01197440121484
+      ]
+    },
+    "HV2XE2": {
+      "baseId": "HV2X",
+      "name": "Tragodia",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_1042_phatm2_2b.png",
+      "sourceSha256": "6a6fff1463abd7836d6ebc34b01f4e50b7bde061e5f9bb1748399521bdf48078",
+      "cardCrop": [
+        1267.0297823169376,
+        640.3803772612744,
+        562.871585558822,
+        691.0812244916648
+      ],
+      "portraitCrop": [
+        1422.3047024710954,
+        715.9787757132733,
+        252.3217452505064,
+        315.402181563133
+      ]
+    },
+    "1VWAE2": {
+      "baseId": "1VWA",
+      "name": "Lemuen",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4193_lemuen_2b.png",
+      "sourceSha256": "e907d1a7bdc640a9a81f340d8e1f16efd3bc8ee35dd7f6edc6d160e0e05abb1b",
+      "cardCrop": [
+        722.3573326725377,
+        693.2958147535114,
+        657.0461426095834,
+        806.7066528706551
+      ],
+      "portraitCrop": [
+        903.6114409786297,
+        781.5426500259545,
+        294.5379259973995,
+        368.1724074967494
+      ]
+    },
+    "BEZ1E2": {
+      "baseId": "BEZ1",
+      "name": "Sankta Miksaparato",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4194_rmixer_2b.png",
+      "sourceSha256": "c4cec96dcf85c4428b604c190cb8db46f84b1211d6b3537a0b340b42c0a22568",
+      "cardCrop": [
+        1019.5582139231515,
+        673.8915063861971,
+        421.5192569436727,
+        517.5319765808426
+      ],
+      "portraitCrop": [
+        1135.8393882524404,
+        730.5050956296146,
+        188.95690828509467,
+        236.19613535636833
+      ]
+    },
+    "F5JRE2": {
+      "baseId": "F5JR",
+      "name": "Mon3tr",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4179_monstr_2b.png",
+      "sourceSha256": "be4b80b18a5c778fa510b7f1bbd364b17531393b8124d8b79f118dd1f8a8d002",
+      "cardCrop": [
+        1049.3764901062652,
+        678.4598193726451,
+        451.62424401585025,
+        554.4942107083496
+      ],
+      "portraitCrop": [
+        1173.9624884554653,
+        739.1167621383678,
+        202.45224731745014,
+        253.0653091468127
+      ]
+    },
+    "9AOZE2": {
+      "baseId": "9AOZ",
+      "name": "Entelechia",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4010_etlchi_2b.png",
+      "sourceSha256": "9e416acc01e3fa5861801f770ed1ef718a874a6f1ab863bc292475391eb998f0",
+      "cardCrop": [
+        611.6476330690801,
+        611.87825274212,
+        629.9900543825181,
+        773.4877889918696
+      ],
+      "portraitCrop": [
+        785.4379928987403,
+        696.491227306687,
+        282.4093347231978,
+        353.01166840399725
+      ]
+    },
+    "Z9EKE2": {
+      "baseId": "Z9EK",
+      "name": "Yu",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2026_yu_2b.png",
+      "sourceSha256": "897cd4e9a8be0f6c2890439864a63f8c777df33ed541ec24dbaf4b5ea9366d12",
+      "cardCrop": [
+        1038.0303167699954,
+        716.0374245742104,
+        611.1969277547507,
+        750.4140057433328
+      ],
+      "portraitCrop": [
+        1206.6363658057887,
+        798.1263238231717,
+        273.98482968316415,
+        342.4810371039552
+      ]
+    },
+    "V2ROE2": {
+      "baseId": "V2RO",
+      "name": "Crownslayer",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_1502_crosly_2b.png",
+      "sourceSha256": "138ca35f953cdbfedc1ec58cae0621b79d0d348632a1d45cc3864649e33483aa",
+      "cardCrop": [
+        941.363100846237,
+        645.2954086804427,
+        625.138955311487,
+        767.5317173546591
+      ],
+      "portraitCrop": [
+        1113.8152264494058,
+        729.25683974928,
+        280.23470410514943,
+        350.2933801314368
+      ]
+    },
+    "8TVPE2": {
+      "baseId": "8TVP",
+      "name": "Vulpisfoglia",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4026_vulpis_2b.png",
+      "sourceSha256": "7f09ae6938f6883e9d0ffce57873ac0ac45dd67a9e2a20f85093d56c5b9eedb8",
+      "cardCrop": [
+        1092.8029512613225,
+        836.5966709553434,
+        586.287043518069,
+        719.830203430518
+      ],
+      "portraitCrop": [
+        1254.5373080938932,
+        915.3399627829455,
+        262.8183298529275,
+        328.52291231615936
+      ]
+    },
+    "YOA7E2": {
+      "baseId": "YOA7",
+      "name": "Vina Victoria",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_1019_siege2_2b.png",
+      "sourceSha256": "ca95b1388af23c46a7daee45c939dda7a58222105ce1eb505cda63c213e37621",
+      "cardCrop": [
+        589.5449052244265,
+        395.84948254402843,
+        579.1564816831153,
+        711.0754580664916
+      ],
+      "portraitCrop": [
+        749.3122105163204,
+        473.63507981284357,
+        259.6218710993276,
+        324.5273388741595
+      ]
+    },
+    "4EWJE2": {
+      "baseId": "4EWJ",
+      "name": "Marcille",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4141_marcil_2b.png",
+      "sourceSha256": "48157119ae50186dfd7967267feea1b4b6256d5de91443ac7c550a077eb4011b",
+      "cardCrop": [
+        755.1599775528387,
+        772.8201602729087,
+        525.7090158913347,
+        645.4538472888054
+      ],
+      "portraitCrop": [
+        900.1831543504483,
+        843.4273123708504,
+        235.66266229611557,
+        294.57832787014445
+      ]
+    },
+    "Z6UCE2": {
+      "baseId": "Z6UC",
+      "name": "Nymph",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4146_nymph_2b.png",
+      "sourceSha256": "5acd99180d61a466ce192ad8cb779ae23e758c0b68e7c599df585860ebbd2456",
+      "cardCrop": [
+        922.5012171376179,
+        560.5445674617725,
+        633.8656924220086,
+        778.2462112514661
+      ],
+      "portraitCrop": [
+        1097.3607184954133,
+        645.6780728832564,
+        284.1466897064177,
+        355.1833621330221
+      ]
+    },
+    "NT9QE2": {
+      "baseId": "NT9Q",
+      "name": "Ulpianus",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4145_ulpia_2b.png",
+      "sourceSha256": "b2d434b34fdb36ce0cc044d626d5251e8d0af5d45285054429e1ad3939512351",
+      "cardCrop": [
+        1327.7897138546593,
+        943.9580588455286,
+        591.8985050752503,
+        726.7198312312795
+      ],
+      "portraitCrop": [
+        1491.0720600823147,
+        1023.4550172599361,
+        265.33381261993986,
+        331.66726577492483
+      ]
+    },
+    "Z9OSE2": {
+      "baseId": "Z9OS",
+      "name": "Logos",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4133_logos_2b.png",
+      "sourceSha256": "60e86addbd1676e0823964acd45860e1860c48b65b113134393f44b4e22fe4df",
+      "cardCrop": [
+        1317.5565927726889,
+        637.2095924672913,
+        546.3291406660285,
+        670.7707782621794
+      ],
+      "portraitCrop": [
+        1468.2680798529725,
+        710.5862011319552,
+        244.90616650546104,
+        306.1327081318263
+      ]
+    },
+    "0KYTE2": {
+      "baseId": "0KYT",
+      "name": "Wiš'adel",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_1035_wisdel_2b.png",
+      "sourceSha256": "7cf6879c8e13108bf2e02e4c1621f0239d7ed8fa48c1a3623e79efe3e065a7e9",
+      "cardCrop": [
+        833.6154752804397,
+        633.5279765014199,
+        571.5767370021542,
+        701.7692159859782
+      ],
+      "portraitCrop": [
+        991.2918165224132,
+        710.2955501690137,
+        256.2240545182071,
+        320.28006814775887
+      ]
+    },
+    "F0IDE2": {
+      "baseId": "F0ID",
+      "name": "Civilight Eterna",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4134_cetsyr_2b.png",
+      "sourceSha256": "da4fa532971580059f26afd89d32d58c34193c471378f94ba09cc9a01b8c0516",
+      "cardCrop": [
+        799.9252834267724,
+        616.8625162120939,
+        499.21887164458957,
+        612.9298368525239
+      ],
+      "portraitCrop": [
+        937.6408342252798,
+        683.9118186491255,
+        223.78777004757467,
+        279.73471255946833
+      ]
+    },
+    "CT9XE2": {
+      "baseId": "CT9X",
+      "name": "Ascalon",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4132_ascln_2b.png",
+      "sourceSha256": "20b2c1362d583cd22110e518614b0733ef172645d473e3d0098a42f26778d827",
+      "cardCrop": [
+        1071.289995783154,
+        420.6102314424464,
+        559.3760820068884,
+        686.7895229084575
+      ],
+      "portraitCrop": [
+        1225.600639095399,
+        495.73915430340605,
+        250.75479538239827,
+        313.44349422799786
+      ]
+    },
+    "YXL3E2": {
+      "baseId": "YXL3",
+      "name": "Ela",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4123_ela_2b.png",
+      "sourceSha256": "7159d6dac13b2eba34759400eae7ece114f115e95218ec1e0bb47345ddf52b87",
+      "cardCrop": [
+        1049.16321282864,
+        490.7740190166878,
+        594.020850312572,
+        729.3255995504356
+      ],
+      "portraitCrop": [
+        1213.031033604522,
+        570.5560262859677,
+        266.28520876080813,
+        332.85651095101014
+      ]
+    },
+    "8TZVE2": {
+      "baseId": "8TZV",
+      "name": "Shu",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2025_shu_2b.png",
+      "sourceSha256": "3fb39f2d94add117d6b47a459fdfe32b04e0199138ec7755ab9cc1c9e66a2793",
+      "cardCrop": [
+        733.0482860487552,
+        596.6820216372421,
+        650.5210215353785,
+        798.6952542184371
+      ],
+      "portraitCrop": [
+        912.5023609550666,
+        684.0524781483989,
+        291.6128717227559,
+        364.5160896534449
+      ]
+    },
+    "KK0ZE2": {
+      "baseId": "KK0Z",
+      "name": "Ray",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4117_ray_2b.png",
+      "sourceSha256": "a101b19773ed899a499b1fc42f4422e75baa4852f9167bf5f096ca36393338db",
+      "cardCrop": [
+        1037.0644931723891,
+        514.9308824046653,
+        653.5814155790226,
+        802.4527380164667
+      ],
+      "portraitCrop": [
+        1217.3628147114298,
+        602.7123756323084,
+        292.9847725009412,
+        366.2309656261765
+      ]
+    },
+    "UC3UE2": {
+      "baseId": "UC3U",
+      "name": "Degenbrecher",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4116_blkkgt_2b.png",
+      "sourceSha256": "669593742b45e082c2bf7ef36ec96ca74d5f29ca50f4e7dc23b6fd7153310062",
+      "cardCrop": [
+        959.7910060013675,
+        681.2495833056546,
+        515.8077185221412,
+        633.29725440774
+      ],
+      "portraitCrop": [
+        1102.0827904212686,
+        750.5269077077021,
+        231.22414968233917,
+        289.03018710292395
+      ]
+    },
+    "DNC3E2": {
+      "baseId": "DNC3",
+      "name": "Viviana",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4098_vvana_2b.png",
+      "sourceSha256": "6128173745269201b80fc3b55dfdbf1b99c64f42db03334ddea0ad503fe34a8f",
+      "cardCrop": [
+        1003.0829243865056,
+        673.8352292058954,
+        527.2690402250462,
+        647.3692104985289
+      ],
+      "portraitCrop": [
+        1148.5364527244494,
+        744.651905721485,
+        236.36198354915862,
+        295.4524794364483
+      ]
+    },
+    "E3ZLE2": {
+      "baseId": "E3ZL",
+      "name": "Virtuosa",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_245_cello_2b.png",
+      "sourceSha256": "0e10f9543db09a9a1ac298bfb9d41cd09f1bfa8f8cc0314ea92f942e54d2642a",
+      "cardCrop": [
+        827.4101703366509,
+        698.1964724051307,
+        616.9057958144341,
+        757.4232270832775
+      ],
+      "portraitCrop": [
+        997.5910795268396,
+        781.0521207552346,
+        276.54397743405667,
+        345.6799717925708
+      ]
+    },
+    "UUQ7E2": {
+      "baseId": "UUQ7",
+      "name": "Typhon",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2012_typhon_2b.png",
+      "sourceSha256": "7adf7fd3fc163d8594450bdf7bac6b99f69d7929e6b0bc6b53e28ab11e9150bf",
+      "cardCrop": [
+        344.17219211412885,
+        167.6188835776714,
+        385.3269924937119,
+        473.09591856172403
+      ],
+      "portraitCrop": [
+        450.46929349170455,
+        219.37154663656344,
+        172.7327897385605,
+        215.91598717320065
+      ]
+    },
+    "J5XHE2": {
+      "baseId": "J5XH",
+      "name": "Muelsyse",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_249_mlyss_2b.png",
+      "sourceSha256": "799b08d6ef321284fb63081c7d786c31436ea06f81b6f13e2bb359bd21acaa9e",
+      "cardCrop": [
+        1339.4638347075897,
+        576.6302255375977,
+        625.5946098399895,
+        768.0911598590982
+      ],
+      "portraitCrop": [
+        1512.0416581117247,
+        660.6528548503788,
+        280.4389630317195,
+        350.5487037896494
+      ]
+    },
+    "T5DZE2": {
+      "baseId": "T5DZ",
+      "name": "Ho'olheyak",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4027_heyak_2b.png",
+      "sourceSha256": "5311283803b42c8e36483916ed0e71378c880580c50eab8e56a38be532d73be7",
+      "cardCrop": [
+        484.92823797601153,
+        374.5669459472965,
+        643.1795893363857,
+        789.6816069074514
+      ],
+      "portraitCrop": [
+        662.3570902067386,
+        460.95138623232464,
+        288.3218848749315,
+        360.4023560936644
+      ]
+    },
+    "WGY4E2": {
+      "baseId": "WGY4",
+      "name": "Ines",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4087_ines_2b.png",
+      "sourceSha256": "3c1cd2ee52ac95a7a016585c796832e5deee0072d080733651085b816c5f39a0",
+      "cardCrop": [
+        720.2892251939729,
+        703.5000647226861,
+        600.1039441447136,
+        736.7942869776762
+      ],
+      "portraitCrop": [
+        885.8351408201008,
+        784.0990827687431,
+        269.0121128924579,
+        336.26514111557236
+      ]
+    },
+    "CY2QE2": {
+      "baseId": "CY2Q",
+      "name": "Qiubai",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4082_qiubai_2b.png",
+      "sourceSha256": "3e7b1743c6ab7e4e00e1759c2f643f7f5de9465e95c559f098caa1a34ed540e9",
+      "cardCrop": [
+        1153.2391376379906,
+        560.9605088422646,
+        559.1989482629772,
+        686.5720420339887
+      ],
+      "portraitCrop": [
+        1307.5009164691567,
+        636.0656411483357,
+        250.67539060064493,
+        313.34423825080614
+      ]
+    },
+    "FG8NE2": {
+      "baseId": "FG8N",
+      "name": "Chongyue",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2024_chyue_2b.png",
+      "sourceSha256": "74393ae0a64d97c684191862f3769b91f83b2f96f24e6af618266579733c045f",
+      "cardCrop": [
+        701.039477054733,
+        670.3992774443717,
+        542.2462674118674,
+        665.7579172112372
+      ],
+      "portraitCrop": [
+        850.6246542717998,
+        743.2275218159782,
+        243.07591297773368,
+        303.8448912221671
+      ]
+    },
+    "J6GRE2": {
+      "baseId": "J6GR",
+      "name": "Lin",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4080_lin_2b.png",
+      "sourceSha256": "edba162aec1c0e0ceaee8ebadbd8e72f26270b858b3ea1cbfcdcbae633018c24",
+      "cardCrop": [
+        442.5761797682628,
+        304.0191430377322,
+        290.07271439161906,
+        356.14483266971007
+      ],
+      "portraitCrop": [
+        522.5962389107784,
+        342.9783536378893,
+        130.03259610658787,
+        162.54074513323485
+      ]
+    },
+    "GRR9E2": {
+      "baseId": "GRR9",
+      "name": "Penance",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4065_judge_2b.png",
+      "sourceSha256": "05484ba1ece64de457b58d8345f184879ed71e37fa5833ee95b369e159d7b27e",
+      "cardCrop": [
+        908.1335654452364,
+        671.0016501561756,
+        542.0067475882255,
+        665.4638400944324
+      ],
+      "portraitCrop": [
+        1057.6526682281951,
+        743.797724996526,
+        242.968542022308,
+        303.71067752788497
+      ]
+    },
+    "TT9EE2": {
+      "baseId": "TT9E",
+      "name": "Młynar",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4064_mlynar_2b.png",
+      "sourceSha256": "215c0a72d6b96ba0c17ab4a37ecb8f5a86540472b6a29715a7b78ffc3a0d0d96",
+      "cardCrop": [
+        352.9761797682627,
+        265.61914303773216,
+        290.07271439161906,
+        356.14483266971007
+      ],
+      "portraitCrop": [
+        432.9962389107783,
+        304.5783536378893,
+        130.03259610658787,
+        162.54074513323485
+      ]
+    },
+    "Z7QYE2": {
+      "baseId": "Z7QY",
+      "name": "Pozëmka",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4055_bgsnow_2b.png",
+      "sourceSha256": "03dfd70aa5ac5997ce1a72597b1aa22d44c670f1c39378f2696328812e330001",
+      "cardCrop": [
+        970.416738159671,
+        595.5432371677912,
+        636.1841019336351,
+        781.0927029296298
+      ],
+      "portraitCrop": [
+        1145.915800762053,
+        680.9881245288357,
+        285.1859767288709,
+        356.4824709110886
+      ]
+    },
+    "U6TFE2": {
+      "baseId": "U6TF",
+      "name": "Irene",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4009_irene_2b.png",
+      "sourceSha256": "d0f05dacf4498a6456ddadafbdb0db859927eb046678462f7e311042e76427cc",
+      "cardCrop": [
+        368.7256654609233,
+        245.47957741423826,
+        243.8435080020172,
+        299.3856403802544
+      ],
+      "portraitCrop": [
+        435.99284008216944,
+        278.2298159248004,
+        109.30915875952496,
+        136.6364484494062
+      ]
+    },
+    "QK2SE2": {
+      "baseId": "QK2S",
+      "name": "Horn",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4039_horn_2b.png",
+      "sourceSha256": "c99a79442276df787c70218c2dcfed0baa9ed1aa1709f03f2b4acc84df1a33fb",
+      "cardCrop": [
+        379.31725987003983,
+        282.68010023893225,
+        278.04204881777315,
+        341.3738488262659
+      ],
+      "portraitCrop": [
+        456.01851471632204,
+        320.0234910446128,
+        124.63953912520866,
+        155.7994239065108
+      ]
+    },
+    "4IGNE2": {
+      "baseId": "4IGN",
+      "name": "Fiammetta",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_300_phenxi_2b.png",
+      "sourceSha256": "d8ed026e7cd3094e0e575d83e3a4a40899a105bcca70247d8cf176f38d856366",
+      "cardCrop": [
+        1035.1976956281533,
+        370.4420844037801,
+        468.33795545090027,
+        575.0149341924943
+      ],
+      "portraitCrop": [
+        1164.3943729939188,
+        433.3438194970889,
+        209.9446007193691,
+        262.4307508992114
+      ]
+    },
+    "D4LCE2": {
+      "baseId": "D4LC",
+      "name": "Goldenglow",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_377_gdglow_2b.png",
+      "sourceSha256": "295c46dc4f09a10ef79f93f48a55ce8e84f51df71a90efe776362ca950fbd8cd",
+      "cardCrop": [
+        322.14420372591655,
+        339.65757587320957,
+        393.9597991524652,
+        483.69508673719344
+      ],
+      "portraitCrop": [
+        430.82276900935517,
+        392.56969763332484,
+        176.60266858558788,
+        220.75333573198486
+      ]
+    },
+    "NF7CE2": {
+      "baseId": "NF7C",
+      "name": "Ling",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2023_ling_2b.png",
+      "sourceSha256": "8dd88cf570ac92ad1b643d0a66e7d8910ca2cf41aabbc338e3a6a1fc7549cc5e",
+      "cardCrop": [
+        830.7769909815486,
+        672.3854022461672,
+        437.1593827931674,
+        536.7345755404999
+      ],
+      "portraitCrop": [
+        951.3726827865603,
+        731.0995922236503,
+        195.96799918314403,
+        244.95999897893003
+      ]
+    },
+    "N6AFE2": {
+      "baseId": "N6AF",
+      "name": "Mizuki",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_437_mizuki_2b.png",
+      "sourceSha256": "bc42c22386bdbca37f98d82c07d2a3d3198b10a76a73fd74c85f78d3e88050d3",
+      "cardCrop": [
+        747.4248858789514,
+        850.8961181084892,
+        561.9135062642538,
+        689.9049160244449
+      ],
+      "portraitCrop": [
+        902.4355082966765,
+        926.3658384354634,
+        251.8922614288034,
+        314.8653267860043
+      ]
+    },
+    "RN2KE2": {
+      "baseId": "RN2K",
+      "name": "Gladiia",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_474_glady_2b.png",
+      "sourceSha256": "079360f38983b031a32fda6ef7ceab6f525a5220e59c5d7dd88be5700d8caa37",
+      "cardCrop": [
+        687.3868764039062,
+        388.50072211039424,
+        357.2551930828124,
+        438.62998706278637
+      ],
+      "portraitCrop": [
+        785.9400331164061,
+        436.4831058878711,
+        160.14887965781247,
+        200.1860995722656
+      ]
+    },
+    "RJ3TE2": {
+      "baseId": "RJ3T",
+      "name": "Kal'tsit",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_003_kalts_2b.png",
+      "sourceSha256": "44c0fe354eb4a1555554018a7efaa6e07dbc2006f830363a91429d1da9aa3b75",
+      "cardCrop": [
+        1003.1364602065912,
+        1321.4050838985393,
+        599.4446214746162,
+        735.9847852549455
+      ],
+      "portraitCrop": [
+        1168.50049371683,
+        1401.915549352493,
+        268.7165544541383,
+        335.8956930676729
+      ]
+    },
+    "F2KTE2": {
+      "baseId": "F2KT",
+      "name": "Ash",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_456_ash_2b.png",
+      "sourceSha256": "4dd5e5245fe1513a2af239cae0ca7a9371bc9c39b12b2640c6dbb409c9a5433b",
+      "cardCrop": [
+        395.18428158771957,
+        295.46705957293625,
+        218.04129454259103,
+        267.7062560772923
+      ],
+      "portraitCrop": [
+        455.33360422015846,
+        324.7518433259755,
+        97.74264927771323,
+        122.17831159714153
+      ]
+    },
+    "6HWLE2": {
+      "baseId": "6HWL",
+      "name": "Saga",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_362_saga_2b.png",
+      "sourceSha256": "2d063a00dc41119c68f8dcae8633ce90653e91f83a223ce7ea27e420f671116f",
+      "cardCrop": [
+        354.3236244954213,
+        479.7662463743989,
+        256.6541989087137,
+        315.1143219934762
+      ],
+      "portraitCrop": [
+        425.1247828150665,
+        514.2370686565656,
+        115.05188226942337,
+        143.8148528367792
+      ]
+    },
+    "2CGVE2": {
+      "baseId": "2CGV",
+      "name": "Dusk",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2015_dusk_2b.png",
+      "sourceSha256": "0aae5ea3fb49e1d1d43a25f264f5c665a66a3a0768de3955b2280eb82251a3ae",
+      "cardCrop": [
+        373.6815135324706,
+        266.27020581259507,
+        246.40380079561604,
+        302.52911097683966
+      ],
+      "portraitCrop": [
+        441.6549758209164,
+        299.36431322634957,
+        110.45687621872445,
+        138.07109527340555
+      ]
+    },
+    "5XCME2": {
+      "baseId": "5XCM",
+      "name": "Mountain",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_264_f12yin_2b.png",
+      "sourceSha256": "c01cfbcbcb355b9a990d6b8ee567e27cdaea2bb655a06f0a52df5b4159c6bc28",
+      "cardCrop": [
+        87.16208432522939,
+        174.4109353206293,
+        448.7762689019313,
+        550.9975301518157
+      ],
+      "portraitCrop": [
+        210.96243436714147,
+        234.68537102263218,
+        201.17556881810714,
+        251.46946102263394
+      ]
+    },
+    "MT0PE2": {
+      "baseId": "MT0P",
+      "name": "Mudrock",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_311_mudrok_2b.png",
+      "sourceSha256": "3b63aaacb034b6c67c0c45f91805ef583941fbc2cdbe6d151ca1157839bb91f3",
+      "cardCrop": [
+        403.4688510263853,
+        337.551636772799,
+        272.6950863405082,
+        334.80896711806844
+      ],
+      "portraitCrop": [
+        478.69508174100827,
+        374.1768854476011,
+        122.24262491126233,
+        152.8032811390779
+      ]
+    },
+    "C3YTE2": {
+      "baseId": "C3YT",
+      "name": "Surtr",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_350_surtr_2b.png",
+      "sourceSha256": "c1b246a0bdfd676b4ad451f9ba1db9771a5a97ea397de063cd4321b3f9fc32ac",
+      "cardCrop": [
+        438.7752269589932,
+        267.79590875924146,
+        301.67562296728386,
+        370.3906259764985
+      ],
+      "portraitCrop": [
+        521.9960884672095,
+        308.31348778340487,
+        135.2338999508514,
+        169.04237493856425
+      ]
+    },
+    "BM2TE2": {
+      "baseId": "BM2T",
+      "name": "Thorns",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_293_thorns_2b.png",
+      "sourceSha256": "2ee0cb1880af45b0266775ba5f74c7db992726df78e02da220700e4204c1632b",
+      "cardCrop": [
+        522.5928585752245,
+        -124.41294136460888,
+        792.0652211914202,
+        972.4800771294658
+      ],
+      "portraitCrop": [
+        741.0936092487196,
+        -18.03190574677504,
+        355.0637198444297,
+        443.82964980553714
+      ]
+    },
+    "ZIF1E2": {
+      "baseId": "ZIF1",
+      "name": "W",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_113_cqbw_2b.png",
+      "sourceSha256": "1a1aebf38853e4bdcda70c0ceffe5ea7755aa50dc458722813a572160dca16ba",
+      "cardCrop": [
+        311.26714380312006,
+        265.83560992884696,
+        251.33187681152836,
+        308.57969319637647
+      ],
+      "portraitCrop": [
+        380.6000753373348,
+        299.59159949087655,
+        112.66601374309893,
+        140.83251717887367
+      ]
+    },
+    "GK1KE2": {
+      "baseId": "GK1K",
+      "name": "Bagpipe",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_222_bpipe_2b.png",
+      "sourceSha256": "6a93dca5ae13bc18b3da382e72bc3776736898dd1ee0a3b98e52868a17b25371",
+      "cardCrop": [
+        338.65456564600606,
+        188.7793326020365,
+        363.0965890806131,
+        445.8019232600861
+      ],
+      "portraitCrop": [
+        438.8191419441062,
+        237.54626509983865,
+        162.76743648441277,
+        203.45929560551596
+      ]
+    },
+    "YY5SE2": {
+      "baseId": "YY5S",
+      "name": "Nian",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_2014_nian_2b.png",
+      "sourceSha256": "e0ffb84f14739134c6e1b6c99f613e8df979a04a4e8704f5dc6f2ed679440a82",
+      "cardCrop": [
+        823.5227700683172,
+        392.650879260672,
+        412.1788466335579,
+        506.0640283667572
+      ],
+      "portraitCrop": [
+        937.2272794844711,
+        448.0099726680132,
+        184.7698278012501,
+        230.96228475156263
+      ]
+    },
+    "SO4KE2": {
+      "baseId": "SO4K",
+      "name": "Blaze",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_017_huang_2b.png",
+      "sourceSha256": "f56318a2b76135d37352123f41be42bffdd34a39ed2ea7a22da6f2b453de92b9",
+      "cardCrop": [
+        689.4846766709809,
+        743.6298120226429,
+        595.6915133201641,
+        731.3768024653125
+      ],
+      "portraitCrop": [
+        853.8133700006813,
+        823.6362034160594,
+        267.0341266607632,
+        333.792658325954
+      ]
+    },
+    "0YBOE2": {
+      "baseId": "0YBO",
+      "name": "Ch'en",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_010_chen_2b.png",
+      "sourceSha256": "50fc021d85bce4874d33ad97e33e76077c14a284aedb807db2caacbeb765f809",
+      "cardCrop": [
+        537.0825154669709,
+        602.5149276520037,
+        589.5720212802569,
+        723.8634261274265
+      ],
+      "portraitCrop": [
+        699.7230730615245,
+        681.6994196825353,
+        264.2909060911496,
+        330.36363261393706
+      ]
+    },
+    "E1DJE2": {
+      "baseId": "E1DJ",
+      "name": "Skadi",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_263_skadi_2b.png",
+      "sourceSha256": "139b088adb649939215b8ad180aab77590c8137a21775b91f9e95eca27aa861a",
+      "cardCrop": [
+        244.4302077539956,
+        225.81260926168093,
+        523.7393658035924,
+        643.0355546810772
+      ],
+      "portraitCrop": [
+        388.9100328032624,
+        296.1552207504243,
+        234.7797157050587,
+        293.4746446313234
+      ]
+    },
+    "5NDRE2": {
+      "baseId": "5NDR",
+      "name": "Exusiai",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_103_angel_2b.png",
+      "sourceSha256": "a5fdb95cad404eafe8e7e0b35578c7778df558dba60667702219046945e368bd",
+      "cardCrop": [
+        168.9765856304474,
+        -6.498775114549602,
+        740.2392386017923,
+        908.8492873944227
+      ],
+      "portraitCrop": [
+        373.18051352059695,
+        92.92159419413437,
+        331.83138282149315,
+        414.78922852686645
+      ]
+    },
+    "3VBHE2": {
+      "baseId": "3VBH",
+      "name": "Eyjafjalla",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_180_amgoat_2b.png",
+      "sourceSha256": "438621904c5702dd81278b3bad2780c30c50b844ee012a771341c08ff48ee000",
+      "cardCrop": [
+        352.4321251029742,
+        75.0737663566685,
+        418.72298652776306,
+        514.0987779035313
+      ],
+      "portraitCrop": [
+        467.9419144899433,
+        131.3117929131339,
+        187.70340775382482,
+        234.62925969228104
+      ]
+    },
+    "XC3LE2": {
+      "baseId": "XC3L",
+      "name": "Saria",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_202_demkni_2b.png",
+      "sourceSha256": "f12022b12c06401bcaa3fb07cd6b366ce1edb69250f045e37946321fc95b3a02",
+      "cardCrop": [
+        347.87570336362796,
+        367.5075258984869,
+        295.8741686794515,
+        363.26772932310433
+      ],
+      "portraitCrop": [
+        429.4961636889939,
+        407.24592071064717,
+        132.63324802871963,
+        165.79156003589955
+      ]
+    },
+    "ML8EE2": {
+      "baseId": "ML8E",
+      "name": "SilverAsh",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_172_svrash_2b.png",
+      "sourceSha256": "cc6a199285cc9c48ad3c66ad1f9f2242f6e2b38224ca6a382918d86f1d45b7ce",
+      "cardCrop": [
+        407.76117194759377,
+        139.19987479202067,
+        308.4343172126086,
+        378.68880057770275
+      ],
+      "portraitCrop": [
+        492.84650083383065,
+        180.62520342316773,
+        138.2636594401349,
+        172.82957430016862
+      ]
+    },
+    "PKR8E2": {
+      "baseId": "PKR8",
+      "name": "Hoshiguma",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_136_hsguma_2b.png",
+      "sourceSha256": "67928d2fb004911ce02a3ffeb2c3bd206c9706988f6b9aa15b38e7acdfb264b2",
+      "cardCrop": [
+        319.2579385252905,
+        267.1438942115125,
+        392.5837767680151,
+        482.0056370318408
+      ],
+      "portraitCrop": [
+        427.5569114268119,
+        319.87120456673995,
+        175.9858309649723,
+        219.9822887062154
+      ]
+    },
+    "3RKYE2": {
+      "baseId": "3RKY",
+      "name": "Shining",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_147_shining_2b.png",
+      "sourceSha256": "7abeb300e1d0585e75a560ab05fada8f0fd0f6870793fd73026e6412845a380d",
+      "cardCrop": [
+        373.52362449542136,
+        342.166246374399,
+        256.6541989087137,
+        315.1143219934762
+      ],
+      "portraitCrop": [
+        444.32478281506656,
+        376.6370686565657,
+        115.05188226942337,
+        143.8148528367792
+      ]
+    },
+    "N6BWE2": {
+      "baseId": "N6BW",
+      "name": "Matsukiri",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4199_makiri_2b.png",
+      "sourceSha256": "332f0f2b3dde7b8b45b694d873a1888332441f94dba0ccb3dbf15e2c0b357df3",
+      "cardCrop": [
+        1277.8569282724504,
+        698.4710258961929,
+        535.0101931607893,
+        656.8736260474136
+      ],
+      "portraitCrop": [
+        1425.4459470754268,
+        770.3274045021504,
+        239.83215555483662,
+        299.7901944435458
+      ]
+    },
+    "L9KAE2": {
+      "baseId": "L9KA",
+      "name": "Kichisei",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4203_kichi_2b.png",
+      "sourceSha256": "16c22c63f2d4358be238020caeb1a15ddc2320fc155101a537a807e8e274c8bd",
+      "cardCrop": [
+        594.6464949921395,
+        473.558458591919,
+        607.8755021292579,
+        746.3360331698111
+      ],
+      "portraitCrop": [
+        762.3362886829693,
+        555.2012623826855,
+        272.4959147475984,
+        340.619893434498
+      ]
+    },
+    "EUQ4E2": {
+      "baseId": "EUQ4",
+      "name": "Tippi",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4191_tippi_2b.png",
+      "sourceSha256": "ba94b6ae2317414b82fded428b59d5f26ae897a77dc8377c2fff9325e79164a2",
+      "cardCrop": [
+        581.6477037409329,
+        375.14427160239836,
+        639.609641211889,
+        785.2985039323747
+      ],
+      "portraitCrop": [
+        758.0917426959368,
+        461.04923776278974,
+        286.7215633018813,
+        358.40195412735164
+      ]
+    },
+    "7WPFE2": {
+      "baseId": "7WPF",
+      "name": "Alanna",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4178_alanna_2b.png",
+      "sourceSha256": "1f82e4fe7685d69dd41173b2438c87a36d55af9bc37c9b89f43919c7041939db",
+      "cardCrop": [
+        987.8113134613352,
+        502.3224510460766,
+        639.1483589075034,
+        784.732151769768
+      ],
+      "portraitCrop": [
+        1164.128102125474,
+        588.1654631047857,
+        286.5147815792257,
+        358.1434769740321
+      ]
+    },
+    "0ZJSE2": {
+      "baseId": "0ZJS",
+      "name": "Wulfenite",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4171_wulfen_2b.png",
+      "sourceSha256": "0a292789a4ad0734e37342370d9c22dc42378c686067b348efa2197a38515c31",
+      "cardCrop": [
+        398.2339494968288,
+        177.6883188224387,
+        657.643075220207,
+        807.4395534648097
+      ],
+      "portraitCrop": [
+        579.6527288679204,
+        266.01532717610434,
+        294.8055164780239,
+        368.5068955975299
+      ]
+    },
+    "SVT3E2": {
+      "baseId": "SVT3",
+      "name": "Nowell",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4173_nowell_2b.png",
+      "sourceSha256": "9193d2e5390460ff4cd9ef2998fd28f7b0f5e0e6c5b1b95707a7d4f44a4f53e9",
+      "cardCrop": [
+        536.2758631267179,
+        861.549454031727,
+        626.120720455282,
+        768.7371067812074
+      ],
+      "portraitCrop": [
+        708.9988204936923,
+        945.642744434791,
+        280.6748057213333,
+        350.84350715166664
+      ]
+    },
+    "J4HLE2": {
+      "baseId": "J4HL",
+      "name": "Philae",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4148_philae_2b.png",
+      "sourceSha256": "c875aa40d15196e2b1b78b7218040da0d8fa5737853f1593fd885aefd508b16b",
+      "cardCrop": [
+        824.6227546058126,
+        436.6692683363974,
+        637.6252754138354,
+        782.8621437025424
+      ],
+      "portraitCrop": [
+        1000.519382306181,
+        522.3077174436553,
+        285.83202001309866,
+        357.2900250163733
+      ]
+    },
+    "2UNIE2": {
+      "baseId": "2UNI",
+      "name": "Catherine",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4162_cathy_2b.png",
+      "sourceSha256": "7bbc78b54e6ec943d0aab960060ba10ec2c2a1e308d3b7e0b0ac9c22841e2f20",
+      "cardCrop": [
+        603.1595895679231,
+        240.45274149806883,
+        665.558884476866,
+        817.1584081632632
+      ],
+      "portraitCrop": [
+        786.7620404580931,
+        329.8429097582002,
+        298.35398269652615,
+        372.9424783706577
+      ]
+    },
+    "BN9WE2": {
+      "baseId": "BN9W",
+      "name": "Chilchuck",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4144_chilc_2b.png",
+      "sourceSha256": "896c9aa1027a3dd427de620c0333838a6925daaae9577b9b0eca0471de5552d1",
+      "cardCrop": [
+        611.2526914408659,
+        283.68315671221535,
+        644.5549419173566,
+        791.3702342429767
+      ],
+      "portraitCrop": [
+        789.0609512801367,
+        370.25231844187806,
+        288.938422238815,
+        361.1730277985188
+      ]
+    },
+    "J4FXE2": {
+      "baseId": "J4FX",
+      "name": "Senshi",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4143_sensi_2b.png",
+      "sourceSha256": "43d970329e415d5cc86f8a5fe3a097c836fa044b463dc23bac2f944b816a1b8a",
+      "cardCrop": [
+        658.4211298899327,
+        410.445918073754,
+        706.3964433030088,
+        867.2978553886941
+      ],
+      "portraitCrop": [
+        853.2891142493834,
+        505.3209147088701,
+        316.6604745841074,
+        395.82559323013425
+      ]
+    },
+    "M8EWE2": {
+      "baseId": "M8EW",
+      "name": "Laios",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4142_laios_2b.png",
+      "sourceSha256": "2735f9e0752777b9342fb932ade7a46e25ce6ee01950848131bf4d893240ac60",
+      "cardCrop": [
+        814.8407226456134,
+        568.2570407603403,
+        483.19312297654824,
+        593.253778765651
+      ],
+      "portraitCrop": [
+        948.1353772598336,
+        633.153950068315,
+        216.60381374810785,
+        270.7547671851348
+      ]
+    },
+    "JN0RE2": {
+      "baseId": "JN0R",
+      "name": "Papyrus",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4139_papyrs_2b.png",
+      "sourceSha256": "9506d8320668d8fafa7ef11e4d0b12cb0b44cc4fb11312e3275795a5c68e4f21",
+      "cardCrop": [
+        487.7340767069066,
+        260.6440540182792,
+        593.4038711052325,
+        728.5680861903134
+      ],
+      "portraitCrop": [
+        651.4316963221431,
+        340.3431957794224,
+        266.00863187475943,
+        332.5107898434493
+      ]
+    },
+    "6EBIE2": {
+      "baseId": "6EBI",
+      "name": "Underflow",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4137_udflow_2b.png",
+      "sourceSha256": "160d5564a4ca9cf517c0a0f8791a94f9b54a6cb443dd05ce50cce36a56846e67",
+      "cardCrop": [
+        972.228276651641,
+        730.1834975870271,
+        609.753155484464,
+        748.641374233703
+      ],
+      "portraitCrop": [
+        1140.4360436818379,
+        812.078486050361,
+        273.33762142407005,
+        341.67202678008755
+      ]
+    },
+    "5DOOE2": {
+      "baseId": "5DOO",
+      "name": "Odda",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4131_odda_2b.png",
+      "sourceSha256": "9f9a0a7142d13f5fa473e9a98cbfa69b112134c9996ec82f5eb7b6627449e1ef",
+      "cardCrop": [
+        556.358958991093,
+        562.7105365830173,
+        641.1969936061373,
+        787.2474199275352
+      ],
+      "portraitCrop": [
+        733.2408882617516,
+        648.8286975499382,
+        287.4331350648202,
+        359.2914188310252
+      ]
+    },
+    "FU5OE2": {
+      "baseId": "FU5O",
+      "name": "Doc",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4125_rdoc_2b.png",
+      "sourceSha256": "db8f3f49f1ae3de53bcb284d75d260329ace014e32a46138c38705410a5304d7",
+      "cardCrop": [
+        569.4797483581472,
+        405.6730545960172,
+        635.3144523803929,
+        780.0249665337047
+      ],
+      "portraitCrop": [
+        744.738907635497,
+        491.00114069168194,
+        284.7961338256934,
+        355.99516728211677
+      ]
+    },
+    "2FCLE2": {
+      "baseId": "2FCL",
+      "name": "Iana",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4124_iana_2b.png",
+      "sourceSha256": "c1690a92e5a8d02b352aff626ea9238a77bd702326cf0c9354d0fd0395cf73e9",
+      "cardCrop": [
+        588.6355221589608,
+        268.63576236588074,
+        618.3738007779092,
+        759.2256109550997
+      ],
+      "portraitCrop": [
+        759.2213982356254,
+        351.68857615656736,
+        277.20204862458,
+        346.50256078072505
+      ]
+    },
+    "KYK1E2": {
+      "baseId": "KYK1",
+      "name": "Leto",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_194_leto_2b.png",
+      "sourceSha256": "bfb042a21d006c0d8c5511760b22ba874e19a86a1eea44faa4fd3604a10a3e18",
+      "cardCrop": [
+        629.9443867902773,
+        464.2596178450505,
+        627.1039771665218,
+        769.9443275211183
+      ],
+      "portraitCrop": [
+        802.9385873879386,
+        548.4849679124216,
+        281.11557597119946,
+        351.3944699639993
+      ]
+    },
+    "TV0CE2": {
+      "baseId": "TV0C",
+      "name": "Delphine",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4110_delphn_2b.png",
+      "sourceSha256": "ccd3a833a2149e665caf979dabc9a48da52387f1006d81aa217d6da9a401d212",
+      "cardCrop": [
+        937.8911430621265,
+        939.4512582878476,
+        623.0882211787716,
+        765.0138715583806
+      ],
+      "portraitCrop": [
+        1109.7775489045462,
+        1023.1372584767796,
+        279.3154094939321,
+        349.14426186741514
+      ]
+    },
+    "5OAXE2": {
+      "baseId": "5OAX",
+      "name": "Coldshot",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4104_coldst_2b.png",
+      "sourceSha256": "14fba1276ea5e9a218e253a3cc065e6e05ff5fa390b36d4d01dbcc638be7351b",
+      "cardCrop": [
+        763.1081779161877,
+        898.8912307125922,
+        576.9619592536537,
+        708.3810721947638
+      ],
+      "portraitCrop": [
+        922.2700977102991,
+        976.3820851212406,
+        258.63811966543096,
+        323.29764958178873
+      ]
+    },
+    "GQ5GE2": {
+      "baseId": "GQ5G",
+      "name": "Bryophyta",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4106_bryota_2b.png",
+      "sourceSha256": "6e90d0853ef67ce2077b4f96443d1c782bac05c848a65bb43f27e0de68535362",
+      "cardCrop": [
+        762.0552228730076,
+        308.82963533471366,
+        687.1886617560822,
+        843.7149680449676
+      ],
+      "portraitCrop": [
+        951.6245088746854,
+        401.1248650034055,
+        308.05008975272654,
+        385.06261219090817
+      ]
+    },
+    "6DFUE2": {
+      "baseId": "6DFU",
+      "name": "Cement",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_464_cement_2b.png",
+      "sourceSha256": "47ef1b0eb9dfc7f5ea14cdb3499eeefba8cddc0edbbfd88acb03d26d356653c4",
+      "cardCrop": [
+        395.1751212505076,
+        246.33456100377703,
+        327.31805091950304,
+        401.87382918450095
+      ],
+      "portraitCrop": [
+        485.4697559869222,
+        290.29613424499433,
+        146.72878144667376,
+        183.4109768083422
+      ]
+    },
+    "ZHW8E2": {
+      "baseId": "ZHW8",
+      "name": "Harmonie",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_297_hamoni_2b.png",
+      "sourceSha256": "d7c82c6e36a13db559aefe5a48d00f09c483c746904f2573937f2277a5f6f7f9",
+      "cardCrop": [
+        280.54420372591665,
+        3.657575873209609,
+        393.9597991524652,
+        483.69508673719344
+      ],
+      "portraitCrop": [
+        389.22276900935526,
+        56.56969763332489,
+        176.60266858558788,
+        220.75333573198486
+      ]
+    },
+    "7OHXE2": {
+      "baseId": "7OHX",
+      "name": "Cantabile",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_497_ctable_2b.png",
+      "sourceSha256": "ff1cd7555aba7e5d62e89530e7865bd94f55f977b4bf0f407139d71e46eb8942",
+      "cardCrop": [
+        316.9984657105831,
+        322.77711794344043,
+        322.11058448288,
+        395.48021761509153
+      ],
+      "portraitCrop": [
+        405.8565579817224,
+        366.03928454786615,
+        144.39439994060137,
+        180.49299992575172
+      ]
+    },
+    "HX5WE2": {
+      "baseId": "HX5W",
+      "name": "Rockrock",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4040_rockr_2b.png",
+      "sourceSha256": "5a8ff25369c976ce38fe43bab26ce33835bcf5ac97d7cbffdabac84b9c993034",
+      "cardCrop": [
+        350.82044218273063,
+        280.42317330666566,
+        267.3481238632434,
+        328.2440854098711
+      ],
+      "portraitCrop": [
+        424.5716487656943,
+        316.33027985058925,
+        119.84571069731601,
+        149.807138371645
+      ]
+    },
+    "6WCOE2": {
+      "baseId": "6WCO",
+      "name": "Kazemaru",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4016_kazema_2b.png",
+      "sourceSha256": "2a7374c052449a1465589216c3985de46908951d00db3ad69f1c67c4889d8ded",
+      "cardCrop": [
+        358.66885102638525,
+        375.95163677279896,
+        272.6950863405082,
+        334.80896711806844
+      ],
+      "portraitCrop": [
+        433.8950817410082,
+        412.57688544760106,
+        122.24262491126233,
+        152.8032811390779
+      ]
+    },
+    "D8JFE2": {
+      "baseId": "D8JF",
+      "name": "Honeyberry",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_449_glider_2b.png",
+      "sourceSha256": "dad7601bf3c3fb6aceaea21c80e5b1bdfbda8038430e7353f6779665cad8f5b0",
+      "cardCrop": [
+        399.4182572216644,
+        402.05031756106496,
+        474.55216216544534,
+        582.6445991031301
+      ],
+      "portraitCrop": [
+        530.3291985086838,
+        465.78667299642353,
+        212.73027959140654,
+        265.9128494892582
+      ]
+    },
+    "YSS5E2": {
+      "baseId": "YSS5",
+      "name": "Tequila",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_486_takila_2b.png",
+      "sourceSha256": "40da732d8740d61470e3ce4363d4e4e9f8c0f3596202fe97e89922a0f7a711af",
+      "cardCrop": [
+        393.27665617289745,
+        170.13076017697753,
+        284.2712601037867,
+        349.02193601631586
+      ],
+      "portraitCrop": [
+        471.69631413256275,
+        208.3107865651315,
+        127.43194418445611,
+        159.28993023057015
+      ]
+    },
+    "BF7IE2": {
+      "baseId": "BF7I",
+      "name": "La Pluma",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_421_crow_2b.png",
+      "sourceSha256": "6bdbcb2a8402fcca9966db6199373404f8d79b17f9170dadc4c77c9f9696845d",
+      "cardCrop": [
+        295.498294892247,
+        340.48328717584616,
+        348.31046822366727,
+        427.64785265239146
+      ],
+      "portraitCrop": [
+        391.58394129877587,
+        387.26431900859154,
+        156.13917541060948,
+        195.17396926326185
+      ]
+    },
+    "ZMQ9E2": {
+      "baseId": "ZMQ9",
+      "name": "Akafuyu",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_475_akafyu_2b.png",
+      "sourceSha256": "2e2b4c124d249060e25389fa6c9488d633ebe7e7789c09d27d783d37d6261fa7",
+      "cardCrop": [
+        285.0231888466225,
+        376.55497938810186,
+        302.1397393103104,
+        370.96045770877004
+      ],
+      "portraitCrop": [
+        368.3720824494667,
+        417.13489314922555,
+        135.44195210462192,
+        169.3024401307774
+      ]
+    },
+    "HW3JE2": {
+      "baseId": "HW3J",
+      "name": "Tachanka",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_459_tachak_2b.png",
+      "sourceSha256": "6660e321ae94ba2d1b53d5c5778421ca92c436162c95a5ec021ac7762f585005",
+      "cardCrop": [
+        355.94546006092753,
+        283.4483805257096,
+        311.9174705418464,
+        382.96533883193365
+      ],
+      "portraitCrop": [
+        441.991658831092,
+        325.34152600888643,
+        139.82507300151735,
+        174.7813412518967
+      ]
+    },
+    "TR7AE2": {
+      "baseId": "TR7A",
+      "name": "Kafka",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_214_kafka_2b.png",
+      "sourceSha256": "56a3bf714dc17e81455551dee7090385c375d12c4a7e3216beabe354e65053d0",
+      "cardCrop": [
+        1153.568573714816,
+        299.469215714042,
+        515.5961855849953,
+        633.0375389682442
+      ],
+      "portraitCrop": [
+        1295.8020042210217,
+        368.71812945959454,
+        231.12932457258412,
+        288.91165571573015
+      ]
+    },
+    "S9LDE2": {
+      "baseId": "S9LD",
+      "name": "Elysium",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_401_elysm_2b.png",
+      "sourceSha256": "12d86693a7e142da48e450d2ac180cc553e61e927143c62276755f6a21c80efa",
+      "cardCrop": [
+        383.1706313431479,
+        269.79843660621816,
+        278.36781617851733,
+        341.77381875251297
+      ],
+      "portraitCrop": [
+        459.96175304756645,
+        307.1855807143785,
+        124.7855727696802,
+        155.98196596210025
+      ]
+    },
+    "M5QJE2": {
+      "baseId": "M5QJ",
+      "name": "Absinthe",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_405_absin_2b.png",
+      "sourceSha256": "eba6f14c490deb0ea5c89f1f7005b92a241cffdbf75de166eed452b9cfabe40f",
+      "cardCrop": [
+        391.9751212505075,
+        345.534561003777,
+        327.31805091950304,
+        401.87382918450095
+      ],
+      "portraitCrop": [
+        482.2697559869222,
+        389.4961342449943,
+        146.72878144667376,
+        183.4109768083422
+      ]
+    },
+    "ZK2LE2": {
+      "baseId": "ZK2L",
+      "name": "Reed",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_261_sddrag_2b.png",
+      "sourceSha256": "3ae731d236fdb546e6953300c045189896f21ff3b38bb12d67db264896507d3f",
+      "cardCrop": [
+        753.7227107979347,
+        626.3127251834627,
+        689.0813301957782,
+        846.0387442959277
+      ],
+      "portraitCrop": [
+        943.8141122312529,
+        718.8621561771328,
+        308.898527329142,
+        386.12315916142745
+      ]
+    },
+    "GWC3E2": {
+      "baseId": "GWC3",
+      "name": "Executor",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_279_excu_2b.png",
+      "sourceSha256": "7183e9dc557f5cb6a595a1eae8aa4392be2512472024705aef3c97a8ef825ef6",
+      "cardCrop": [
+        1012.9077889011733,
+        418.21049311711477,
+        546.4068154595756,
+        670.86614564759
+      ],
+      "portraitCrop": [
+        1163.6407035107113,
+        491.59753416128217,
+        244.94098624049943,
+        306.1762328006243
+      ]
+    },
+    "0EXRE2": {
+      "baseId": "0EXR",
+      "name": "Ptilopsis",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_128_plosis_2b.png",
+      "sourceSha256": "d33e5c8c736380c9d6abc0022c075f8316e44864af378fb70d77fc26d95a2586",
+      "cardCrop": [
+        373.9513613245377,
+        193.11492086089925,
+        577.8590022724637,
+        709.4824416789694
+      ],
+      "portraitCrop": [
+        533.360741261769,
+        270.72625570825585,
+        259.040242398001,
+        323.80030299750126
+      ]
+    },
+    "Q7KJE2": {
+      "baseId": "Q7KJ",
+      "name": "Lappland",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_140_whitew_2b.png",
+      "sourceSha256": "853effbf07694ebd14b75a051ce250a818b488a4778bfe1fde1f745442fba9d6",
+      "cardCrop": [
+        289.57512125050766,
+        95.934561003777,
+        327.31805091950304,
+        401.87382918450095
+      ],
+      "portraitCrop": [
+        379.86975598692226,
+        139.89613424499433,
+        146.72878144667376,
+        183.4109768083422
+      ]
+    },
+    "7JFAE2": {
+      "baseId": "7JFA",
+      "name": "Texas",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_102_texas_2b.png",
+      "sourceSha256": "4ec83a2a9891bb78e7668c2e838f00c874cb7999d8c52408c08f0ef7ac75c589",
+      "cardCrop": [
+        124.29126695989572,
+        -49.728542861217335,
+        704.3260008592657,
+        864.7558121660985
+      ],
+      "portraitCrop": [
+        318.5880947831414,
+        44.8683759016989,
+        315.7323452127743,
+        394.6654315159679
+      ]
+    },
+    "G4FPE2": {
+      "baseId": "G4FP",
+      "name": "Liskarm",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_107_liskam_2b.png",
+      "sourceSha256": "7cef2288dc0a0f6700e5769a40fdcd8e47bc0bdf22b64b2621d423e05dec0a6f",
+      "cardCrop": [
+        345.05456564600604,
+        227.17933260203648,
+        363.0965890806131,
+        445.8019232600861
+      ],
+      "portraitCrop": [
+        445.2191419441062,
+        275.9462650998386,
+        162.76743648441277,
+        203.45929560551596
+      ]
+    },
+    "6FMGE2": {
+      "baseId": "6FMG",
+      "name": "Nearl",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_148_nearl_2b.png",
+      "sourceSha256": "ba318c3a8de1adf42e7bd4964d4d46fcd3d8196e54cc6be130cdf7aa3b41de46",
+      "cardCrop": [
+        333.06885102638523,
+        401.551636772799,
+        272.6950863405082,
+        334.80896711806844
+      ],
+      "portraitCrop": [
+        408.2950817410082,
+        438.1768854476011,
+        122.24262491126233,
+        152.8032811390779
+      ]
+    },
+    "0XPQE2": {
+      "baseId": "0XPQ",
+      "name": "Projekt Red",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_144_red_2b.png",
+      "sourceSha256": "880ce24f863de634017209ba89ec7682f6f48d9599fa3340ebcbf1d08ecbcc6f",
+      "cardCrop": [
+        449.77172472575717,
+        12.66566301769302,
+        473.2442087318988,
+        581.0387229430536
+      ],
+      "portraitCrop": [
+        580.321851272488,
+        76.22634928203152,
+        212.1439556384374,
+        265.17994454804676
+      ]
+    },
+    "WM8IE2": {
+      "baseId": "WM8I",
+      "name": "Amiya",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_002_amiya_2b.png",
+      "sourceSha256": "92e0a98fa9886cdc14aca8419f930165c5b7feceb71e27c68747a17c403d185a",
+      "cardCrop": [
+        772.658924027807,
+        796.6108392321407,
+        537.0832845466944,
+        659.4189215823303
+      ],
+      "portraitCrop": [
+        920.8198301096537,
+        868.7456514855588,
+        240.76147238300092,
+        300.95184047875114
+      ]
+    },
+    "UL7FE2": {
+      "baseId": "UL7F",
+      "name": "Specter",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_143_ghost_2b.png",
+      "sourceSha256": "f65c28d54034234d5e6a0f07a9a23c740884e273837a5c8920aae53b993908f0",
+      "cardCrop": [
+        264.54420372591665,
+        125.2575758732096,
+        393.9597991524652,
+        483.69508673719344
+      ],
+      "portraitCrop": [
+        373.22276900935526,
+        178.1696976333249,
+        176.60266858558788,
+        220.75333573198486
+      ]
+    },
+    "K0JXE2": {
+      "baseId": "K0JX",
+      "name": "Zima",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_115_headbr_2b.png",
+      "sourceSha256": "4d1e815dd00948f6ee681a57c066e314b016b94c8558f52a267748ca9d52a7e0",
+      "cardCrop": [
+        292.20391720741065,
+        60.8067527761751,
+        666.6827790510624,
+        818.5383009460267
+      ],
+      "portraitCrop": [
+        476.1164079801175,
+        150.34786955106193,
+        298.8577975056487,
+        373.5722468820609
+      ]
+    },
+    "I0PAE2": {
+      "baseId": "I0PA",
+      "name": "Blue Poison",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_129_bluep_2b.png",
+      "sourceSha256": "6d3fdae1726e71e77e1158c3d9a38ca5311d8cc5051792cdfbd8d8088905668c",
+      "cardCrop": [
+        15.787591000221198,
+        -119.12141175962466,
+        754.4576169466933,
+        926.306296362329
+      ],
+      "portraitCrop": [
+        223.91383015792968,
+        -17.791394390820614,
+        338.2051386312763,
+        422.75642328909544
+      ]
+    },
+    "R4ZRE2": {
+      "baseId": "R4ZR",
+      "name": "Warfarin",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_171_bldsk_2b.png",
+      "sourceSha256": "5b71283fd543e214d398ee6509daecf532155c8cb02ebc176a0af7b6a705e399",
+      "cardCrop": [
+        350.68202348996505,
+        109.43281561015822,
+        355.6864546095802,
+        436.7039248262068
+      ],
+      "portraitCrop": [
+        448.8024247615734,
+        157.204504587597,
+        159.44565206636355,
+        199.30706508295444
+      ]
+    },
+    "VB5XE2": {
+      "baseId": "VB5X",
+      "name": "Platinum",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_204_platnm_2b.png",
+      "sourceSha256": "360e3bf752762f8b3fdc64403eae10aa315eafcdfe5e5b464d6af4c881406d61",
+      "cardCrop": [
+        1050.5740734734675,
+        241.0859404139041,
+        549.8390125546783,
+        675.0801209699106
+      ],
+      "portraitCrop": [
+        1202.253801074758,
+        314.93395445834074,
+        246.4795573520972,
+        308.0994466901215
+      ]
+    },
+    "EP1DE2": {
+      "baseId": "EP1D",
+      "name": "Silence",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_108_silent_2b.png",
+      "sourceSha256": "abf4c1443a2c49bf8193554b5da6c7064b9345df58c04dbf1b1cf6cc7e7d2dec",
+      "cardCrop": [
+        327.66882023669456,
+        -6.43543620891225,
+        633.0011013827219,
+        777.1846855865641
+      ],
+      "portraitCrop": [
+        502.2898137215833,
+        78.58194734825486,
+        283.75911441294437,
+        354.6988930161805
+      ]
+    },
+    "NU5YE2": {
+      "baseId": "NU5Y",
+      "name": "Pramanix",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_174_slbell_2b.png",
+      "sourceSha256": "baa12da9758309f41c171848a6cfaafae171cc2b177e58a591c4b92cdc850ac3",
+      "cardCrop": [
+        319.11279210725286,
+        271.2934145263771,
+        289.46996820479404,
+        355.404794295886
+      ],
+      "portraitCrop": [
+        398.96657643960987,
+        310.1716712330244,
+        129.7623995400801,
+        162.20299942510013
+      ]
+    },
+    "AJU4E2": {
+      "baseId": "AJU4",
+      "name": "Astesia",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_274_astesi_2b.png",
+      "sourceSha256": "aff902ee096ecc67dab3ce459c086aa9e0a1e4fb44bb4ac3400f25290bf8e280",
+      "cardCrop": [
+        243.68647420079105,
+        36.282750604439855,
+        657.8833945449537,
+        807.7346121913043
+      ],
+      "portraitCrop": [
+        425.17154855801965,
+        124.64203586909916,
+        294.9132458304965,
+        368.6415572881207
+      ]
+    },
+    "YX6KE2": {
+      "baseId": "YX6K",
+      "name": "Windscoot",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_445_wscoot_2b.png",
+      "sourceSha256": "7dce56da50e508ea03d88bec213dc0bdbb4620f8857d82849e3aff7d55b1fc55",
+      "cardCrop": [
+        515.6193538269494,
+        56.636979875114804,
+        618.8504071788434,
+        759.8107777029134
+      ],
+      "portraitCrop": [
+        686.3367075314578,
+        139.75380592281886,
+        277.4156997698264,
+        346.769624712283
+      ]
+    },
+    "MXF7E2": {
+      "baseId": "MXF7",
+      "name": "Contrail",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4165_ctrail_2b.png",
+      "sourceSha256": "4606642f7d18beed01ac865dabe3933f87fa9e2ed171f01e434184c5c07ddcfd",
+      "cardCrop": [
+        656.6192644276964,
+        279.9056742612628,
+        635.5965655540523,
+        780.371338819142
+      ],
+      "portraitCrop": [
+        831.9562480288143,
+        365.27165053411545,
+        284.92259835181653,
+        356.15324793977067
+      ]
+    },
+    "3XUVE2": {
+      "baseId": "3XUV",
+      "name": "Caper",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4100_caper_2b.png",
+      "sourceSha256": "6c4ea539306cc58c65a6e1ed8b406a5eeb60f873823db7f4fc6a62ad59c50e20",
+      "cardCrop": [
+        524.5763144540031,
+        314.15060546535426,
+        648.1841453509383,
+        795.8260895697631
+      ],
+      "portraitCrop": [
+        703.3857338611584,
+        401.20719980713386,
+        290.56530653662753,
+        363.2066331707844
+      ]
+    },
+    "OZ1LE2": {
+      "baseId": "OZ1L",
+      "name": "Humus",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_491_humus_2b.png",
+      "sourceSha256": "ee9d8a7af7bfd91a6f5a18778dc74c107951d5d677c66b25ac47eb45fde750a8",
+      "cardCrop": [
+        895.8661109538875,
+        479.4046443079021,
+        514.013977088133,
+        631.0949385359854
+      ],
+      "portraitCrop": [
+        1037.6630701506137,
+        548.4410541157027,
+        230.4200586946803,
+        288.0250733683504
+      ]
+    },
+    "U6AAE2": {
+      "baseId": "U6AA",
+      "name": "Quartz",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4063_quartz_2b.png",
+      "sourceSha256": "4063534fba9610185576ec3b28caefd2166e9521c24cdcfd43ba705cd31aa422",
+      "cardCrop": [
+        225.09829489224694,
+        170.88328717584616,
+        348.31046822366727,
+        427.64785265239146
+      ],
+      "portraitCrop": [
+        321.18394129877584,
+        217.66431900859152,
+        156.13917541060948,
+        195.17396926326185
+      ]
+    },
+    "7MRHE2": {
+      "baseId": "7MRH",
+      "name": "Totter",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4062_totter_2b.png",
+      "sourceSha256": "7b0ea92aeaa83ccef7f013b2595f9c72c021e3ba7488165ab1e4d31d0e15a028",
+      "cardCrop": [
+        418.2905851249927,
+        281.60317190435035,
+        217.68137172370677,
+        267.2643508385511
+      ],
+      "portraitCrop": [
+        478.34061870394623,
+        310.83961498898134,
+        97.5813045657996,
+        121.9766307072495
+      ]
+    },
+    "8TCAE2": {
+      "baseId": "8TCA",
+      "name": "Luo Xiaohei",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4067_lolxh_2b.png",
+      "sourceSha256": "4357481d9f7c4686dccc4f5d271bd603c234c28dad023a8eec727b6fac65f84b",
+      "cardCrop": [
+        325.47570336362793,
+        290.70752589848684,
+        295.8741686794515,
+        363.26772932310433
+      ],
+      "portraitCrop": [
+        407.09616368899384,
+        330.4459207106471,
+        132.63324802871963,
+        165.79156003589955
+      ]
+    },
+    "PVR2E2": {
+      "baseId": "PVR2",
+      "name": "Pudding",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_4004_pudd_2b.png",
+      "sourceSha256": "07c2138361dac13794b3b195694fb1426a51960786a24e934064f296b8b38a03",
+      "cardCrop": [
+        346.769697309408,
+        60.0907675201245,
+        577.4596082133862,
+        708.9920745286576
+      ],
+      "portraitCrop": [
+        506.06889957516967,
+        137.64846037880704,
+        258.86120368186283,
+        323.57650460232855
+      ]
+    },
+    "4ZCGE2": {
+      "baseId": "4ZCG",
+      "name": "Roberta",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_484_robrta_2b.png",
+      "sourceSha256": "579bdb9a1ccfc138b6962b86731a8242e30507bda1ea2e1d3acd932e79f729ac",
+      "cardCrop": [
+        315.66100655680077,
+        202.2809986890981,
+        355.1400852476607,
+        436.0331046651834
+      ],
+      "portraitCrop": [
+        413.63068524581064,
+        249.97930565581885,
+        159.200727869641,
+        199.00090983705127
+      ]
+    },
+    "5HQDE2": {
+      "baseId": "5HQD",
+      "name": "Indigo",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_469_indigo_2b.png",
+      "sourceSha256": "08251a78f20215bffdee81f73ee2504b251c81004ba064ca54ff392d2541a1df",
+      "cardCrop": [
+        286.16117194759374,
+        203.1998747920207,
+        308.4343172126086,
+        378.68880057770275
+      ],
+      "portraitCrop": [
+        371.24650083383057,
+        244.62520342316776,
+        138.2636594401349,
+        172.82957430016862
+      ]
+    },
+    "CSL5E2": {
+      "baseId": "CSL5",
+      "name": "Beanstalk",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_452_bstalk_2b.png",
+      "sourceSha256": "9e3c6e3d58e9e32f5218109bc7d4998c5bb5ccc0deef60c2e42a9d14ea973c51",
+      "cardCrop": [
+        353.8820234899651,
+        173.43281561015823,
+        355.6864546095802,
+        436.7039248262068
+      ],
+      "portraitCrop": [
+        452.0024247615734,
+        221.204504587597,
+        159.44565206636355,
+        199.30706508295444
+      ]
+    },
+    "PRO3E2": {
+      "baseId": "PRO3",
+      "name": "Pinecone",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_440_pinecn_2b.png",
+      "sourceSha256": "92f18b30952d8c40d6fc9a073669caa13c5a9339f2f6fb6f760161e404544c2b",
+      "cardCrop": [
+        202.96117194759373,
+        276.79987479202066,
+        308.4343172126086,
+        378.68880057770275
+      ],
+      "portraitCrop": [
+        288.0465008338306,
+        318.2252034231677,
+        138.2636594401349,
+        172.82957430016862
+      ]
+    },
+    "BZ6NE2": {
+      "baseId": "BZ6N",
+      "name": "Purestream",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_385_finlpp_2b.png",
+      "sourceSha256": "b5c3f95a4698a40d9f11428f074bee08bd5047a754fd25e9b0e7d973a4576d70",
+      "cardCrop": [
+        227.97446104261942,
+        157.50446982243238,
+        427.4463820804248,
+        524.8091691098549
+      ],
+      "portraitCrop": [
+        345.8907043751504,
+        214.91412193215746,
+        191.61389541536286,
+        239.51736926920358
+      ]
+    },
+    "A1MWE2": {
+      "baseId": "A1MW",
+      "name": "Bubble",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_381_bubble_2b.png",
+      "sourceSha256": "167d83e7228ecb767ca9662b4f68b73ee073cff3fc0c91459515999bc6e38981",
+      "cardCrop": [
+        280.89915504856504,
+        244.24477019593945,
+        314.7288951149067,
+        386.41714344663546
+      ],
+      "portraitCrop": [
+        367.72091921819447,
+        286.51551369710995,
+        141.08536677564786,
+        176.3567084695598
+      ]
+    },
+    "A9IOE2": {
+      "baseId": "A9IO",
+      "name": "Arene",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_271_spikes_2b.png",
+      "sourceSha256": "86b334a528cb978199d42bc1d607081baec106b8c6ef92f39e1fb528e67e8482",
+      "cardCrop": [
+        195.9718053528428,
+        223.98653655036708,
+        662.9077783965852,
+        813.9034390313628
+      ],
+      "portraitCrop": [
+        378.8429166346594,
+        313.0206389174287,
+        297.165555832952,
+        371.45694479119004
+      ]
+    },
+    "POV6E2": {
+      "baseId": "POV6",
+      "name": "Aciddrop",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_366_acdrop_2b.png",
+      "sourceSha256": "546ff30a5f6b58caffc99978e2007d6eb8510c8b79d146a4883874a2eb8630b5",
+      "cardCrop": [
+        408.77287156313923,
+        312.88786414934236,
+        334.65123417568026,
+        410.8773486268074
+      ],
+      "portraitCrop": [
+        501.0904534047062,
+        357.83434571413693,
+        150.01607049254633,
+        187.5200881156829
+      ]
+    },
+    "LX9JE2": {
+      "baseId": "LX9J",
+      "name": "Jaye",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_272_strong_2b.png",
+      "sourceSha256": "dcc550f6b1ddcb4f61c37ada0b762f4eadaad7974b1fc47e864471e5e370c322",
+      "cardCrop": [
+        317.7996499580879,
+        193.8723665857931,
+        377.9168580226789,
+        463.99792012784474
+      ],
+      "portraitCrop": [
+        422.05257630917174,
+        244.6297861243218,
+        169.41100532051126,
+        211.7637566506391
+      ]
+    },
+    "GI4DE2": {
+      "baseId": "GI4D",
+      "name": "Cutter",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_301_cutter_2b.png",
+      "sourceSha256": "2d4ae3399add854ee2c20caae8699a0eb8843539128efea4af417524a10753ed",
+      "cardCrop": [
+        360.1172598700398,
+        218.68010023893225,
+        278.04204881777315,
+        341.3738488262659
+      ],
+      "portraitCrop": [
+        436.81851471632206,
+        256.0234910446128,
+        124.63953912520866,
+        155.7994239065108
+      ]
+    },
+    "RAN0E2": {
+      "baseId": "RAN0",
+      "name": "Click",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_328_cammou_2b.png",
+      "sourceSha256": "8b333ae66f82299ab64c1135f9f8589c8bf31806bde73a4a678787cfe97cb1db",
+      "cardCrop": [
+        9.984069924703476,
+        116.29318523341405,
+        604.4696812824842,
+        742.15444201905
+      ],
+      "portraitCrop": [
+        176.73432683021633,
+        197.4785585763904,
+        270.9691674714585,
+        338.71145933932314
+      ]
+    },
+    "6JUSE2": {
+      "baseId": "6JUS",
+      "name": "Podenco",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_258_podego_2b.png",
+      "sourceSha256": "6b3fb3f4ceea5be39dc0a1f083a3dd43eaf519d434df77dc1b19178d4892ba8c",
+      "cardCrop": [
+        323.58406992470344,
+        -59.70681476658595,
+        604.4696812824842,
+        742.15444201905
+      ],
+      "portraitCrop": [
+        490.3343268302163,
+        21.478558576390412,
+        270.9691674714585,
+        338.71145933932314
+      ]
+    },
+    "2AAHE2": {
+      "baseId": "2AAH",
+      "name": "Utage",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_337_utage_2b.png",
+      "sourceSha256": "34f6620a8913d5fc85401349857300ca7862239dae06f42dd74634174526b7a3",
+      "cardCrop": [
+        336.99964995808796,
+        184.27236658579312,
+        377.9168580226789,
+        463.99792012784474
+      ],
+      "portraitCrop": [
+        441.2525763091718,
+        235.02978612432184,
+        169.41100532051126,
+        211.7637566506391
+      ]
+    },
+    "T2GFE2": {
+      "baseId": "T2GF",
+      "name": "Ambriel",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_302_glaze_2b.png",
+      "sourceSha256": "0c537d87d036a5abd197a05a8ac2df51cb75bc2916b78b53ef44d48dd1c6ab66",
+      "cardCrop": [
+        639.6759338184186,
+        197.5530360374098,
+        607.0510967648278,
+        745.3238465834829
+      ],
+      "portraitCrop": [
+        807.1383053397503,
+        279.08511523872266,
+        272.1263537221642,
+        340.15794215270523
+      ]
+    },
+    "5STVE2": {
+      "baseId": "5STV",
+      "name": "Gummy",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_196_sunbr_2b.png",
+      "sourceSha256": "61ad6ff432b4748fb9c74493e85864ab69a4d4a56ded91b7a655db4816222cec",
+      "cardCrop": [
+        309.3442037259166,
+        163.65757587320962,
+        393.9597991524652,
+        483.69508673719344
+      ],
+      "portraitCrop": [
+        418.0227690093552,
+        216.56969763332492,
+        176.60266858558788,
+        220.75333573198486
+      ]
+    },
+    "J9JZE2": {
+      "baseId": "J9JZ",
+      "name": "Mousse",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_185_frncat_2b.png",
+      "sourceSha256": "b2a3a957e6a26b9dba92b00f793fe1c517be2f67ce321ca8ed24fd684f38e79a",
+      "cardCrop": [
+        69.02519883003077,
+        -108.2665137254875,
+        761.6309719925378,
+        935.1135822797269
+      ],
+      "portraitCrop": [
+        279.1302945521102,
+        -5.973054308964834,
+        341.420780548379,
+        426.7759756854738
+      ]
+    },
+    "S3STE2": {
+      "baseId": "S3ST",
+      "name": "Gravel",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_237_gravel_2b.png",
+      "sourceSha256": "e656d282170a56fc69d0fdf24221843d7a6f7845163c2a59c62a2996212181c2",
+      "cardCrop": [
+        424.9054347589159,
+        79.10291675404639,
+        549.7528175780463,
+        674.9742926930459
+      ],
+      "portraitCrop": [
+        576.5613844356183,
+        152.9393540865737,
+        246.44091822464148,
+        308.05114778080184
+      ]
+    },
+    "BT5UE2": {
+      "baseId": "BT5U",
+      "name": "Gitano",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_109_fmout_2b.png",
+      "sourceSha256": "f4335732318866dd6c82766612ce774e3f39f880963caf2dfaa157c67f27abc4",
+      "cardCrop": [
+        404.32589787066223,
+        -11.191976088724743,
+        671.4521933421887,
+        824.3940818256873
+      ],
+      "portraitCrop": [
+        589.5540891374729,
+        78.98971322741993,
+        300.99581080856734,
+        376.24476351070916
+      ]
+    },
+    "RRK7E2": {
+      "baseId": "RRK7",
+      "name": "Dobermann",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_130_doberm_2b.png",
+      "sourceSha256": "1a3af8342722682288d7d109bfc34cc01f4d798b08d92e8ec09c0421c90482b7",
+      "cardCrop": [
+        301.59696509466846,
+        -15.165476659836457,
+        534.8303170794331,
+        656.6527781919707
+      ],
+      "portraitCrop": [
+        449.1363629096845,
+        56.66674307219799,
+        239.75152144940105,
+        299.68940181175134
+      ]
+    },
+    "VDW4E2": {
+      "baseId": "VDW4",
+      "name": "Frostleaf",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_193_frostl_2b.png",
+      "sourceSha256": "47976ec799b8e1642bf2f8f1a47de2fae85fca57677eee42844385e18f7ed1ec",
+      "cardCrop": [
+        351.299155048565,
+        289.04477019593946,
+        314.7288951149067,
+        386.41714344663546
+      ],
+      "portraitCrop": [
+        438.12091921819444,
+        331.31551369710996,
+        141.08536677564786,
+        176.3567084695598
+      ]
+    },
+    "Z2LDE2": {
+      "baseId": "Z2LD",
+      "name": "Courier",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_198_blackd_2b.png",
+      "sourceSha256": "e31e73294d5e0488a07a790d89fe8f6c5fd099678b0355393979e1da00ec5bfa",
+      "cardCrop": [
+        366.8993754198448,
+        -35.59106090305767,
+        587.4236171394211,
+        721.2256632656226
+      ],
+      "portraitCrop": [
+        528.9472698031334,
+        43.30488234220604,
+        263.327828372844,
+        329.15978546605504
+      ]
+    },
+    "YOZ4E2": {
+      "baseId": "YOZ4",
+      "name": "Cuora",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_150_snakek_2b.png",
+      "sourceSha256": "18d0582278f4fc8cefee1e619f39ac8c844592564bac7cb27ebc94a9e38f2de5",
+      "cardCrop": [
+        133.60121056216155,
+        1.3376573217458656,
+        739.6489361786648,
+        908.1245271971385
+      ],
+      "portraitCrop": [
+        337.64229640455187,
+        100.67874403927462,
+        331.56676449388425,
+        414.4584556173553
+      ]
+    },
+    "4XGSE2": {
+      "baseId": "4XGS",
+      "name": "Vigna",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_290_vigna_2b.png",
+      "sourceSha256": "3b69c41be0f27afa49709d14ca53421a0f85d3d5bde083679c3a735be691133b",
+      "cardCrop": [
+        284.0206655823405,
+        316.9663121938082,
+        334.21874504203777,
+        410.3463480793908
+      ],
+      "portraitCrop": [
+        376.21894007669573,
+        361.8547068224523,
+        149.82219605332727,
+        187.2777450666591
+      ]
+    },
+    "2PBIE2": {
+      "baseId": "2PBI",
+      "name": "Shirayuki",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_118_yuki_2b.png",
+      "sourceSha256": "bbfa09fa01e8bad67f833b9ffc536f929a58d3257d57d2ca2490899547e4dc6c",
+      "cardCrop": [
+        311.35541951586805,
+        7.181193242651858,
+        638.269640425245,
+        783.6532807443286
+      ],
+      "portraitCrop": [
+        487.42980308145286,
+        92.9061860023712,
+        286.1208732940754,
+        357.65109161759426
+      ]
+    },
+    "YB5KE2": {
+      "baseId": "YB5K",
+      "name": "Shaw",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_277_sqrrel_2b.png",
+      "sourceSha256": "935becf82429c8b5b148cbd258569c675d7a50d279d18854ca5d39d3c00a0c26",
+      "cardCrop": [
+        163.69803119880675,
+        -17.064852013415987,
+        658.7066679194321,
+        808.745408945525
+      ],
+      "portraitCrop": [
+        345.41021545244314,
+        71.40500580490483,
+        295.28229941215926,
+        369.1028742651991
+      ]
+    },
+    "7PDIE2": {
+      "baseId": "7PDI",
+      "name": "Gavial",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_187_ccheal_2b.png",
+      "sourceSha256": "3d28c8c518d196586bc908e70f8abb38bf859836c33ff16f2fd9446a93cf8931",
+      "cardCrop": [
+        372.23505322256,
+        246.59453711284988,
+        633.2281927942905,
+        777.4635033752122
+      ],
+      "portraitCrop": [
+        546.9186926140884,
+        331.6424209607712,
+        283.86091401123366,
+        354.8261425140421
+      ]
+    },
+    "D8DEE2": {
+      "baseId": "D8DE",
+      "name": "Perfumer",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_181_flower_2b.png",
+      "sourceSha256": "6999001141e2aaff60f9e2883364da8e4cc3ca27e2efa6c673ffb422a5ccbe19",
+      "cardCrop": [
+        357.4304856577617,
+        6.699151910932187,
+        740.4753595710432,
+        909.1391914733364
+      ],
+      "portraitCrop": [
+        561.699550367015,
+        106.15123425607828,
+        331.93723015253664,
+        414.9215376906708
+      ]
+    },
+    "L6DIE2": {
+      "baseId": "L6DI",
+      "name": "Jessica",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_235_jesica_2b.png",
+      "sourceSha256": "bfaf728344460b3999b17b3072d9e09688f39a12f19d7abb87e12540ccf9eb83",
+      "cardCrop": [
+        224.43212510297423,
+        318.2737663566685,
+        418.72298652776306,
+        514.0987779035313
+      ],
+      "portraitCrop": [
+        339.9419144899433,
+        374.51179291313383,
+        187.70340775382482,
+        234.62925969228104
+      ]
+    },
+    "JXJ7E2": {
+      "baseId": "JXJ7",
+      "name": "Matterhorn",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_199_yak_2b.png",
+      "sourceSha256": "f1bf381b4428d645aa346ef38734d138651e26aaa83d2145422295735b6fb29d",
+      "cardCrop": [
+        454.7421178982547,
+        514.9656102765615,
+        562.1102628509489,
+        690.1464893892205
+      ],
+      "portraitCrop": [
+        609.8070179950682,
+        590.4617566716136,
+        251.98046265732194,
+        314.9755783216524
+      ]
+    },
+    "6DVUE2": {
+      "baseId": "6DVU",
+      "name": "Ethan",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_355_ethan_2b.png",
+      "sourceSha256": "b0436721ff950a155965f4a95cdc0194c0c3ac559e44dc7d051a15c05d62afd0",
+      "cardCrop": [
+        374.972033339076,
+        357.6947098405323,
+        262.0011613859785,
+        321.6792037016736
+      ],
+      "portraitCrop": [
+        447.2482157903804,
+        392.88367425357745,
+        117.44879648336969,
+        146.8109956042121
+      ]
+    },
+    "S2GME2": {
+      "baseId": "S2GM",
+      "name": "Sussurro",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_298_susuro_2b.png",
+      "sourceSha256": "52484264133cc6f8b99b81df3d21bb286dfce1f02c153aa26378628f829a9ddf",
+      "cardCrop": [
+        255.9093384416737,
+        26.987299039906446,
+        694.8267563359433,
+        853.092850834686
+      ],
+      "portraitCrop": [
+        447.5856850171063,
+        120.3083891930801,
+        311.4740631850781,
+        389.34257898134763
+      ]
+    },
+    "2GQRE2": {
+      "baseId": "2GQR",
+      "name": "Myrtle",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/skin/char_151_myrtle_2b.png",
+      "sourceSha256": "b61c2f27a5c8995ad65586a17bd384fbfe63c650c37a5652ab5cdfeabbbeb32f",
+      "cardCrop": [
+        308.1996499580879,
+        219.4723665857931,
+        377.9168580226789,
+        463.99792012784474
+      ],
+      "portraitCrop": [
+        412.4525763091717,
+        270.22978612432183,
+        169.41100532051126,
+        211.7637566506391
+      ]
+    }
+  }
+}

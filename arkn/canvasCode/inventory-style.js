@@ -1,3 +1,4 @@
+const labelID = en => en;
 "use strict";
 
 const { createCanvas } = require("canvas");
@@ -81,7 +82,7 @@ function drawHeader(ctx, { logo, avatar, name, tag, page, totalPages, totalWorth
     ctx.drawImage(mask, 33, 9.67, 95, 27);
   }
   ctx.fillStyle = "#EFF2F6"; ctx.font = `700 12.2px ${font}`;
-  ctx.fillText("Operator Inventory", 155.5, 22.67);
+  ctx.fillText(labelID("Operator Inventory", "Koleksi Operator"), 155.5, 22.67);
   ctx.fillStyle = `${accent}99`; ctx.fillRect(156, 29.1, 16, 1);
   smallCaps(ctx, font, "YUKI V~@ALLOU", 176, 31.3, 4.6, 62, "#8D919C");
 
@@ -95,12 +96,12 @@ function drawHeader(ctx, { logo, avatar, name, tag, page, totalPages, totalWorth
     ctx.strokeStyle = "rgba(255,255,255,0.2)"; ctx.lineWidth = 0.5; ctx.stroke();
   }
   ctx.font = `500 5.5px ${font}`;
-  const owner = fitCanvasText(ctx, name || "Player", 146 - ctx.measureText(tag).width, 10, 7, 500, font);
+  const owner = fitCanvasText(ctx, name || labelID("Player", "Pemain"), 146 - ctx.measureText(tag).width, 10, 7, 500, font);
   ctx.font = `500 ${owner.size}px ${font}`; ctx.fillStyle = "#E5E9F0";
   ctx.fillText(owner.text, 321.3, 22.8);
   const tagX = 325.3 + ctx.measureText(owner.text).width;
   ctx.font = `500 5.5px ${font}`; ctx.fillStyle = "#777C89"; ctx.fillText(tag, tagX, 22.5);
-  smallCaps(ctx, font, "AUTHORIZED PERSONNEL", 321.3, 30, 3.9, 63, "#8B909B");
+  smallCaps(ctx, font, labelID("AUTHORIZED PERSONNEL", "PERSONEL RESMI"), 321.3, 30, 3.9, 63, "#8B909B");
 
   ctx.fillStyle = "rgba(255,255,255,0.05)"; ctx.fillRect(576, 16, 0.67, 16);
   ctx.textAlign = "right";
@@ -109,7 +110,7 @@ function drawHeader(ctx, { logo, avatar, name, tag, page, totalPages, totalWorth
   ctx.fillText(worth, 564.3, 23.33, 82);
   const worthWidth = Math.min(82, ctx.measureText(worth).width);
   ctx.font = `500 6px ${font}`; ctx.fillStyle = "#686D79"; ctx.fillText("¥", 562.7 - worthWidth, 23.4);
-  smallCaps(ctx, font, "TOTAL WORTH", 529, 34.6, 3.9, 35, "#888D98");
+  smallCaps(ctx, font, labelID("TOTAL WORTH", "NILAI TOTAL"), 529, 34.6, 3.9, 35, "#888D98");
 
   // The muted total comes first. The bright number is the current page.
   ctx.font = `500 13px ${font}`; ctx.fillStyle = "#5F6169";
@@ -149,7 +150,12 @@ function contourMap() {
   return map;
 }
 
-function drawArtwork(ctx, { portrait, faction, placement }, { colors }) {
+function drawArtwork(ctx, { ch, portrait, faction, placement }, { colors }) {
+  if (ch.elite === 2 && portrait) {
+    ctx.drawImage(portrait, BORDER, BORDER, TILE_W - 2 * BORDER,
+      (TILE_W - 2 * BORDER) * portrait.height / portrait.width);
+    return;
+  }
   ctx.fillStyle = gradient(ctx, 0, 1, 0, PLATE_Y, [
     [0, colors[0]], [0.4, colors[1]], [0.64, colors[2]], [1, colors[3]],
   ]);
@@ -215,7 +221,7 @@ function drawBadges(ctx, copies, locked, font) {
 function drawOperatorName(ctx, name, font) {
   const width = 57;
   ctx.textAlign = "right"; ctx.fillStyle = "#FAFAFA"; ctx.font = `500 7.45px ${font}`;
-  const text = String(name || "Unknown").trim();
+  const text = String(name || labelID("Unknown", "Tidak dikenal")).trim();
   const words = text.split(/\s+/);
   let first = words.shift();
   while (words.length && ctx.measureText(`${first} ${words[0]}`).width <= width) first += ` ${words.shift()}`;
@@ -239,15 +245,15 @@ function drawPlate(ctx, { ch, faction, worth }, theme, font) {
   }
   ctx.fillStyle = "rgba(255,255,255,0.04)";
   for (let y = PLATE_Y + 1 / SCALE; y < TILE_H; y += 2) ctx.fillRect(0, y, TILE_W, 1 / SCALE);
-  smallCaps(ctx, font, "DESIGNATION", 8, 154, 3.8, 34, `${theme.ink}A0`);
+  smallCaps(ctx, font, ch.elite === 2 ? "ELITE 2" : "DESIGNATION", 8, 154, 3.8, 34, `${theme.ink}A0`);
   ctx.fillStyle = gradient(ctx, 0, 158.5, 0, 168, [[0, "#FFFFFF"], [1, theme.ink]]);
   ctx.font = `700 11.6px ${font}`;
-  ctx.fillText(String(ch.id || "----").toUpperCase(), 8, 167.7);
+  ctx.fillText(String(ch.id || "----").toUpperCase(), 8, 167.7, ch.elite === 2 ? 42 : 65);
   ctx.fillStyle = gradient(ctx, 8, 0, 44, 0, [[0, `${theme.accent}8C`], [1, `${theme.accent}00`]]);
   ctx.fillRect(8, 171, 36, 1.33);
   ctx.font = `500 4.6px ${font}`; ctx.fillStyle = "#BEBEBE"; ctx.fillText("¥", 8, 183.3);
   ctx.font = `700 6.8px ${font}`; ctx.fillStyle = "white"; ctx.fillText(String(worth), 12, 183.3, 34);
-  drawOperatorName(ctx, ch.name, font);
+  drawOperatorName(ctx, ch.operatorName || ch.name, font);
   ctx.restore();
 }
 

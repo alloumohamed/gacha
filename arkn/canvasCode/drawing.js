@@ -2,7 +2,10 @@
 
 const path = require("node:path");
 const { createCanvas, loadImage, registerFont } = require("canvas");
-const roster = require("../arkn.json");
+const bases = require("../arkn.json");
+const elite = require("../elite.json");
+const byId = new Map(bases.map(operator => [operator.id, operator]));
+const roster = [...bases, ...elite.map(variant => ({ ...byId.get(variant.baseId), ...variant }))];
 
 const DESIGN_FONT = "ArknDesign";
 const CARD_NAME_FONT = "ArknOperatorName";
@@ -18,7 +21,7 @@ registerFont(path.join(fonts, "Kanit-SemiBoldItalic.ttf"), {
 function operatorById(id) {
   const key = String(id).toUpperCase();
   const operator = roster.find((entry) => entry.id === key);
-  if (!operator) throw new RangeError(`Unknown operator ID ${key}. Check arkn.json.`);
+  if (!operator) throw new RangeError(`Unknown operator ID ${key}. Check arkn.json and elite.json.`);
   return operator;
 }
 

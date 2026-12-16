@@ -4,7 +4,7 @@
 
 [inventory-style.js](inventory-style.js) draws the header, grid, portraits, faction emblems, six star positions and designation plates. The first operator’s rarity sets the current page color. See a [full page](../inventory-preview.jpg) and a [four-operator page](../inventory-page-2.jpg) from the same fictional collection.
 
-[card-design.js](card-design.js) draws the warm grid, opposing triangles, contour lines and rarity colors. The [card settings](../card-crops.json) control each operator’s framing, thumbnail and name ribbon. [Preview Durin and Virtuosa](../card-preview.jpg).
+[card-design.js](card-design.js) draws the warm grid, opposing triangles, contour lines and rarity colors. The [card settings](../card-crops.json) control each operator’s framing, thumbnail and name ribbon. [Preview Durin and Virtuosa](../card-preview.jpg). Elite 2 forms use their own illustrated scenery instead of the generated faction panel, and carry an Elite 2 label.
 
 ## Run the example
 
@@ -16,7 +16,7 @@ npm ci
 npm start
 ```
 
-This saves `pull.png` and `inv.png` next to [example.js](example.js). Edit the fictional player and items in that file to try a different collection. The first item supplies the pull card. Choose any ID from the [roster](../arkn.json).
+This saves `pull.png` and `inv.png` next to [example.js](example.js). Edit the fictional player and items in that file to try a different collection. The first item supplies the pull card. Choose an ID from the [base roster](../arkn.json) or the [Elite 2 roster](../elite.json). Elite IDs end in `E2`.
 
 ## Use the functions
 
@@ -27,11 +27,11 @@ const createInventory = require("./inv");
 async function render() {
   const player = { name: "Nova", number: 42 };
   const items = [
-    { id: "E3ZL", count: 2, worth: 120, locked: true },
+    { id: "E3ZLE2", count: 2, worth: 300, locked: true },
     { id: "6ADQ", count: 3, worth: 10 }
   ];
-  const card = await createPullCard({ player, id: "E3ZL", worth: 120 });
-  const inventory = await createInventory({ player, items, totalWorth: 270 });
+  const card = await createPullCard({ player, id: "E3ZLE2", worth: 300 });
+  const inventory = await createInventory({ player, items, totalWorth: 630 });
   return [card.toBuffer("image/png"), inventory.toBuffer("image/png")];
 }
 ```

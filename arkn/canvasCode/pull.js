@@ -7,7 +7,9 @@ const renderCard = require("./card-design");
 /** Render a single 1152 × 1531 pull card using the local artwork. */
 async function createPullCard({ id, player, worth = 0 }) {
   const character = drawing.operatorById(id);
-  const frame = cards[character.id];
+  const frame = character.elite === 2
+    ? { file: character.card, nativeBackground: true, portraitThumbnail: [0, 0, 400] }
+    : cards[character.id];
   const [art, faction, logo, footer, portrait] = await Promise.all([
     drawing.loadAsset(frame.file),
     drawing.loadAsset(character.factionIcon),

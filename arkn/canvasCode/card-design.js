@@ -1,3 +1,4 @@
+const labelID = en => en;
 "use strict";
 
 const { createCanvas } = require("canvas");
@@ -219,7 +220,7 @@ function drawContributors(ctx) {
   ctx.translate(665, 0); ctx.rotate(Math.PI / 2);
   ctx.textAlign = "left"; ctx.textBaseline = "top";
   ctx.fillStyle = "rgba(4,5,9,0.56)";
-  const label = "YUKI CONTRIBUTORS ", title = "ARKNIGHTS ";
+  const label = labelID("YUKI CONTRIBUTORS ", "KONTRIBUTOR YUKI "), title = "ARKNIGHTS ";
   ctx.font = "100 22px Arial";
   const labelWidth = ctx.measureText(label).width;
   ctx.font = "700 22px Arial";
@@ -259,12 +260,12 @@ function drawIdentifier(ctx, id, stars, { fitCanvasText, DESIGN_FONT }) {
   ctx.textAlign = "center"; ctx.textBaseline = "middle";
   ctx.fillStyle = "rgba(0,0,0,0.70)"; ctx.fillRect(x + 26, y + 2, width - 52, 24);
   ctx.font = `400 11px ${DESIGN_FONT}`; ctx.fillStyle = ink;
-  ctx.fillText("C O N T R A C T  S I G N E D", center, y + 14, width - 74);
+  ctx.fillText(labelID("C O N T R A C T  S I G N E D", "K O N T R A K  D I T A N D A T A N G A N I"), center, y + 14, width - 74);
   ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 6;
-  ctx.font = `400 21px ${DESIGN_FONT}`; ctx.fillText("ASSIGNED", center, y + 60);
+  ctx.font = `400 21px ${DESIGN_FONT}`; ctx.fillText(labelID("ASSIGNED", "KODE"), center, y + 60);
   const fitted = fitCanvasText(ctx, String(id).toUpperCase(), width - 24, 49, 28, 700, DESIGN_FONT);
   ctx.font = `700 ${fitted.size}px ${DESIGN_FONT}`; ctx.fillText(fitted.text, center, y + 92);
-  ctx.font = `400 22px ${DESIGN_FONT}`; ctx.fillText("IDENTIFIER", center, y + 125);
+  ctx.font = `400 22px ${DESIGN_FONT}`; ctx.fillText(labelID("IDENTIFIER", "OPERATOR"), center, y + 125);
   ctx.restore();
 }
 
@@ -291,9 +292,9 @@ function drawDetails(ctx, { frame, art, portrait, yen, author }, { fitCanvasText
   const textX = iconX + side + 12;
   ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 4;
   ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillStyle = "#FFFFFF";
-  ctx.font = `700 14px ${DESIGN_FONT}`; ctx.fillText("YEN WORTH", textX, y + 29);
+  ctx.font = `700 14px ${DESIGN_FONT}`; ctx.fillText(labelID("YEN WORTH", "NILAI YEN"), textX, y + 29);
   ctx.font = `400 14px ${DESIGN_FONT}`; ctx.fillText(yen, textX, y + 49);
-  ctx.font = `700 14px ${DESIGN_FONT}`; ctx.fillText("AUTHORIZED BY", textX, y + 71);
+  ctx.font = `700 14px ${DESIGN_FONT}`; ctx.fillText(labelID("AUTHORIZED BY", "DISAHKAN OLEH"), textX, y + 71);
   const owner = fitCanvasText(ctx, author, CW - textX - 22, 14, 10, 400, DESIGN_FONT);
   ctx.font = `400 ${owner.size}px ${DESIGN_FONT}`; ctx.fillText(owner.text, textX, y + 91);
   ctx.restore();
@@ -308,8 +309,10 @@ function renderCard(data, drawing) {
   ctx.antialias = "subpixel"; ctx.patternQuality = "best"; ctx.quality = "best";
   ctx.textDrawingMode = "glyph";
   ctx.fillStyle = "#32303A"; ctx.fillRect(0, 0, CW, CH);
-  drawBackdrop(ctx, art, faction, frame?.backdrop);
-  drawContributors(ctx);
+  if (!frame?.nativeBackground) {
+    drawBackdrop(ctx, art, faction, frame?.backdrop);
+    drawContributors(ctx);
+  }
   ctx.save();
   ctx.beginPath(); ctx.rect(0, 0, CW, ART_HEIGHT); ctx.clip();
   if (frame) ctx.drawImage(art, ...(frame.placement || [0, 0, CW, ART_HEIGHT]));
@@ -322,7 +325,15 @@ function renderCard(data, drawing) {
   ctx.drawImage(logo, 28, 30, 338, 338 * logo.height / logo.width);
   ctx.restore();
   const stars = Math.max(0, Math.min(6, parseInt(character.rarity, 10) || 0));
-  drawName(ctx, character.name, frame, stars, drawing);
+  drawName(ctx, character.operatorName || character.name, frame, stars, drawing);
+  if (character.elite === 2) {
+    ctx.save();
+    ctx.fillStyle = "rgba(8,10,16,0.86)"; ctx.fillRect(CW - 145, 28, 119, 29);
+    ctx.font = `700 15px ${drawing.DESIGN_FONT}`; ctx.textAlign = "center";
+    ctx.textBaseline = "middle"; ctx.fillStyle = "#FFFFFF";
+    ctx.fillText("ELITE 2", CW - 85.5, 42.5);
+    ctx.restore();
+  }
   drawIdentifier(ctx, character.id, stars, drawing);
   drawDetails(ctx, data, drawing);
   ctx.drawImage(footer, 0, ART_HEIGHT, CW, CH - ART_HEIGHT);
